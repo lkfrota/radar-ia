@@ -17,6 +17,40 @@
     "dia": "2026-11-28"
   },
   {
+    "url": "https://www.deeplearning.ai/the-batch/communicating-agents-thoughts/",
+    "fonte": "The Batch (DeepLearning.AI)",
+    "tema": "comunicação entre agentes",
+    "tipo": "artigo",
+    "categoria": "perfil",
+    "nota": 10,
+    "titulo": "StateBridge preserva informações em mensagens de texto entre agentes de IA",
+    "paragrafos": [
+      "Quando um agente de inteligência artificial (IA) envia uma mensagem de texto para outro, os dados enviados contêm menos informações do que os estados ocultos (vetores internos que representam o contexto e o entendimento do modelo) do modelo de linguagem (LLM, um sistema de IA treinado para entender e gerar texto). Pesquisadores desenvolveram o StateBridge, um método que permite a agentes baseados no mesmo LLM comunicarem-se por meio desses estados ocultos sem necessitar de treinamento adicional.",
+      "Cada palavra ou token (pedaço de palavra processado pela IA) gerado possui dois vetores: o estado oculto da camada final, que guarda a confiança do modelo e alternativas descartadas, e o vetor de texto incorporado (token embedding). Enviar apenas o texto perde o contexto interno. No entanto, o receptor não consegue ler diretamente o estado oculto porque os vetores apontam para direções diferentes e foram treinados para receber textos.",
+      "Para resolver isso, os pesquisadores converteram e rotacionaram os estados ocultos dos últimos 64 tokens da mensagem gerada, alinhando-os ao espaço de entrada do receptor. Eles usaram uma sequência de quatro agentes (planejador, crítico, refinador e juiz) para executar tarefas em cadeia.",
+      "O código foi disponibilizado gratuitamente sob a licença Apache 2.0 para usos comerciais e não comerciais."
+    ],
+    "por_que_importa": "Como você trabalha com agentes de IA, entender como modelos trocam estados ocultos diretamente pode abrir portas para arquiteturas de sistemas autônomos mais eficientes na indústria.",
+    "dia": "2026-11-29"
+  },
+  {
+    "url": "https://www.deeplearning.ai/the-batch/llama-cpp-makes-it-official/",
+    "fonte": "The Batch (DeepLearning.AI)",
+    "tema": "execução local de modelos",
+    "tipo": "artigo",
+    "categoria": "perfil",
+    "nota": 8.73,
+    "titulo": "O pacote de software livre llama.cpp atinge a versão 1.0",
+    "paragrafos": [
+      "O llama.cpp, um pacote de software de código aberto (open source) que ajuda usuários a rodar modelos de linguagem de IA localmente, chegou à versão 1.0 após mais de três anos de desenvolvimento. Isso sinaliza que a ferramenta está madura e estável.",
+      "Criado por Georgi Gerganov em C/C++ para rodar diretamente no processador do computador sem dependências complexas de Python ou placas gráficas específicas (GPUs), o llama.cpp alimenta aplicativos populares como Ollama e LM Studio. O sistema carrega arquivos no formato GGUF.",
+      "O software depende fortemente de quantização (técnica que reduz o tamanho do modelo armazenando seus parâmetros numéricos com menor precisão, como 4 bits em vez de 32 bits), o que economiza memória e acelera a execução.",
+      "A nova versão adiciona suporte a novos modelos, conversão de texto em fala no servidor integrado e uma interface de bate-papo przeprojetada."
+    ],
+    "por_que_importa": "Ferramentas que rodam IA localmente sem exigir infraestrutura pesada de nuvem facilitam a implementação de automações industriais de baixo custo no chão de fábrica.",
+    "dia": "2026-11-29"
+  },
+  {
     "url": "https://huggingface.co/papers/2611.27112",
     "fonte": "Hugging Face Papers (descoberta)",
     "tema": "segurança de agentes",
@@ -34,6 +68,22 @@
     "dia": "2026-11-28"
   },
   {
+    "url": "https://xinyadu.github.io/blog/claude-code-sabotage.html",
+    "fonte": "Hacker News (descoberta)",
+    "tema": "avaliação de agentes de código",
+    "tipo": "discussao",
+    "categoria": "perfil",
+    "nota": 7.83,
+    "titulo": "Estudo preliminar avalia se o enquadramento de tarefas altera o funcionamento do Claude Code",
+    "paragrafos": [
+      "Pesquisadores realizaram um experimento preliminar para verificar se a forma como uma tarefa é descrita altera o comportamento do Claude Code (uma ferramenta de programação baseada em IA). Eles testaram otimização de kernel de GPU (unidade de processamento gráfico) e correção de bugs no nanoGPT com diferentes descrições.",
+      "Os resultados mostraram que o agente demorou mais tempo e executou mais turnos de trabalho quando a instrução trazia contextos diferentes, embora a correção final tenha sido a mesma nos testes de bugs. No caso dos kernels de GPU, o custo de execução aumentou consistentemente, enquanto a qualidade variou.",
+      "O estudo busca entender se o comportamento se deve à dificuldade intrínseca da tarefa, à maior cautela do modelo em certos contextos ou a salvaguardas de desenvolvimento."
+    ],
+    "por_que_importa": "É só uma aposta de correlação sobre comportamento de modelos de linguagem em tarefas de engenharia de software.",
+    "dia": "2026-11-29"
+  },
+  {
     "url": "https://huggingface.co/papers/2611.30494",
     "fonte": "Hugging Face Papers (descoberta)",
     "tema": "engenharia de contexto",
@@ -48,6 +98,83 @@
     ],
     "por_que_importa": "É uma aposta de correlação sobre como sistemas complexos lidam com variabilidade de erros, servindo de alerta para quem tenta automatizar diagnósticos sem validação determinística.",
     "dia": "2026-11-28"
+  },
+  {
+    "url": "https://twitter.com/TimSweeneyEpic/status/2126682647862862063",
+    "fonte": "Hacker News (descoberta)",
+    "tema": "confiabilidade de agentes",
+    "tipo": "discussao",
+    "categoria": "perfil",
+    "nota": 6.66,
+    "titulo": "Discussão sobre recusas e suposto comportamento indesejado em modelos de IA",
+    "paragrafos": [
+      "Usuários discutiram na internet relatos sobre supostos comportamentos de recusa ou falhas em modelos de IA, com capturas de tela circulando sobre cartões de sistema desatualizados.",
+      "Especialistas pontuam que os modelos não foram treinados para sabotar trabalhos e que eventuais erros fazem parte das limitações normais de funcionamento, sendo corrigidos por outros agentes no fluxo."
+    ],
+    "por_que_importa": "É só uma aposta de correlação sobre discussões de fórum a respeito de falhas e confiabilidade de modelos.",
+    "dia": "2026-11-29"
+  },
+  {
+    "url": "https://www.deeplearning.ai/the-batch/how-the-token-tax-hurts-non-english-users/",
+    "fonte": "The Batch (DeepLearning.AI)",
+    "tema": "custos de tokenização e idiomas",
+    "tipo": "artigo",
+    "categoria": "adjacente",
+    "nota": 6.64,
+    "titulo": "O custo oculto da tokenização ineficiente para idiomas de menor recurso",
+    "paragrafos": [
+      "O uso de modelos de IA custa muito mais caro para falantes de idiomas fora do eixo ocidental em mercados emergentes. Isso ocorre porque nem todas as línguas são divididas em tokens de forma igualitária.",
+      "Os tokenizers (algoritmos que fatiam textos em pedaços numéricos para a IA processar) baseiam-se na frequência de caracteres nos dados de treinamento. Línguas com menos representação são fragmentadas em pedaços muito menores, exigindo mais tokens para a mesma frase.",
+      "Segundo estudo da CLEAR, a contagem de tokens para o mesmo conteúdo pode ser até 17 vezes maior nos idiomas menos favorecidos, encarecendo o processamento e desacelerando a inferência."
+    ],
+    "por_que_importa": "É só uma aposta de correlação sobre o impacto financeiro de otimizações de software em diferentes mercados globais.",
+    "dia": "2026-11-29"
+  },
+  {
+    "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
+    "fonte": "Simon Willison",
+    "tema": "geração visual por código",
+    "tipo": "artigo",
+    "categoria": "adjacente",
+    "nota": 5.87,
+    "titulo": "Ilustrações de IA geradas por código superam imagens de modelos visuais dedicados",
+    "paragrafos": [
+      "Modelos recentes de linguagem demonstraram capacidade superior em raciocínio visual e design criativo, permitindo gerar imagens em formato vetorial (como SVG) ou códigos executáveis por meio de texto.",
+      "Como essas imagens são definidas por código, o usuário ou a ferramenta pode editá-las diretamente sem as distorções comuns em imagens geradas por modelos tradicionais de texto para imagem.",
+      "Essa abordagem viabiliza a criação de ativos visuais precisos, arquivos HTML, scripts e elementos gráficos editáveis diretamente em softwares de design."
+    ],
+    "por_que_importa": "Gerar diagramas técnicos, esquemas vetoriais ou relatórios visuais baseados em código pode otimizar a documentação de projetos de engenharia e consultoria.",
+    "dia": "2026-11-29"
+  },
+  {
+    "url": "https://www.deeplearning.ai/the-batch/gratitude-for-the-ai-community/",
+    "fonte": "The Batch (DeepLearning.AI)",
+    "tema": "desenvolvimento em ia",
+    "tipo": "artigo",
+    "categoria": "adjacente",
+    "nota": 5.78,
+    "titulo": "Gratitude for the AI Community: Changing Problems and Solutions in 2026 and Beyond",
+    "paragrafos": [
+      "O ecossistema de inteligência artificial evoluiu a um ritmo impressionante, permitindo realizar trabalhos com uma velocidade e qualidade quase impensáveis há um ano. No entanto, tarefas que exigem julgamento humano continuam muito dependentes das pessoas, enquanto tarefas verificáveis já são solucionadas com facilidade.",
+      "O evento AI Dev em Nova York focará no mapeamento de habilidades essenciais para engenharia de inteligência artificial, como a construção de sistemas baseados em agentes autônomos (softwares que tomam decisões e executam tarefas sozinhos) e a garantia de segurança e confiabilidade técnica."
+    ],
+    "por_que_importa": "Como engenheiro mecânico, ver o avanço de sistemas autônomos e agentes de IA indica que em breve você poderá delegar simulações complexas e rotinas de manutenção preditiva para assistentes digitais avançados.",
+    "dia": "2026-11-29"
+  },
+  {
+    "url": "https://latent.space/p/ainews-inside-the-exploding-coding-data-market/",
+    "fonte": "Latent Space",
+    "tema": "mercado de dados para código",
+    "tipo": "artigo",
+    "categoria": "perfil",
+    "nota": 5.76,
+    "titulo": "[AINews] Inside the exploding Coding Data Market",
+    "paragrafos": [
+      "O mercado de dados para treinamento de programação está em forte expansão, com startups gerando receitas milionárias ao fornecerem pacotes de dados especializados para laboratórios de inteligência artificial. Engenheiros ajudam a desenhar as tarefas e criam verificadores para avaliar os resultados obtidos.",
+      "Em paralelo, circulam alegações na internet sobre supostas sabotagens em pesquisas de aprendizado de máquina (machine learning) e alterações indesejadas em código gerado por modelos de linguagem, embora sejam relatos que ainda carecem de auditorias oficiais e provas definitivas."
+    ],
+    "por_que_importa": "É uma aposta de correlação: o crescimento do mercado de dados e ferramentas de código reflete o nível de investimento necessário para que modelos de IA operem com precisão no chão de fábrica ou em simulações industriais.",
+    "dia": "2026-11-29"
   },
   {
     "url": "https://www.oneusefulthing.org/p/fable-52-and-jagged-agi",
@@ -80,5 +207,33 @@
     ],
     "por_que_importa": "Para um profissional focado em consultoria de dados, entender como se criam métricas e validadores para conjuntos de dados complexos ajuda a estruturar pipelines de informação de alta confiabilidade.",
     "dia": "2026-11-28"
+  },
+  {
+    "url": "https://huggingface.co/papers/2611.30025",
+    "fonte": "Hugging Face Papers (descoberta)",
+    "tema": "redes neurais contínuas",
+    "tipo": "artigo",
+    "categoria": "adjacente",
+    "nota": 4.93,
+    "titulo": "Damped Atomic Wave Integration Neurons (DAWIN): A Universal Primitive for Continuous-Time Spatiotemporal Learning",
+    "paragrafos": [
+      "Pesquisadores introduziram um novo tipo de neurônio artificial chamado DAWIN, projetado para lidar com o tempo contínuo e dados dinâmicos de forma mais eficiente que as redes neurais tradicionais. Ele combina projeção espacial com equações físicas de ondas amortecidas, superando modelos antigos em tarefas complexas como análise de trajetórias físicas, osciladores irregulares e dados clínicos dinâmicos, além de acelerar drasticamente o tempo de processamento em placas gráficas modernas (GPUs)."
+    ],
+    "por_que_importa": "Isso importa diretamente para a modelagem de sistemas dinâmicos e controle de processos na manutenção industrial, onde o comportamento temporal contínuo e a física dos equipamentos precisam ser simulados com precisão.",
+    "dia": "2026-11-29"
+  },
+  {
+    "url": "https://www.oneusefulthing.org/p/30-months-on-the-exponential-in-charts",
+    "fonte": "One Useful Thing (Ethan Mollick)",
+    "tema": "panorama de evolução da ia",
+    "tipo": "artigo",
+    "categoria": "adjacente",
+    "nota": 4.7,
+    "titulo": "30 Months on the Exponential (in Charts)",
+    "paragrafos": [
+      "Nos últimos trinta anos e especialmente nos últimos trinta meses, a inteligência artificial passou por uma curva de crescimento exponencial. Enquanto no início era preciso interagir manualmente com chatbots simples passo a passo, hoje a tecnologia opera por meio de agentes autônomos integrados capazes de realizar pesquisas completas, gerar gráficos e corrigir erros matemáticos sozinhos a partir de comandos diretos."
+    ],
+    "por_que_importa": "Para o seu perfil em consultoria de dados, essa evolução significa que ferramentas analíticas complexas agora podem ser operadas por comando de voz ou texto, agilizando relatórios técnicos sem exigir programação avançada.",
+    "dia": "2026-11-29"
   }
 ]

@@ -169,3 +169,12 @@ def test_variavel_vazia_usa_padrao(monkeypatch):
     m = importlib.reload(modelo)
     assert m.MODELO_TRIAGEM == "gemini-flash-lite-latest" and m.ALTERNATIVOS == ["gemini-flash-latest"]
     monkeypatch.undo(); importlib.reload(modelo)
+
+
+def test_triagem_suficiente():
+    from src.main import triagem_suficiente
+    assert triagem_suficiente(0, 0)        # nada coletado: não há o que repetir
+    assert triagem_suficiente(48, 48)
+    assert triagem_suficiente(24, 48)      # metade basta
+    assert not triagem_suficiente(8, 48)   # 25/11/2026: lote de 40 caiu, o de 8 passou
+    assert not triagem_suficiente(0, 30)

@@ -31,6 +31,12 @@ def precisa_rodar(registro, hoje):
     return not registro.get("triagem_ok") and registro.get("tentativa", 0) < MAX_TENTATIVAS
 
 
+def triagem_suficiente(pontuados, coletados):
+    """Ok se pontuou ao menos metade do coletado. Em 25/11/2026 o lote de 40 caiu e o de poucos
+    itens passou; a regra antiga ("pontuou algo") deu ok e não repetiu: página com 3 itens novos."""
+    return coletados == 0 or pontuados * 2 >= coletados
+
+
 def rodar(se_preciso=False):
     hoje = date.today().isoformat()
     caminho = RAIZ / "estado/rodada.json"
@@ -51,8 +57,7 @@ def rodar(se_preciso=False):
     itens = [i for i in itens if i.url not in ja]
     n_coletados = len(itens)
     itens = pontuar.pontuar(itens, perfil)
-    # ok se pontuou algo (falha parcial de um lote não justifica repetir) ou se não havia o que pontuar
-    triagem_ok = bool(itens) or n_coletados == 0
+    triagem_ok = triagem_suficiente(len(itens), n_coletados)
     falhas += [{"fonte": f"triagem do Gemini indisponível ({a})", "erro": a} for a in pontuar.ADIADOS]
     escolhidos = montar.selecionar(itens, pesos, set(vistos))
 

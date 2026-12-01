@@ -178,3 +178,39 @@ def test_triagem_suficiente():
     assert triagem_suficiente(24, 48)      # metade basta
     assert not triagem_suficiente(8, 48)   # 25/11/2026: lote de 40 caiu, o de 8 passou
     assert not triagem_suficiente(0, 30)
+
+
+def test_avaliados_renovacao():
+    from src.main import carregar_avaliados
+    perfil = {"interesses": ["a"], "nao_interesses": []}
+    d = carregar_avaliados({}, perfil, "2026-12-01")
+    d["itens"] = {"velho": "2026-10-01", "recente": "2026-11-30"}
+    d2 = carregar_avaliados(d, perfil, "2026-12-01")
+    assert d2["itens"] == {"recente": "2026-11-30"}                  # memória limitada a 30 dias
+    outro = carregar_avaliados(d2, {"interesses": ["b"], "nao_interesses": []}, "2026-12-01")
+    assert outro["itens"] == {}                                      # perfil mudou: notas não valem
+
+
+def test_rodada_nao_retria_itens_decididos(tmp_path, monkeypatch):
+    """Ponta a ponta (sem rede): na 2ª rodada, itens já triados não voltam à triagem;
+    item que a triagem não pontuou volta."""
+    import shutil
+    from src import main, coletar, pontuar, modelo
+    for d in ("config", "templates"):
+        shutil.copytree(main.RAIZ / d, tmp_path / d)
+    (tmp_path / "estado").mkdir(); (tmp_path / "docs").mkdir(); (tmp_path / "feedback").mkdir()
+    for f, v in (("pesos", {"temas": {}, "fontes": {}}), ("pendentes", []), ("vistos", [])):
+        (tmp_path / f"estado/{f}.json").write_text(json.dumps(v))
+    monkeypatch.setattr(main, "RAIZ", tmp_path)
+    monkeypatch.setattr(modelo, "FAKE", True)
+    coletados = [Item(f"u{n}", f"agentes de ia {n}", "F", "artigo", "texto") for n in range(20)]
+    monkeypatch.setattr(coletar, "coletar_tudo", lambda f: (list(coletados), []))
+    triados = []
+    real = pontuar.pontuar
+    def espia(itens, perfil):
+        triados.append([i.url for i in itens])
+        feitos = real(itens, perfil)
+        return feitos[:-1] if len(triados) == 1 else feitos   # 1ª rodada: último item "falha"
+    monkeypatch.setattr(pontuar, "pontuar", espia)
+    main.rodar(); main.rodar()   # 2ª forçada: com 19 de 20 pontuados, `--se-preciso` dispensaria
+    assert len(triados[0]) == 20 and triados[1] == ["u19"]

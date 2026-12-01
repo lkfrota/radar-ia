@@ -21,6 +21,10 @@ Estado em `estado/` (vistos, pendentes, pesos). Perfil e fontes editáveis em `c
   até 3 tentativas. "Deu certo" = pontuou ao menos metade do coletado (desde 2026-12-01; antes bastava
   pontuar algo, e em 25/11 um lote de 40 caiu sem repetição). Rodada manual: `forcar` ignora a checagem; `simular_falha_triagem` usa modelo inexistente (teste sem cota).
   Motivo: 503 do Gemini piorou desde 13/11 e derrubou a triagem em 23 e 24/11. O usuário recusou uma sonda de horário de pico.
+- **Item triado não volta (desde 2026-12-01):** `estado/avaliados.json` guarda as URLs pontuadas e não escolhidas (30 dias;
+  zera se `config/perfil.json` mudar). Antes, `vistos` só tinha os escolhidos e o resto era triado de novo todo dia, com nota
+  variando. Decisão do usuário: renovação rápida — item não escolhido fica decidido; se o assunto pegar, volta por outra fonte
+  (outra URL). Na repetição do dia, só o lote que falhou volta à triagem.
 - Leitura de vídeo pelo Gemini é lenta e instável: no máximo 1 por dia, 1 tentativa. Os demais usam a descrição do vídeo.
 - **The Batch dá 403 nos servidores do GitHub** (IP de nuvem), em qualquer endereço. Funciona na máquina do usuário.
   Solução (2026-11-02): `local/coletar_batch.py` roda no computador dele (timer systemd às 13h — mudado de 6h em 2026-11-02 —, `local/instalar_timer.sh`,

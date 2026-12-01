@@ -1,4 +1,5 @@
 """Rodada diária: feedback -> coleta -> triagem -> seleção -> redação -> HTML."""
+import hashlib
 import json
 import sys
 from datetime import date, datetime, timedelta, timezone
@@ -12,6 +13,7 @@ RAIZ = Path(__file__).resolve().parent.parent
 MAX_DIAS_PENDENTE = 3
 MAX_PAGINA = 15  # teto da página (~10-15 min de leitura): itens de menor nota saem para dar vez aos novos
 MAX_VISTOS = 1500
+DIAS_AVALIADOS = 30  # memória de itens triados e não escolhidos (só limita o tamanho do arquivo)
 MAX_TENTATIVAS = 3  # rodadas por dia quando a triagem falha (o workflow é acionado 3 vezes ao dia)
 
 
@@ -37,6 +39,17 @@ def triagem_suficiente(pontuados, coletados):
     return coletados == 0 or pontuados * 2 >= coletados
 
 
+def carregar_avaliados(dados, perfil, hoje):
+    """Itens já triados e não escolhidos não voltam à triagem nem à disputa: renovação rápida.
+    A mesma notícia vinda de outra fonte tem outra URL e é triada de novo. Mudar o perfil
+    zera a memória (as notas antigas deixam de valer)."""
+    assinatura = hashlib.sha256(json.dumps(perfil, sort_keys=True).encode()).hexdigest()[:12]
+    if dados.get("perfil") != assinatura:
+        return {"perfil": assinatura, "itens": {}}
+    corte = (date.fromisoformat(hoje) - timedelta(days=DIAS_AVALIADOS)).isoformat()
+    return {"perfil": assinatura, "itens": {u: d for u, d in dados.get("itens", {}).items() if d > corte}}
+
+
 def rodar(se_preciso=False):
     hoje = date.today().isoformat()
     caminho = RAIZ / "estado/rodada.json"
@@ -52,12 +65,18 @@ def rodar(se_preciso=False):
     limite = (date.today() - timedelta(days=MAX_DIAS_PENDENTE)).isoformat()
     pendentes = [p for p in pendentes if p["dia"] > limite]
 
+    cam_aval = RAIZ / "estado/avaliados.json"
+    avaliados = carregar_avaliados(json.loads(cam_aval.read_text()) if cam_aval.exists() else {}, perfil, hoje)
+
     itens, falhas = coletar.coletar_tudo(fontes)
-    ja = set(vistos) | {p["url"] for p in pendentes}
+    ja = set(vistos) | {p["url"] for p in pendentes} | set(avaliados["itens"])
     itens = [i for i in itens if i.url not in ja]
     n_coletados = len(itens)
     itens = pontuar.pontuar(itens, perfil)
     triagem_ok = triagem_suficiente(len(itens), n_coletados)
+    # pontuados ficam decididos (os escolhidos também vão para `vistos`); os que a triagem
+    # não pontuou ficam fora e voltam na próxima tentativa
+    avaliados["itens"].update({it.url: hoje for it in itens})
     falhas += [{"fonte": f"triagem do Gemini indisponível ({a})", "erro": a} for a in pontuar.ADIADOS]
     escolhidos = montar.selecionar(itens, pesos, set(vistos))
 
@@ -91,6 +110,7 @@ def rodar(se_preciso=False):
     _gravar("estado/pesos.json", pesos)
     _gravar("estado/pendentes.json", [{k: v for k, v in t.items() if k != "pendente"} for t in todos])
     _gravar("estado/vistos.json", vistos[-MAX_VISTOS:])
+    _gravar("estado/avaliados.json", avaliados)
     _gravar("estado/rodada.json", {"dia": hoje, "hora": datetime.now(timezone.utc).strftime("%H:%M"),
                                    "triagem_ok": triagem_ok, "tentativa": tentativa})
     print(f"{len(novos)} novos, {len(pendentes)} pendentes, {len(falhas)} fontes com falha"

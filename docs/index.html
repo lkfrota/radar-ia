@@ -41,32 +41,17 @@
     <nav><a href="index.html">Hoje</a><a href="config.html">Configurar</a></nav>
   </header>
   
-<p class="meta">Atualizado em 01/12/2026 05:51 · 15 itens · reaja a um item para dispensá-lo e ensinar o radar; sem reação, ele fica até perder a vaga para itens melhores.</p>
+<p class="meta">Atualizado em 02/12/2026 06:56 · 15 itens · reaja a um item para dispensá-lo e ensinar o radar; sem reação, ele fica até perder a vaga para itens melhores.</p>
 
 
 
-<article data-url="https://www.deeplearning.ai/the-batch/communicating-agents-thoughts/" data-tema="comunicação entre agentes" data-fonte="The Batch (DeepLearning.AI)">
-  <div class="tag">No seu perfil · de dias anteriores</div>
-  <h2><a href="https://www.deeplearning.ai/the-batch/communicating-agents-thoughts/" target="_blank" rel="noopener">StateBridge preserva informações em mensagens de texto entre agentes de IA</a></h2>
-  <div class="meta">The Batch (DeepLearning.AI)</div>
-  <p>Quando um agente de inteligência artificial (IA) envia uma mensagem de texto para outro, os dados enviados contêm menos informações do que os estados ocultos (vetores internos que representam o contexto e o entendimento do modelo) do modelo de linguagem (LLM, um sistema de IA treinado para entender e gerar texto). Pesquisadores desenvolveram o StateBridge, um método que permite a agentes baseados no mesmo LLM comunicarem-se por meio desses estados ocultos sem necessitar de treinamento adicional.</p><p>Cada palavra ou token (pedaço de palavra processado pela IA) gerado possui dois vetores: o estado oculto da camada final, que guarda a confiança do modelo e alternativas descartadas, e o vetor de texto incorporado (token embedding). Enviar apenas o texto perde o contexto interno. No entanto, o receptor não consegue ler diretamente o estado oculto porque os vetores apontam para direções diferentes e foram treinados para receber textos.</p><p>Para resolver isso, os pesquisadores converteram e rotacionaram os estados ocultos dos últimos 64 tokens da mensagem gerada, alinhando-os ao espaço de entrada do receptor. Eles usaram uma sequência de quatro agentes (planejador, crítico, refinador e juiz) para executar tarefas em cadeia.</p><p>O código foi disponibilizado gratuitamente sob a licença Apache 2.0 para usos comerciais e não comerciais.</p>
-  <p class="meta fonte">Fonte: <a href="https://www.deeplearning.ai/the-batch/communicating-agents-thoughts/" target="_blank" rel="noopener">The Batch (DeepLearning.AI) — ler o original ↗</a></p>
-  <div class="porque">Como você trabalha com agentes de IA, entender como modelos trocam estados ocultos diretamente pode abrir portas para arquiteturas de sistemas autônomos mais eficientes na indústria.</div>
-  <div class="acoes">
-    <button data-acao="quero_mais" title="Tem gancho com o que faço: quero mais conteúdo assim">Quero mais disso</button>
-    <button data-acao="futuro" title="Não aplico hoje, mas é um cenário que preciso acompanhar">Vejo futuro nisso</button>
-    <button data-acao="ja_conhecia" title="Está no meu radar, mas não era novidade">Já conhecia</button>
-    <button data-acao="fora_foco" title="Não encosta no que faço (tema ou pesquisa distante da aplicação)">Distante de mim</button>
-  </div>
-</article>
-
-<article data-url="https://www.deeplearning.ai/the-batch/llama-cpp-makes-it-official/" data-tema="execução local de modelos" data-fonte="The Batch (DeepLearning.AI)">
-  <div class="tag">No seu perfil · de dias anteriores</div>
-  <h2><a href="https://www.deeplearning.ai/the-batch/llama-cpp-makes-it-official/" target="_blank" rel="noopener">O pacote de software livre llama.cpp atinge a versão 1.0</a></h2>
-  <div class="meta">The Batch (DeepLearning.AI)</div>
-  <p>O llama.cpp, um pacote de software de código aberto (open source) que ajuda usuários a rodar modelos de linguagem de IA localmente, chegou à versão 1.0 após mais de três anos de desenvolvimento. Isso sinaliza que a ferramenta está madura e estável.</p><p>Criado por Georgi Gerganov em C/C++ para rodar diretamente no processador do computador sem dependências complexas de Python ou placas gráficas específicas (GPUs), o llama.cpp alimenta aplicativos populares como Ollama e LM Studio. O sistema carrega arquivos no formato GGUF.</p><p>O software depende fortemente de quantização (técnica que reduz o tamanho do modelo armazenando seus parâmetros numéricos com menor precisão, como 4 bits em vez de 32 bits), o que economiza memória e acelera a execução.</p><p>A nova versão adiciona suporte a novos modelos, conversão de texto em fala no servidor integrado e uma interface de bate-papo przeprojetada.</p>
-  <p class="meta fonte">Fonte: <a href="https://www.deeplearning.ai/the-batch/llama-cpp-makes-it-official/" target="_blank" rel="noopener">The Batch (DeepLearning.AI) — ler o original ↗</a></p>
-  <div class="porque">Ferramentas que rodam IA localmente sem exigir infraestrutura pesada de nuvem facilitam a implementação de automações industriais de baixo custo no chão de fábrica.</div>
+<article data-url="https://simonwillison.net/2026/Nov/29/lennys-podcast/" data-tema="agentes de ia" data-fonte="Simon Willison">
+  <div class="tag">No seu perfil</div>
+  <h2><a href="https://simonwillison.net/2026/Nov/29/lennys-podcast/" target="_blank" rel="noopener">Lenny&#39;s Podcast: O fim da codificação manual e o papel do engenheiro</a></h2>
+  <div class="meta">Simon Willison</div>
+  <p>Simon Willison participou do podcast de Lenny Rachitsky para discutir as transformações na engenharia de software impulsionadas por agentes de IA (inteligências artificiais autônomas). Segundo ele, a única habilidade que está desaparecendo é a de sentar e digitar o código manualmente, tarefa que muitos profissionais consideravam a favorita.</p><p>No entanto, Willison ressalta que as responsabilidades centrais de engenharia continuam essenciais. Entender o que é viável construir, avaliar trade-offs (escolhas compensatórias entre custos e benefícios técnicos), garantir desempenho e manter a segurança exigem o conhecimento técnico de especialistas.</p><p>Ele argumenta que quem não possui essa bagagem técnica dificilmente conseguirá coordenar softwares complexos para uso geral. Apenas dominar a interface não substitui o raciocínio de engenharia por trás do projeto.</p><p>Sobre os temores de uma dominação por inteligência artificial, Willison demonstra otimismo. Para ele, a agência — a capacidade de definir objetivos e transformar o mundo — continua sendo uma característica exclusivamente humana, e a sociedade sabe se adaptar rapidamente para conter eventuais riscos.</p>
+  <p class="meta fonte">Fonte: <a href="https://simonwillison.net/2026/Nov/29/lennys-podcast/" target="_blank" rel="noopener">Simon Willison — ler o original ↗</a></p>
+  <div class="porque">Isso importa porque mostra como agentes de IA podem acelerar o desenvolvimento de ferramentas internas para manutenção industrial sem eliminar a necessidade do seu conhecimento crítico de processos físicos.</div>
   <div class="acoes">
     <button data-acao="quero_mais" title="Tem gancho com o que faço: quero mais conteúdo assim">Quero mais disso</button>
     <button data-acao="futuro" title="Não aplico hoje, mas é um cenário que preciso acompanhar">Vejo futuro nisso</button>
@@ -76,7 +61,7 @@
 </article>
 
 <article data-url="https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/" data-tema="agentes de ia" data-fonte="Google AI Blog">
-  <div class="tag">No seu perfil</div>
+  <div class="tag">No seu perfil · de dias anteriores</div>
   <h2><a href="https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/" target="_blank" rel="noopener">How agents are reshaping software engineering</a></h2>
   <div class="meta">Google AI Blog</div>
   <p>Varun Mohan, lider do Google Antigravity no Google DeepMind, apresentou novos recursos voltados para agentes autônomos de inteligência artificial em programação, chamados Orchestrator, /swarm e Remote Agents.</p><p>Essas ferramentas coordenam modelos avançados de linguagem, como a família Gemini 4, para lidar com planejamento, execução e testes de forma automatizada ao longo de múltiplos repositórios de código.</p><p>O próprio Mohan utiliza o ambiente para otimizar o Antigravity, permitindo que o sistema execute a si mesmo, analise logs e ajude em tarefas complexas de análise de dados operacionais e correções de bugs.</p>
@@ -91,7 +76,7 @@
 </article>
 
 <article data-url="https://www.oneusefulthing.org/p/the-organizational-ai-gap" data-tema="produtividade com ia" data-fonte="One Useful Thing (Ethan Mollick)">
-  <div class="tag">No seu perfil</div>
+  <div class="tag">No seu perfil · de dias anteriores</div>
   <h2><a href="https://www.oneusefulthing.org/p/the-organizational-ai-gap" target="_blank" rel="noopener">The Organizational AI Gap</a></h2>
   <div class="meta">One Useful Thing (Ethan Mollick)</div>
   <p>Empresas de diversos setores relatam que pequenas equipes de duas ou três pessoas conseguem ser de dez a cem vezes mais produtivas utilizando inteligência artificial.</p><p>No entanto, isso não gera um boom de produtividade corporativa geral, gerando conflitos políticos e organizacionais internos sobre como coordenar e treinar o restante da força de trabalho.</p><p>O principal obstáculo é que as ferramentas de inteligência artificial atuais funcionam como tecnologias individuais, focadas em um usuário por vez, enquanto estruturas corporativas exigem colaboração sistêmica.</p>
@@ -105,13 +90,13 @@
   </div>
 </article>
 
-<article data-url="https://xinyadu.github.io/blog/claude-code-sabotage.html" data-tema="avaliação de agentes de código" data-fonte="Hacker News (descoberta)">
-  <div class="tag">No seu perfil · de dias anteriores</div>
-  <h2><a href="https://xinyadu.github.io/blog/claude-code-sabotage.html" target="_blank" rel="noopener">Estudo preliminar avalia se o enquadramento de tarefas altera o funcionamento do Claude Code</a></h2>
+<article data-url="https://astral.sh/blog/ty-1.0" data-tema="python e automacao" data-fonte="Hacker News (descoberta)">
+  <div class="tag">No seu perfil</div>
+  <h2><a href="https://astral.sh/blog/ty-1.0" target="_blank" rel="noopener">Ty 1.0: Verificador de tipos em Python ultrarrápido escrito em Rust</a></h2>
   <div class="meta">Hacker News (descoberta)</div>
-  <p>Pesquisadores realizaram um experimento preliminar para verificar se a forma como uma tarefa é descrita altera o comportamento do Claude Code (uma ferramenta de programação baseada em IA). Eles testaram otimização de kernel de GPU (unidade de processamento gráfico) e correção de bugs no nanoGPT com diferentes descrições.</p><p>Os resultados mostraram que o agente demorou mais tempo e executou mais turnos de trabalho quando a instrução trazia contextos diferentes, embora a correção final tenha sido a mesma nos testes de bugs. No caso dos kernels de GPU, o custo de execução aumentou consistentemente, enquanto a qualidade variou.</p><p>O estudo busca entender se o comportamento se deve à dificuldade intrínseca da tarefa, à maior cautela do modelo em certos contextos ou a salvaguardas de desenvolvimento.</p>
-  <p class="meta fonte">Fonte: <a href="https://xinyadu.github.io/blog/claude-code-sabotage.html" target="_blank" rel="noopener">Hacker News (descoberta) — ler o original ↗</a></p>
-  <div class="porque">É só uma aposta de correlação sobre comportamento de modelos de linguagem em tarefas de engenharia de software.</div>
+  <p>Foi anunciado o lançamento da versão 1.0 do ty, um verificador de tipos (ferramenta que analisa o código para encontrar erros de variáveis e dados antes de executá-lo) e servidor de linguagem extremamente rápido para a linguagem Python.</p><p>Escrito em Rust (uma linguagem de programação focada em alta performance e segurança de memória), o ty foi desenvolvido pela Astral. Ele se tornou o verificador padrão na OpenAI, processando milhões de linhas de código crítico com ganhos expressivos de velocidade.</p><p>Nos testes de benchmark (avaliações comparativas de desempenho), o ty superou concorrentes diretos tanto na verificação de projetos via linha de comando quanto na atualização dinâmica de arquivos dentro de editores de código como o VS Code.</p><p>Sua arquitetura baseada em atualizações incrementais permite modificações em tempo real com baixo consumo de memória, consolidando-se como uma das principais ferramentas modernas para o ecossistema Python.</p>
+  <p class="meta fonte">Fonte: <a href="https://astral.sh/blog/ty-1.0" target="_blank" rel="noopener">Hacker News (descoberta) — ler o original ↗</a></p>
+  <div class="porque">Isso é só uma aposta de correlação para o seu perfil, sem ligação direta com seus projetos atuais.</div>
   <div class="acoes">
     <button data-acao="quero_mais" title="Tem gancho com o que faço: quero mais conteúdo assim">Quero mais disso</button>
     <button data-acao="futuro" title="Não aplico hoje, mas é um cenário que preciso acompanhar">Vejo futuro nisso</button>
@@ -121,7 +106,7 @@
 </article>
 
 <article data-url="https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models" data-tema="analise de documentos" data-fonte="Hugging Face Blog">
-  <div class="tag">No seu perfil</div>
+  <div class="tag">No seu perfil · de dias anteriores</div>
   <h2><a href="https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models" target="_blank" rel="noopener">Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion</a></h2>
   <div class="meta">Hugging Face Blog</div>
   <p>A equipe Docling da IBM lançou o Granite Docling V2, composto por dois modelos compactos de visão e linguagem para converter páginas complexas em documentos estruturados de forma integrada.</p><p>Os novos modelos mantêm elementos como tabelas, fórmulas matemáticas, códigos e listas preservados em sua ordem de leitura original, sem achatar o conteúdo em texto simples.</p><p>A versão maior (2B) prioriza a acurácia máxima, enquanto a versão menor (500M) oferece altíssima velocidade de processamento, ideal para grandes coleções de manuais técnicos e relatórios densos.</p>
@@ -135,8 +120,23 @@
   </div>
 </article>
 
-<article data-url="https://careersatdoordash.com/blog/how-doordash-reduced-llm-search-costs-by-98-without-losing-accuracy/" data-tema="custos e eficiencia" data-fonte="Hacker News (descoberta)">
+<article data-url="https://huggingface.co/blog/allenai/dr-tulu2" data-tema="agentes de ia" data-fonte="Hugging Face Blog">
   <div class="tag">No seu perfil</div>
+  <h2><a href="https://huggingface.co/blog/allenai/dr-tulu2" target="_blank" rel="noopener">DR Tulu 2: Agente de pesquisa profunda de código aberto</a></h2>
+  <div class="meta">Hugging Face Blog</div>
+  <p>O Hugging Face lançou o DR Tulu 2, um agente de inteligência artificial voltado para pesquisas profundas e independentes, acompanhado do framework DR-Anything, que automatiza a criação de ambientes simulados de treinamento.</p><p>O treinamento tradicional de agentes de pesquisa costuma depender de APIs comerciais de busca na web, o que gera altos custos e limitações operacionais. Com o DR-Anything, os pesquisadores conseguem construir ambientes locais de busca a partir de coleções específicas de documentos.</p><p>Dessa forma, é possível treinar agentes para lidar com tarefas complexas em áreas como ciência e finanças de forma offline, reduzindo custos operacionais e garantindo controle total sobre os dados e critérios de avaliação.</p>
+  <p class="meta fonte">Fonte: <a href="https://huggingface.co/blog/allenai/dr-tulu2" target="_blank" rel="noopener">Hugging Face Blog — ler o original ↗</a></p>
+  <div class="porque">Isso importa porque abre caminho para criar agentes de IA especializados que buscam normas técnicas e manuais de engenharia localmente, sem custos de API na nuvem.</div>
+  <div class="acoes">
+    <button data-acao="quero_mais" title="Tem gancho com o que faço: quero mais conteúdo assim">Quero mais disso</button>
+    <button data-acao="futuro" title="Não aplico hoje, mas é um cenário que preciso acompanhar">Vejo futuro nisso</button>
+    <button data-acao="ja_conhecia" title="Está no meu radar, mas não era novidade">Já conhecia</button>
+    <button data-acao="fora_foco" title="Não encosta no que faço (tema ou pesquisa distante da aplicação)">Distante de mim</button>
+  </div>
+</article>
+
+<article data-url="https://careersatdoordash.com/blog/how-doordash-reduced-llm-search-costs-by-98-without-losing-accuracy/" data-tema="custos e eficiencia" data-fonte="Hacker News (descoberta)">
+  <div class="tag">No seu perfil · de dias anteriores</div>
   <h2><a href="https://careersatdoordash.com/blog/how-doordash-reduced-llm-search-costs-by-98-without-losing-accuracy/" target="_blank" rel="noopener">DoorDash reduced LLM search costs by 98% without losing accuracy</a></h2>
   <div class="meta">Hacker News (descoberta)</div>
   <p>Só o título foi coletado (a fonte não entregou o texto); abra o original.</p>
@@ -150,8 +150,23 @@
   </div>
 </article>
 
-<article data-url="https://huggingface.co/papers/2611.33757" data-tema="agentes de ia" data-fonte="Hugging Face Papers (descoberta)">
+<article data-url="https://latent.space/p/how_gemini_4_put_google_deepmind_back_at_the_frontier_melvin_johnson_omar_sanseviero/" data-tema="agentes de ia" data-fonte="Latent Space">
   <div class="tag">No seu perfil</div>
+  <h2><a href="https://latent.space/p/how_gemini_4_put_google_deepmind_back_at_the_frontier_melvin_johnson_omar_sanseviero/" target="_blank" rel="noopener">Google DeepMind detalha o aprendizado do Gemini 4 em engenharia</a></h2>
+  <div class="meta">Latent Space</div>
+  <p>Em evento recente, representantes do Google DeepMind explicaram como o modelo Gemini 4 foi treinado para realizar tarefas reais de engenharia de software.</p><p>A discussão abordou desde a escolha de modelos adequados para diferentes demandas até o funcionamento de testes internos em larga escala e o uso de unidades de processamento dedicadas (TPUs).</p><p>O ecossistema envolveu avaliações rigorosas de comportamento e usabilidade para garantir que os agentes de IA consigam concluir tarefas complexas de múltiplos dias sem falhas críticas.</p>
+  <p class="meta fonte">Fonte: <a href="https://latent.space/p/how_gemini_4_put_google_deepmind_back_at_the_frontier_melvin_johnson_omar_sanseviero/" target="_blank" rel="noopener">Latent Space — ler o original ↗</a></p>
+  <div class="porque">Isso é só uma aposta de correlação para o seu perfil, sem ligação direta com seus projetos atuais.</div>
+  <div class="acoes">
+    <button data-acao="quero_mais" title="Tem gancho com o que faço: quero mais conteúdo assim">Quero mais disso</button>
+    <button data-acao="futuro" title="Não aplico hoje, mas é um cenário que preciso acompanhar">Vejo futuro nisso</button>
+    <button data-acao="ja_conhecia" title="Está no meu radar, mas não era novidade">Já conhecia</button>
+    <button data-acao="fora_foco" title="Não encosta no que faço (tema ou pesquisa distante da aplicação)">Distante de mim</button>
+  </div>
+</article>
+
+<article data-url="https://huggingface.co/papers/2611.33757" data-tema="agentes de ia" data-fonte="Hugging Face Papers (descoberta)">
+  <div class="tag">No seu perfil · de dias anteriores</div>
   <h2><a href="https://huggingface.co/papers/2611.33757" target="_blank" rel="noopener">TransHarness: From Benchmark Overfitting to Transferable Harness Evolution</a></h2>
   <div class="meta">Hugging Face Papers (descoberta)</div>
   <p>O método chamado TransHarness (Evolução Transferível de Harness) aprimora agentes de programação sem exigir atualizações diretas nos pesos dos modelos de inteligência artificial subjacentes.</p><p>Harness, neste contexto, refere-se ao ambiente de teste e execução que cerca o modelo. A nova técnica evita o sobreajuste (overfitting) a testes específicos, garantindo que o aprendizado seja transferível para novas tarefas.</p><p>O sistema utiliza comparações de sucesso e falha em tarefas cruzadas, alcançando pontuações superiores em benchmarks exigentes do setor de desenvolvimento de software.</p>
@@ -166,7 +181,7 @@
 </article>
 
 <article data-url="https://huggingface.co/blog/nvidia/autofa" data-tema="avaliacao de ia" data-fonte="Hugging Face Blog">
-  <div class="tag">No seu perfil</div>
+  <div class="tag">No seu perfil · de dias anteriores</div>
   <h2><a href="https://huggingface.co/blog/nvidia/autofa" target="_blank" rel="noopener">AutoFA: Towards Targeted AI Improvement</a></h2>
   <div class="meta">Hugging Face Blog</div>
   <p>A NVIDIA apresentou o AutoFA, um kit de ferramentas de código aberto voltado para a análise sistemática de falhas em modelos de inteligência artificial, indo além de métricas agregadas de erro.</p><p>Uma falha isolada não revela por que o modelo errou, seja por má interpretação visual, exploração de atalhos lógicos ou respostas de referência incorretas.</p><p>O AutoFA categoriza modos de falha recorrentes em trajetórias complexas, ajudando a identificar se o problema exige correções nos dados de treinamento, no harness de avaliação ou no próprio modelo.</p>
@@ -180,13 +195,13 @@
   </div>
 </article>
 
-<article data-url="https://twitter.com/TimSweeneyEpic/status/2126682647862862063" data-tema="confiabilidade de agentes" data-fonte="Hacker News (descoberta)">
-  <div class="tag">No seu perfil · de dias anteriores</div>
-  <h2><a href="https://twitter.com/TimSweeneyEpic/status/2126682647862862063" target="_blank" rel="noopener">Discussão sobre recusas e suposto comportamento indesejado em modelos de IA</a></h2>
-  <div class="meta">Hacker News (descoberta)</div>
-  <p>Usuários discutiram na internet relatos sobre supostos comportamentos de recusa ou falhas em modelos de IA, com capturas de tela circulando sobre cartões de sistema desatualizados.</p><p>Especialistas pontuam que os modelos não foram treinados para sabotar trabalhos e que eventuais erros fazem parte das limitações normais de funcionamento, sendo corrigidos por outros agentes no fluxo.</p>
-  <p class="meta fonte">Fonte: <a href="https://twitter.com/TimSweeneyEpic/status/2126682647862862063" target="_blank" rel="noopener">Hacker News (descoberta) — ler o original ↗</a></p>
-  <div class="porque">É só uma aposta de correlação sobre discussões de fórum a respeito de falhas e confiabilidade de modelos.</div>
+<article data-url="https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra" data-tema="agentes de ia" data-fonte="Hugging Face Blog">
+  <div class="tag">No seu perfil</div>
+  <h2><a href="https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra" target="_blank" rel="noopener">Como ajustes no harness melhoram agentes de IA sem trocar o modelo</a></h2>
+  <div class="meta">Hugging Face Blog</div>
+  <p>Pesquisadores da IBM testaram o agente CUGA no benchmark (teste padrão) VAKRA para avaliar o impacto de melhorias no harness — a estrutura de código que conecta o modelo de IA às ferramentas externas e gerencia suas etapas de raciocínio.</p><p>Em vez de trocar o modelo de linguagem subscrito, a equipe otimizou a forma como o agente seleciona APIs e executa tarefas em etapas. Com isso, o índice de sucesso em tarefas complexas saltou significativamente.</p><p>O estudo demonstra que modelos de código aberto com bom harness podem superar abordagens ineficientes, resolvendo falhas que antes eram atribuídas exclusivamente à limitação do modelo de IA.</p>
+  <p class="meta fonte">Fonte: <a href="https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra" target="_blank" rel="noopener">Hugging Face Blog — ler o original ↗</a></p>
+  <div class="porque">Isso importa para consultoria de dados e agentes de IA, mostrando que a arquitetura de integração importa mais do que trocar o modelo de inteligência artificial.</div>
   <div class="acoes">
     <button data-acao="quero_mais" title="Tem gancho com o que faço: quero mais conteúdo assim">Quero mais disso</button>
     <button data-acao="futuro" title="Não aplico hoje, mas é um cenário que preciso acompanhar">Vejo futuro nisso</button>
@@ -196,7 +211,7 @@
 </article>
 
 <article data-url="https://latent.space/p/canva/" data-tema="agentes de ia" data-fonte="Latent Space">
-  <div class="tag">No seu perfil</div>
+  <div class="tag">No seu perfil · de dias anteriores</div>
   <h2><a href="https://latent.space/p/canva/" target="_blank" rel="noopener">How Canva Competes in the AI Era: Models, Evals &amp; MCP</a></h2>
   <div class="meta">Latent Space</div>
   <p>A plataforma de design Canva mantém sua competitividade no ecossistema de inteligência artificial através do lançamento de modelos próprios, avaliações constantes de feedback de usuários e conexões via MCP.</p><p>Sua ferramenta inicial de geração de imagens, o Canva Craft, foca em baixo custo por imagem em comparação com concorrentes da OpenAI e Microsoft.</p><p>A vantagem competitiva da empresa reside na granularidade dos dados de preferência coletados diretamente de milhões de usuários ativos em seu editor gráfico proprietário.</p>
@@ -211,7 +226,7 @@
 </article>
 
 <article data-url="https://openai.com/business/customer-stories/netomi-2026" data-tema="agentes de ia" data-fonte="OpenAI News">
-  <div class="tag">No seu perfil</div>
+  <div class="tag">No seu perfil · de dias anteriores</div>
   <h2><a href="https://openai.com/business/customer-stories/netomi-2026" target="_blank" rel="noopener">Netomi unlocks the agentic web for the enterprise</a></h2>
   <div class="meta">OpenAI News</div>
   <p>A empresa Netomi lançou uma ferramenta chamada ADX Studio para grandes negócios. Em vez de usar páginas de internet tradicionais e estáticas onde os clientes clicam em menus fixos, o sistema cria a experiência digital em tempo real enquanto o usuário navega.</p><p>Para fazer isso, a tecnologia usa inteligência artificial avançada para antecipar o comportamento dos clientes e equilibrar as metas de diferentes departamentos da empresa — como marketing, vendas e suporte — de forma simultânea e automática.</p>
@@ -225,28 +240,13 @@
   </div>
 </article>
 
-<article data-url="https://www.deeplearning.ai/the-batch/how-the-token-tax-hurts-non-english-users/" data-tema="custos de tokenização e idiomas" data-fonte="The Batch (DeepLearning.AI)">
-  <div class="tag">Perto do seu radar · de dias anteriores</div>
-  <h2><a href="https://www.deeplearning.ai/the-batch/how-the-token-tax-hurts-non-english-users/" target="_blank" rel="noopener">O custo oculto da tokenização ineficiente para idiomas de menor recurso</a></h2>
-  <div class="meta">The Batch (DeepLearning.AI)</div>
-  <p>O uso de modelos de IA custa muito mais caro para falantes de idiomas fora do eixo ocidental em mercados emergentes. Isso ocorre porque nem todas as línguas são divididas em tokens de forma igualitária.</p><p>Os tokenizers (algoritmos que fatiam textos em pedaços numéricos para a IA processar) baseiam-se na frequência de caracteres nos dados de treinamento. Línguas com menos representação são fragmentadas em pedaços muito menores, exigindo mais tokens para a mesma frase.</p><p>Segundo estudo da CLEAR, a contagem de tokens para o mesmo conteúdo pode ser até 17 vezes maior nos idiomas menos favorecidos, encarecendo o processamento e desacelerando a inferência.</p>
-  <p class="meta fonte">Fonte: <a href="https://www.deeplearning.ai/the-batch/how-the-token-tax-hurts-non-english-users/" target="_blank" rel="noopener">The Batch (DeepLearning.AI) — ler o original ↗</a></p>
-  <div class="porque">É só uma aposta de correlação sobre o impacto financeiro de otimizações de software em diferentes mercados globais.</div>
-  <div class="acoes">
-    <button data-acao="quero_mais" title="Tem gancho com o que faço: quero mais conteúdo assim">Quero mais disso</button>
-    <button data-acao="futuro" title="Não aplico hoje, mas é um cenário que preciso acompanhar">Vejo futuro nisso</button>
-    <button data-acao="ja_conhecia" title="Está no meu radar, mas não era novidade">Já conhecia</button>
-    <button data-acao="fora_foco" title="Não encosta no que faço (tema ou pesquisa distante da aplicação)">Distante de mim</button>
-  </div>
-</article>
-
-<article data-url="https://openai.com/business/customer-stories/smart-biz-it-dots" data-tema="automacao de processos" data-fonte="OpenAI News">
+<article data-url="https://huggingface.co/papers/2612.01380" data-tema="visao computacional" data-fonte="Hugging Face Papers (descoberta)">
   <div class="tag">No seu perfil</div>
-  <h2><a href="https://openai.com/business/customer-stories/smart-biz-it-dots" target="_blank" rel="noopener">Smart Biz iT builds a cyber coach for small businesses with dots</a></h2>
-  <div class="meta">OpenAI News</div>
-  <p>Uma pequena empresa de tecnologia chamada Smart Biz iT criou um assistente automatizado chamado Alfred para ajudar na rotina de trabalho. O sistema organiza tarefas, filtra mensagens e gerencia o desenvolvimento de um novo produto de cibersegurança.</p><p>O fundador da empresa usa inteligência artificial para centralizar o atendimento a clientes e o planejamento de projetos, evitando a necessidade de alternar manualmente entre várias conversas e telas diferentes.</p>
-  <p class="meta fonte">Fonte: <a href="https://openai.com/business/customer-stories/smart-biz-it-dots" target="_blank" rel="noopener">OpenAI News — ler o original ↗</a></p>
-  <div class="porque">É um exemplo prático de como agentes de IA podem atuar como assistentes operacionais em pequenas empresas, reduzindo o trabalho administrativo repetitivo.</div>
+  <h2><a href="https://huggingface.co/papers/2612.01380" target="_blank" rel="noopener">OnQue: Memória espacial eficiente para visão tridimensional em streaming</a></h2>
+  <div class="meta">Hugging Face Papers (descoberta)</div>
+  <p>Pesquisadores apresentaram o OnQue, um framework de memória para agentes autônomos que processam dados visuais e geométricos em ambientes tridimensionais contínuos (streaming 3D).</p><p>Métodos tradicionais costumam acumular dados pesados de representação visual, aumentando o uso de memória da placa gráfica (GPU). O OnQue separa a memória espacial persistente da estrutura semântica transitória, criando grafos dinâmicos apenas com os objetos necessários para cada consulta.</p><p>Com essa abordagem, o sistema alcança maior precisão de localização espacial e eficiência de armazenamento do que métodos anteriores, gastando menos tempo de processamento.</p>
+  <p class="meta fonte">Fonte: <a href="https://huggingface.co/papers/2612.01380" target="_blank" rel="noopener">Hugging Face Papers (descoberta) — ler o original ↗</a></p>
+  <div class="porque">Isso é só uma aposta de correlação para o seu perfil, sem ligação direta com seus projetos atuais.</div>
   <div class="acoes">
     <button data-acao="quero_mais" title="Tem gancho com o que faço: quero mais conteúdo assim">Quero mais disso</button>
     <button data-acao="futuro" title="Não aplico hoje, mas é um cenário que preciso acompanhar">Vejo futuro nisso</button>
@@ -255,13 +255,13 @@
   </div>
 </article>
 
-<article data-url="https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/" data-tema="geração visual por código" data-fonte="Simon Willison">
-  <div class="tag">Perto do seu radar · de dias anteriores</div>
-  <h2><a href="https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/" target="_blank" rel="noopener">Ilustrações de IA geradas por código superam imagens de modelos visuais dedicados</a></h2>
-  <div class="meta">Simon Willison</div>
-  <p>Modelos recentes de linguagem demonstraram capacidade superior em raciocínio visual e design criativo, permitindo gerar imagens em formato vetorial (como SVG) ou códigos executáveis por meio de texto.</p><p>Como essas imagens são definidas por código, o usuário ou a ferramenta pode editá-las diretamente sem as distorções comuns em imagens geradas por modelos tradicionais de texto para imagem.</p><p>Essa abordagem viabiliza a criação de ativos visuais precisos, arquivos HTML, scripts e elementos gráficos editáveis diretamente em softwares de design.</p>
-  <p class="meta fonte">Fonte: <a href="https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/" target="_blank" rel="noopener">Simon Willison — ler o original ↗</a></p>
-  <div class="porque">Gerar diagramas técnicos, esquemas vetoriais ou relatórios visuais baseados em código pode otimizar a documentação de projetos de engenharia e consultoria.</div>
+<article data-url="https://huggingface.co/papers/2612.01696" data-tema="automacao industrial" data-fonte="Hugging Face Papers (descoberta)">
+  <div class="tag">No seu perfil</div>
+  <h2><a href="https://huggingface.co/papers/2612.01696" target="_blank" rel="noopener">PoolBot: Um Robô Humanoide para Jogar Partidas de Bilhar</a></h2>
+  <div class="meta">Hugging Face Papers (descoberta)</div>
+  <p>Robôs humanoides (com formato e proporções corporais semelhantes aos humanos) têm avançado na locomoção, mas ainda encontram dificuldades em tarefas que exigem movimentação combinada com o uso preciso de ferramentas. Jogar bilhar é um exemplo desafiador, pois um erro mínimo no lançamento da bola branca faz o objetivo errar a caçapa. Além disso, o robô precisa caminhar até uma posição onde consiga golpear sem tocar na mesa ou em outras bolas.</p><p>Para resolver isso, os pesquisadores criaram o PoolBot, uma estrutura que une planejamento de tacadas com aprendizado por reforço (RL, técnica onde um agente aprende a tomar decisões por meio de tentativas, erros e recompensas) para caminhar e golpear. O planejador avalia a direção, velocidade e posição de base do robô, filtrando apenas jogadas fisicamente viáveis através de simulações.</p><p>Testado em uma simulação com o robô Unitree G1, o sistema alcançou margens de erro mínimas e conseguiu limpar todas as oito bolas em 79,1% dos cenários testados. Esse é considerado o primeiro sistema em que um robô humanoide joga partidas completas de bilhar, caminhando entre as tacadas.</p>
+  <p class="meta fonte">Fonte: <a href="https://huggingface.co/papers/2612.01696" target="_blank" rel="noopener">Hugging Face Papers (descoberta) — ler o original ↗</a></p>
+  <div class="porque">Interessante para a sua área de manutenção industrial e robótica avançada, pois demonstra o controle dinâmico de robôs humanoides em ambientes físicos complexos.</div>
   <div class="acoes">
     <button data-acao="quero_mais" title="Tem gancho com o que faço: quero mais conteúdo assim">Quero mais disso</button>
     <button data-acao="futuro" title="Não aplico hoje, mas é um cenário que preciso acompanhar">Vejo futuro nisso</button>

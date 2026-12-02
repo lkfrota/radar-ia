@@ -1,37 +1,20 @@
 [
   {
-    "url": "https://www.deeplearning.ai/the-batch/communicating-agents-thoughts/",
-    "fonte": "The Batch (DeepLearning.AI)",
-    "tema": "comunicação entre agentes",
+    "url": "https://simonwillison.net/2026/Nov/29/lennys-podcast/",
+    "fonte": "Simon Willison",
+    "tema": "agentes de ia",
     "tipo": "artigo",
     "categoria": "perfil",
-    "nota": 10,
-    "titulo": "StateBridge preserva informações em mensagens de texto entre agentes de IA",
+    "nota": 8.75,
+    "titulo": "Lenny's Podcast: O fim da codificação manual e o papel do engenheiro",
     "paragrafos": [
-      "Quando um agente de inteligência artificial (IA) envia uma mensagem de texto para outro, os dados enviados contêm menos informações do que os estados ocultos (vetores internos que representam o contexto e o entendimento do modelo) do modelo de linguagem (LLM, um sistema de IA treinado para entender e gerar texto). Pesquisadores desenvolveram o StateBridge, um método que permite a agentes baseados no mesmo LLM comunicarem-se por meio desses estados ocultos sem necessitar de treinamento adicional.",
-      "Cada palavra ou token (pedaço de palavra processado pela IA) gerado possui dois vetores: o estado oculto da camada final, que guarda a confiança do modelo e alternativas descartadas, e o vetor de texto incorporado (token embedding). Enviar apenas o texto perde o contexto interno. No entanto, o receptor não consegue ler diretamente o estado oculto porque os vetores apontam para direções diferentes e foram treinados para receber textos.",
-      "Para resolver isso, os pesquisadores converteram e rotacionaram os estados ocultos dos últimos 64 tokens da mensagem gerada, alinhando-os ao espaço de entrada do receptor. Eles usaram uma sequência de quatro agentes (planejador, crítico, refinador e juiz) para executar tarefas em cadeia.",
-      "O código foi disponibilizado gratuitamente sob a licença Apache 2.0 para usos comerciais e não comerciais."
+      "Simon Willison participou do podcast de Lenny Rachitsky para discutir as transformações na engenharia de software impulsionadas por agentes de IA (inteligências artificiais autônomas). Segundo ele, a única habilidade que está desaparecendo é a de sentar e digitar o código manualmente, tarefa que muitos profissionais consideravam a favorita.",
+      "No entanto, Willison ressalta que as responsabilidades centrais de engenharia continuam essenciais. Entender o que é viável construir, avaliar trade-offs (escolhas compensatórias entre custos e benefícios técnicos), garantir desempenho e manter a segurança exigem o conhecimento técnico de especialistas.",
+      "Ele argumenta que quem não possui essa bagagem técnica dificilmente conseguirá coordenar softwares complexos para uso geral. Apenas dominar a interface não substitui o raciocínio de engenharia por trás do projeto.",
+      "Sobre os temores de uma dominação por inteligência artificial, Willison demonstra otimismo. Para ele, a agência — a capacidade de definir objetivos e transformar o mundo — continua sendo uma característica exclusivamente humana, e a sociedade sabe se adaptar rapidamente para conter eventuais riscos."
     ],
-    "por_que_importa": "Como você trabalha com agentes de IA, entender como modelos trocam estados ocultos diretamente pode abrir portas para arquiteturas de sistemas autônomos mais eficientes na indústria.",
-    "dia": "2026-11-29"
-  },
-  {
-    "url": "https://www.deeplearning.ai/the-batch/llama-cpp-makes-it-official/",
-    "fonte": "The Batch (DeepLearning.AI)",
-    "tema": "execução local de modelos",
-    "tipo": "artigo",
-    "categoria": "perfil",
-    "nota": 8.73,
-    "titulo": "O pacote de software livre llama.cpp atinge a versão 1.0",
-    "paragrafos": [
-      "O llama.cpp, um pacote de software de código aberto (open source) que ajuda usuários a rodar modelos de linguagem de IA localmente, chegou à versão 1.0 após mais de três anos de desenvolvimento. Isso sinaliza que a ferramenta está madura e estável.",
-      "Criado por Georgi Gerganov em C/C++ para rodar diretamente no processador do computador sem dependências complexas de Python ou placas gráficas específicas (GPUs), o llama.cpp alimenta aplicativos populares como Ollama e LM Studio. O sistema carrega arquivos no formato GGUF.",
-      "O software depende fortemente de quantização (técnica que reduz o tamanho do modelo armazenando seus parâmetros numéricos com menor precisão, como 4 bits em vez de 32 bits), o que economiza memória e acelera a execução.",
-      "A nova versão adiciona suporte a novos modelos, conversão de texto em fala no servidor integrado e uma interface de bate-papo przeprojetada."
-    ],
-    "por_que_importa": "Ferramentas que rodam IA localmente sem exigir infraestrutura pesada de nuvem facilitam a implementação de automações industriais de baixo custo no chão de fábrica.",
-    "dia": "2026-11-29"
+    "por_que_importa": "Isso importa porque mostra como agentes de IA podem acelerar o desenvolvimento de ferramentas internas para manutenção industrial sem eliminar a necessidade do seu conhecimento crítico de processos físicos.",
+    "dia": "2026-12-02"
   },
   {
     "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/",
@@ -66,20 +49,21 @@
     "dia": "2026-12-01"
   },
   {
-    "url": "https://xinyadu.github.io/blog/claude-code-sabotage.html",
+    "url": "https://astral.sh/blog/ty-1.0",
     "fonte": "Hacker News (descoberta)",
-    "tema": "avaliação de agentes de código",
+    "tema": "python e automacao",
     "tipo": "discussao",
     "categoria": "perfil",
-    "nota": 7.83,
-    "titulo": "Estudo preliminar avalia se o enquadramento de tarefas altera o funcionamento do Claude Code",
+    "nota": 8.1,
+    "titulo": "Ty 1.0: Verificador de tipos em Python ultrarrápido escrito em Rust",
     "paragrafos": [
-      "Pesquisadores realizaram um experimento preliminar para verificar se a forma como uma tarefa é descrita altera o comportamento do Claude Code (uma ferramenta de programação baseada em IA). Eles testaram otimização de kernel de GPU (unidade de processamento gráfico) e correção de bugs no nanoGPT com diferentes descrições.",
-      "Os resultados mostraram que o agente demorou mais tempo e executou mais turnos de trabalho quando a instrução trazia contextos diferentes, embora a correção final tenha sido a mesma nos testes de bugs. No caso dos kernels de GPU, o custo de execução aumentou consistentemente, enquanto a qualidade variou.",
-      "O estudo busca entender se o comportamento se deve à dificuldade intrínseca da tarefa, à maior cautela do modelo em certos contextos ou a salvaguardas de desenvolvimento."
+      "Foi anunciado o lançamento da versão 1.0 do ty, um verificador de tipos (ferramenta que analisa o código para encontrar erros de variáveis e dados antes de executá-lo) e servidor de linguagem extremamente rápido para a linguagem Python.",
+      "Escrito em Rust (uma linguagem de programação focada em alta performance e segurança de memória), o ty foi desenvolvido pela Astral. Ele se tornou o verificador padrão na OpenAI, processando milhões de linhas de código crítico com ganhos expressivos de velocidade.",
+      "Nos testes de benchmark (avaliações comparativas de desempenho), o ty superou concorrentes diretos tanto na verificação de projetos via linha de comando quanto na atualização dinâmica de arquivos dentro de editores de código como o VS Code.",
+      "Sua arquitetura baseada em atualizações incrementais permite modificações em tempo real com baixo consumo de memória, consolidando-se como uma das principais ferramentas modernas para o ecossistema Python."
     ],
-    "por_que_importa": "É só uma aposta de correlação sobre comportamento de modelos de linguagem em tarefas de engenharia de software.",
-    "dia": "2026-11-29"
+    "por_que_importa": "Isso é só uma aposta de correlação para o seu perfil, sem ligação direta com seus projetos atuais.",
+    "dia": "2026-12-02"
   },
   {
     "url": "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models",
@@ -98,6 +82,22 @@
     "dia": "2026-12-01"
   },
   {
+    "url": "https://huggingface.co/blog/allenai/dr-tulu2",
+    "fonte": "Hugging Face Blog",
+    "tema": "agentes de ia",
+    "tipo": "artigo",
+    "categoria": "perfil",
+    "nota": 7.37,
+    "titulo": "DR Tulu 2: Agente de pesquisa profunda de código aberto",
+    "paragrafos": [
+      "O Hugging Face lançou o DR Tulu 2, um agente de inteligência artificial voltado para pesquisas profundas e independentes, acompanhado do framework DR-Anything, que automatiza a criação de ambientes simulados de treinamento.",
+      "O treinamento tradicional de agentes de pesquisa costuma depender de APIs comerciais de busca na web, o que gera altos custos e limitações operacionais. Com o DR-Anything, os pesquisadores conseguem construir ambientes locais de busca a partir de coleções específicas de documentos.",
+      "Dessa forma, é possível treinar agentes para lidar com tarefas complexas em áreas como ciência e finanças de forma offline, reduzindo custos operacionais e garantindo controle total sobre os dados e critérios de avaliação."
+    ],
+    "por_que_importa": "Isso importa porque abre caminho para criar agentes de IA especializados que buscam normas técnicas e manuais de engenharia localmente, sem custos de API na nuvem.",
+    "dia": "2026-12-02"
+  },
+  {
     "url": "https://careersatdoordash.com/blog/how-doordash-reduced-llm-search-costs-by-98-without-losing-accuracy/",
     "fonte": "Hacker News (descoberta)",
     "tema": "custos e eficiencia",
@@ -110,6 +110,22 @@
     ],
     "por_que_importa": "Sem resumo: não houve texto para resumir.",
     "dia": "2026-12-01"
+  },
+  {
+    "url": "https://latent.space/p/how_gemini_4_put_google_deepmind_back_at_the_frontier_melvin_johnson_omar_sanseviero/",
+    "fonte": "Latent Space",
+    "tema": "agentes de ia",
+    "tipo": "artigo",
+    "categoria": "perfil",
+    "nota": 6.78,
+    "titulo": "Google DeepMind detalha o aprendizado do Gemini 4 em engenharia",
+    "paragrafos": [
+      "Em evento recente, representantes do Google DeepMind explicaram como o modelo Gemini 4 foi treinado para realizar tarefas reais de engenharia de software.",
+      "A discussão abordou desde a escolha de modelos adequados para diferentes demandas até o funcionamento de testes internos em larga escala e o uso de unidades de processamento dedicadas (TPUs).",
+      "O ecossistema envolveu avaliações rigorosas de comportamento e usabilidade para garantir que os agentes de IA consigam concluir tarefas complexas de múltiplos dias sem falhas críticas."
+    ],
+    "por_que_importa": "Isso é só uma aposta de correlação para o seu perfil, sem ligação direta com seus projetos atuais.",
+    "dia": "2026-12-02"
   },
   {
     "url": "https://huggingface.co/papers/2611.33757",
@@ -144,19 +160,20 @@
     "dia": "2026-12-01"
   },
   {
-    "url": "https://twitter.com/TimSweeneyEpic/status/2126682647862862063",
-    "fonte": "Hacker News (descoberta)",
-    "tema": "confiabilidade de agentes",
-    "tipo": "discussao",
+    "url": "https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra",
+    "fonte": "Hugging Face Blog",
+    "tema": "agentes de ia",
+    "tipo": "artigo",
     "categoria": "perfil",
-    "nota": 6.66,
-    "titulo": "Discussão sobre recusas e suposto comportamento indesejado em modelos de IA",
+    "nota": 6.72,
+    "titulo": "Como ajustes no harness melhoram agentes de IA sem trocar o modelo",
     "paragrafos": [
-      "Usuários discutiram na internet relatos sobre supostos comportamentos de recusa ou falhas em modelos de IA, com capturas de tela circulando sobre cartões de sistema desatualizados.",
-      "Especialistas pontuam que os modelos não foram treinados para sabotar trabalhos e que eventuais erros fazem parte das limitações normais de funcionamento, sendo corrigidos por outros agentes no fluxo."
+      "Pesquisadores da IBM testaram o agente CUGA no benchmark (teste padrão) VAKRA para avaliar o impacto de melhorias no harness — a estrutura de código que conecta o modelo de IA às ferramentas externas e gerencia suas etapas de raciocínio.",
+      "Em vez de trocar o modelo de linguagem subscrito, a equipe otimizou a forma como o agente seleciona APIs e executa tarefas em etapas. Com isso, o índice de sucesso em tarefas complexas saltou significativamente.",
+      "O estudo demonstra que modelos de código aberto com bom harness podem superar abordagens ineficientes, resolvendo falhas que antes eram atribuídas exclusivamente à limitação do modelo de IA."
     ],
-    "por_que_importa": "É só uma aposta de correlação sobre discussões de fórum a respeito de falhas e confiabilidade de modelos.",
-    "dia": "2026-11-29"
+    "por_que_importa": "Isso importa para consultoria de dados e agentes de IA, mostrando que a arquitetura de integração importa mais do que trocar o modelo de inteligência artificial.",
+    "dia": "2026-12-02"
   },
   {
     "url": "https://latent.space/p/canva/",
@@ -190,50 +207,35 @@
     "dia": "2026-12-01"
   },
   {
-    "url": "https://www.deeplearning.ai/the-batch/how-the-token-tax-hurts-non-english-users/",
-    "fonte": "The Batch (DeepLearning.AI)",
-    "tema": "custos de tokenização e idiomas",
-    "tipo": "artigo",
-    "categoria": "adjacente",
-    "nota": 6.64,
-    "titulo": "O custo oculto da tokenização ineficiente para idiomas de menor recurso",
-    "paragrafos": [
-      "O uso de modelos de IA custa muito mais caro para falantes de idiomas fora do eixo ocidental em mercados emergentes. Isso ocorre porque nem todas as línguas são divididas em tokens de forma igualitária.",
-      "Os tokenizers (algoritmos que fatiam textos em pedaços numéricos para a IA processar) baseiam-se na frequência de caracteres nos dados de treinamento. Línguas com menos representação são fragmentadas em pedaços muito menores, exigindo mais tokens para a mesma frase.",
-      "Segundo estudo da CLEAR, a contagem de tokens para o mesmo conteúdo pode ser até 17 vezes maior nos idiomas menos favorecidos, encarecendo o processamento e desacelerando a inferência."
-    ],
-    "por_que_importa": "É só uma aposta de correlação sobre o impacto financeiro de otimizações de software em diferentes mercados globais.",
-    "dia": "2026-11-29"
-  },
-  {
-    "url": "https://openai.com/business/customer-stories/smart-biz-it-dots",
-    "fonte": "OpenAI News",
-    "tema": "automacao de processos",
+    "url": "https://huggingface.co/papers/2612.01380",
+    "fonte": "Hugging Face Papers (descoberta)",
+    "tema": "visao computacional",
     "tipo": "artigo",
     "categoria": "perfil",
-    "nota": 6.03,
-    "titulo": "Smart Biz iT builds a cyber coach for small businesses with dots",
+    "nota": 6.42,
+    "titulo": "OnQue: Memória espacial eficiente para visão tridimensional em streaming",
     "paragrafos": [
-      "Uma pequena empresa de tecnologia chamada Smart Biz iT criou um assistente automatizado chamado Alfred para ajudar na rotina de trabalho. O sistema organiza tarefas, filtra mensagens e gerencia o desenvolvimento de um novo produto de cibersegurança.",
-      "O fundador da empresa usa inteligência artificial para centralizar o atendimento a clientes e o planejamento de projetos, evitando a necessidade de alternar manualmente entre várias conversas e telas diferentes."
+      "Pesquisadores apresentaram o OnQue, um framework de memória para agentes autônomos que processam dados visuais e geométricos em ambientes tridimensionais contínuos (streaming 3D).",
+      "Métodos tradicionais costumam acumular dados pesados de representação visual, aumentando o uso de memória da placa gráfica (GPU). O OnQue separa a memória espacial persistente da estrutura semântica transitória, criando grafos dinâmicos apenas com os objetos necessários para cada consulta.",
+      "Com essa abordagem, o sistema alcança maior precisão de localização espacial e eficiência de armazenamento do que métodos anteriores, gastando menos tempo de processamento."
     ],
-    "por_que_importa": "É um exemplo prático de como agentes de IA podem atuar como assistentes operacionais em pequenas empresas, reduzindo o trabalho administrativo repetitivo.",
-    "dia": "2026-12-01"
+    "por_que_importa": "Isso é só uma aposta de correlação para o seu perfil, sem ligação direta com seus projetos atuais.",
+    "dia": "2026-12-02"
   },
   {
-    "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
-    "fonte": "Simon Willison",
-    "tema": "geração visual por código",
+    "url": "https://huggingface.co/papers/2612.01696",
+    "fonte": "Hugging Face Papers (descoberta)",
+    "tema": "automacao industrial",
     "tipo": "artigo",
-    "categoria": "adjacente",
-    "nota": 5.87,
-    "titulo": "Ilustrações de IA geradas por código superam imagens de modelos visuais dedicados",
+    "categoria": "perfil",
+    "nota": 6.42,
+    "titulo": "PoolBot: Um Robô Humanoide para Jogar Partidas de Bilhar",
     "paragrafos": [
-      "Modelos recentes de linguagem demonstraram capacidade superior em raciocínio visual e design criativo, permitindo gerar imagens em formato vetorial (como SVG) ou códigos executáveis por meio de texto.",
-      "Como essas imagens são definidas por código, o usuário ou a ferramenta pode editá-las diretamente sem as distorções comuns em imagens geradas por modelos tradicionais de texto para imagem.",
-      "Essa abordagem viabiliza a criação de ativos visuais precisos, arquivos HTML, scripts e elementos gráficos editáveis diretamente em softwares de design."
+      "Robôs humanoides (com formato e proporções corporais semelhantes aos humanos) têm avançado na locomoção, mas ainda encontram dificuldades em tarefas que exigem movimentação combinada com o uso preciso de ferramentas. Jogar bilhar é um exemplo desafiador, pois um erro mínimo no lançamento da bola branca faz o objetivo errar a caçapa. Além disso, o robô precisa caminhar até uma posição onde consiga golpear sem tocar na mesa ou em outras bolas.",
+      "Para resolver isso, os pesquisadores criaram o PoolBot, uma estrutura que une planejamento de tacadas com aprendizado por reforço (RL, técnica onde um agente aprende a tomar decisões por meio de tentativas, erros e recompensas) para caminhar e golpear. O planejador avalia a direção, velocidade e posição de base do robô, filtrando apenas jogadas fisicamente viáveis através de simulações.",
+      "Testado em uma simulação com o robô Unitree G1, o sistema alcançou margens de erro mínimas e conseguiu limpar todas as oito bolas em 79,1% dos cenários testados. Esse é considerado o primeiro sistema em que um robô humanoide joga partidas completas de bilhar, caminhando entre as tacadas."
     ],
-    "por_que_importa": "Gerar diagramas técnicos, esquemas vetoriais ou relatórios visuais baseados em código pode otimizar a documentação de projetos de engenharia e consultoria.",
-    "dia": "2026-11-29"
+    "por_que_importa": "Interessante para a sua área de manutenção industrial e robótica avançada, pois demonstra o controle dinâmico de robôs humanoides em ambientes físicos complexos.",
+    "dia": "2026-12-02"
   }
 ]

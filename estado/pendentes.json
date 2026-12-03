@@ -49,6 +49,22 @@
     "dia": "2026-12-01"
   },
   {
+    "url": "https://huggingface.co/blog/allenai/molmoweb2",
+    "fonte": "Hugging Face Blog",
+    "tema": "agentes de ia",
+    "tipo": "artigo",
+    "categoria": "perfil",
+    "nota": 8.15,
+    "titulo": "MolmoWeb 2: Agentes visuais de navegação web de código aberto",
+    "paragrafos": [
+      "A Hugging Face e a AllenAI lançaram o MolmoWeb 2, uma família de agentes visuais de IA (inteligência artificial) voltados para navegar na internet e realizar tarefas longas de forma autônoma. Agentes visuais são sistemas capazes de interagir com páginas da web da mesma forma que humanos, usando cliques, digitação e rolagem.",
+      "A nova versão utiliza aprendizado por reforço, um método de treinamento onde o modelo aprende por tentativa e erro ao receber recompensas ou punições. Essa abordagem, somada a dados mais complexos de treinamento e a filtros de segurança, permitiu que a versão maior, o MolmoWeb 2 27B (com 27 bilhões de parâmetros, que são as variáveis ajustáveis do modelo), superasse modelos proprietários em tarefas específicas de navegação e recusasse pedidos maliciosos com alta precisão.",
+      "Os desenvolvedores liberaram abertamente os pesos dos modelos (os arquivos gerados pelo treinamento que contêm o conhecimento da rede neural), os dados e o código para que qualquer equipe possa adaptar os agentes aos seus próprios fluxos de trabalho na web."
+    ],
+    "por_que_importa": "Importante para o seu perfil em agentes de IA, pois oferece uma base aberta para automatizar fluxos complexos em portais industriais ou sistemas web legados sem depender de APIs fechadas.",
+    "dia": "2026-12-03"
+  },
+  {
     "url": "https://astral.sh/blog/ty-1.0",
     "fonte": "Hacker News (descoberta)",
     "tema": "python e automacao",
@@ -64,6 +80,22 @@
     ],
     "por_que_importa": "Isso é só uma aposta de correlação para o seu perfil, sem ligação direta com seus projetos atuais.",
     "dia": "2026-12-02"
+  },
+  {
+    "url": "https://ut-infraai.github.io/2026/12/01/agent-harnesses-need-their-ebpf/",
+    "fonte": "Hacker News (descoberta)",
+    "tema": "agentes de ia",
+    "tipo": "discussao",
+    "categoria": "perfil",
+    "nota": 7.77,
+    "titulo": "A necessidade do eBPF em estruturas de controle de agentes de IA",
+    "paragrafos": [
+      "Sistemas de agentes de codificação autônomos tornaram-se viáveis para sintetizar sistemas inteiros, mas sua manutenção e auditoria continuam complexas. As estruturas que controlam esses agentes (os chamados agent harnesses) gerenciam sandboxing (ambientes isolados de execução), permissões e integrações de ferramentas com regras rígidas definidas por desenvolvedores humanos.",
+      "Com a evolução dos agentes para tarefas científicas e de longa duração, pesquisadores estudam permitir que os próprios agentes adaptem seus controles de execução em tempo de execução, inspirando-se em exokernels (arquiteturas de sistemas operacionais que isolam recursos e deixam as aplicações definirem suas políticas). No entanto, políticas mal escritas por agentes em ambientes industriais ou de desenvolvimento podem gerar custos altos e falhas graves para o operador humano.",
+      "Para resolver isso, pesquisadores propõem o uso de eBPF (Extended Berkeley Packet Filter, uma tecnologia de núcleo de sistema operacional que executa programas com segurança em modo privilegiado) como o modelo de proteção ideal em estruturas extensíveis de agentes, garantindo flexibilidade com segurança."
+    ],
+    "por_que_importa": "É só uma aposta de correlação sem ligação direta imediata com manutenção industrial ou engenharia mecânica.",
+    "dia": "2026-12-03"
   },
   {
     "url": "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models",
@@ -110,6 +142,21 @@
     ],
     "por_que_importa": "Sem resumo: não houve texto para resumir.",
     "dia": "2026-12-01"
+  },
+  {
+    "url": "https://openai.com/business/customer-stories/leave-a-nest",
+    "fonte": "OpenAI News",
+    "tema": "automacao de processos",
+    "tipo": "artigo",
+    "categoria": "perfil",
+    "nota": 6.93,
+    "titulo": "O uso de agentes de IA ('dots') para auditoria de apresentações",
+    "paragrafos": [
+      "George Yoshida, CIO (diretor de informação) da Leave a Nest, relatou que seu 'dot' (um agente de IA proativo da OpenAI) identificou de forma autônoma uma divergência em um slide do Google Slides. O agente cruzou informações discutidas no aplicativo de mensagens Slack com o conteúdo da apresentação e enviou um alerta corrigindo a informação desatualizada sobre o tamanho máximo de arquivos HTML.",
+      "A empresa Leave a Nest utiliza ferramentas como o Codex (um modelo focado em código) para acelerar o desenvolvimento de conhecimento técnico e conectar pesquisadores a oficinas mecânicas para a fabricação de protótipos de engenharia."
+    ],
+    "por_que_importa": "Interessante para consultoria de dados e automação de rotinas de engenharia, mostrando como agentes proativos podem auditar documentações técnicas e apresentações de projetos.",
+    "dia": "2026-12-03"
   },
   {
     "url": "https://latent.space/p/how_gemini_4_put_google_deepmind_back_at_the_frontier_melvin_johnson_omar_sanseviero/",
@@ -176,66 +223,18 @@
     "dia": "2026-12-02"
   },
   {
-    "url": "https://latent.space/p/canva/",
-    "fonte": "Latent Space",
-    "tema": "agentes de ia",
-    "tipo": "artigo",
-    "categoria": "perfil",
-    "nota": 6.65,
-    "titulo": "How Canva Competes in the AI Era: Models, Evals & MCP",
-    "paragrafos": [
-      "A plataforma de design Canva mantém sua competitividade no ecossistema de inteligência artificial através do lançamento de modelos próprios, avaliações constantes de feedback de usuários e conexões via MCP.",
-      "Sua ferramenta inicial de geração de imagens, o Canva Craft, foca em baixo custo por imagem em comparação com concorrentes da OpenAI e Microsoft.",
-      "A vantagem competitiva da empresa reside na granularidade dos dados de preferência coletados diretamente de milhões de usuários ativos em seu editor gráfico proprietário."
-    ],
-    "por_que_importa": "É só uma aposta de correlação sobre estratégias de plataformas para reter usuários frente a concorrentes globais de inteligência artificial.",
-    "dia": "2026-12-01"
-  },
-  {
-    "url": "https://openai.com/business/customer-stories/netomi-2026",
+    "url": "https://openai.com/index/expanding-our-salesforce-partnership",
     "fonte": "OpenAI News",
-    "tema": "agentes de ia",
+    "tema": "automacao de processos",
     "tipo": "artigo",
     "categoria": "perfil",
-    "nota": 6.65,
-    "titulo": "Netomi unlocks the agentic web for the enterprise",
+    "nota": 6.66,
+    "titulo": "Parceria expandida entre OpenAI e Salesforce para fluxos corporativos",
     "paragrafos": [
-      "A empresa Netomi lançou uma ferramenta chamada ADX Studio para grandes negócios. Em vez de usar páginas de internet tradicionais e estáticas onde os clientes clicam em menus fixos, o sistema cria a experiência digital em tempo real enquanto o usuário navega.",
-      "Para fazer isso, a tecnologia usa inteligência artificial avançada para antecipar o comportamento dos clientes e equilibrar as metas de diferentes departamentos da empresa — como marketing, vendas e suporte — de forma simultânea e automática."
+      "A OpenAI e a Salesforce expandiram sua parceria para integrar ferramentas de vendas, marketing e operações diretamente no ChatGPT e nos 'dots' (agentes autônomos da OpenAI). Além disso, a Salesforce disponibilizará o ChatGPT Enterprise e o Codex para todos os seus desenvolvedores e trabalhadores do conhecimento.",
+      "Com o novo plugin da Salesforce em versão beta (fase de testes), equipes comerciais podem conversar por voz sobre dados de clientes no ChatGPT e delegar tarefas contínuas aos agentes, que preparam materiais e acompanham o andamento dos negócios de forma autônoma."
     ],
-    "por_que_importa": "Para a sua consultoria de dados, mostra como interfaces de software estão migrando de telas estáticas para fluxos gerados por inteligência artificial em tempo real.",
-    "dia": "2026-12-01"
-  },
-  {
-    "url": "https://huggingface.co/papers/2612.01380",
-    "fonte": "Hugging Face Papers (descoberta)",
-    "tema": "visao computacional",
-    "tipo": "artigo",
-    "categoria": "perfil",
-    "nota": 6.42,
-    "titulo": "OnQue: Memória espacial eficiente para visão tridimensional em streaming",
-    "paragrafos": [
-      "Pesquisadores apresentaram o OnQue, um framework de memória para agentes autônomos que processam dados visuais e geométricos em ambientes tridimensionais contínuos (streaming 3D).",
-      "Métodos tradicionais costumam acumular dados pesados de representação visual, aumentando o uso de memória da placa gráfica (GPU). O OnQue separa a memória espacial persistente da estrutura semântica transitória, criando grafos dinâmicos apenas com os objetos necessários para cada consulta.",
-      "Com essa abordagem, o sistema alcança maior precisão de localização espacial e eficiência de armazenamento do que métodos anteriores, gastando menos tempo de processamento."
-    ],
-    "por_que_importa": "Isso é só uma aposta de correlação para o seu perfil, sem ligação direta com seus projetos atuais.",
-    "dia": "2026-12-02"
-  },
-  {
-    "url": "https://huggingface.co/papers/2612.01696",
-    "fonte": "Hugging Face Papers (descoberta)",
-    "tema": "automacao industrial",
-    "tipo": "artigo",
-    "categoria": "perfil",
-    "nota": 6.42,
-    "titulo": "PoolBot: Um Robô Humanoide para Jogar Partidas de Bilhar",
-    "paragrafos": [
-      "Robôs humanoides (com formato e proporções corporais semelhantes aos humanos) têm avançado na locomoção, mas ainda encontram dificuldades em tarefas que exigem movimentação combinada com o uso preciso de ferramentas. Jogar bilhar é um exemplo desafiador, pois um erro mínimo no lançamento da bola branca faz o objetivo errar a caçapa. Além disso, o robô precisa caminhar até uma posição onde consiga golpear sem tocar na mesa ou em outras bolas.",
-      "Para resolver isso, os pesquisadores criaram o PoolBot, uma estrutura que une planejamento de tacadas com aprendizado por reforço (RL, técnica onde um agente aprende a tomar decisões por meio de tentativas, erros e recompensas) para caminhar e golpear. O planejador avalia a direção, velocidade e posição de base do robô, filtrando apenas jogadas fisicamente viáveis através de simulações.",
-      "Testado em uma simulação com o robô Unitree G1, o sistema alcançou margens de erro mínimas e conseguiu limpar todas as oito bolas em 79,1% dos cenários testados. Esse é considerado o primeiro sistema em que um robô humanoide joga partidas completas de bilhar, caminhando entre as tacadas."
-    ],
-    "por_que_importa": "Interessante para a sua área de manutenção industrial e robótica avançada, pois demonstra o controle dinâmico de robôs humanoides em ambientes físicos complexos.",
-    "dia": "2026-12-02"
+    "por_que_importa": "Importante para consultoria de dados, pois ilustra como plataformas corporativas unificam dados de clientes e engenharia com agentes autônomos de IA.",
+    "dia": "2026-12-03"
   }
 ]

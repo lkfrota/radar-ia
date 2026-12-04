@@ -17,38 +17,6 @@
     "dia": "2026-12-02"
   },
   {
-    "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/",
-    "fonte": "Google AI Blog",
-    "tema": "agentes de ia",
-    "tipo": "artigo",
-    "categoria": "perfil",
-    "nota": 8.6,
-    "titulo": "How agents are reshaping software engineering",
-    "paragrafos": [
-      "Varun Mohan, lider do Google Antigravity no Google DeepMind, apresentou novos recursos voltados para agentes autônomos de inteligência artificial em programação, chamados Orchestrator, /swarm e Remote Agents.",
-      "Essas ferramentas coordenam modelos avançados de linguagem, como a família Gemini 4, para lidar com planejamento, execução e testes de forma automatizada ao longo de múltiplos repositórios de código.",
-      "O próprio Mohan utiliza o ambiente para otimizar o Antigravity, permitindo que o sistema execute a si mesmo, analise logs e ajude em tarefas complexas de análise de dados operacionais e correções de bugs."
-    ],
-    "por_que_importa": "Isso importa diretamente para agentes de IA aplicados a ambientes industriais, onde sistemas autônomos gerenciam diagnósticos complexos de equipamentos.",
-    "dia": "2026-12-01"
-  },
-  {
-    "url": "https://www.oneusefulthing.org/p/the-organizational-ai-gap",
-    "fonte": "One Useful Thing (Ethan Mollick)",
-    "tema": "produtividade com ia",
-    "tipo": "artigo",
-    "categoria": "perfil",
-    "nota": 8.4,
-    "titulo": "The Organizational AI Gap",
-    "paragrafos": [
-      "Empresas de diversos setores relatam que pequenas equipes de duas ou três pessoas conseguem ser de dez a cem vezes mais produtivas utilizando inteligência artificial.",
-      "No entanto, isso não gera um boom de produtividade corporativa geral, gerando conflitos políticos e organizacionais internos sobre como coordenar e treinar o restante da força de trabalho.",
-      "O principal obstáculo é que as ferramentas de inteligência artificial atuais funcionam como tecnologias individuais, focadas em um usuário por vez, enquanto estruturas corporativas exigem colaboração sistêmica."
-    ],
-    "por_que_importa": "É só uma aposta de correlação sobre como gargalos corporativos de adoção de IA espelham a dificuldade de integrar novas tecnologias em chão de fábrica tradicional.",
-    "dia": "2026-12-01"
-  },
-  {
     "url": "https://huggingface.co/blog/allenai/molmoweb2",
     "fonte": "Hugging Face Blog",
     "tema": "agentes de ia",
@@ -82,6 +50,21 @@
     "dia": "2026-12-02"
   },
   {
+    "url": "https://drawsolve.com/blog/building-with-ai",
+    "fonte": "Hacker News (descoberta)",
+    "tema": "aplicação de ia",
+    "tipo": "discussao",
+    "categoria": "perfil",
+    "nota": 7.83,
+    "titulo": "I quit big tech to build with AI",
+    "paragrafos": [
+      "Um ex-engenheiro de design de produto da Apple largou o emprego em abril para descobrir quanta utilidade real conseguiria extrair da inteligência artificial escrevendo código. Após cinco meses de jornadas superiores a 100 horas semanais e mais de 300 mil linhas de código geradas, ele lançou o DrawSolve, um aplicativo amplo de engenharia que executa em minutos o que antes levava dias.",
+      "Segundo o autor, a experiência derrubou tanto o pessimismo quanto o exagero da propaganda atual. A inteligência artificial removeu o trabalho repetitivo e a parte mecânica da programação, deixando para o humano apenas as decisões arquiteturais difíceis e a resolução de gargalos lógicos fundamentais."
+    ],
+    "por_que_importa": "Isso importa porque mostra como engenheiros sem formação profunda em software podem usar agentes de IA para automatizar cálculos complexos, perfil muito útil na consultoria de dados e na manutenção industrial.",
+    "dia": "2026-12-04"
+  },
+  {
     "url": "https://ut-infraai.github.io/2026/12/01/agent-harnesses-need-their-ebpf/",
     "fonte": "Hacker News (descoberta)",
     "tema": "agentes de ia",
@@ -98,22 +81,6 @@
     "dia": "2026-12-03"
   },
   {
-    "url": "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models",
-    "fonte": "Hugging Face Blog",
-    "tema": "analise de documentos",
-    "tipo": "artigo",
-    "categoria": "perfil",
-    "nota": 7.39,
-    "titulo": "Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion",
-    "paragrafos": [
-      "A equipe Docling da IBM lançou o Granite Docling V2, composto por dois modelos compactos de visão e linguagem para converter páginas complexas em documentos estruturados de forma integrada.",
-      "Os novos modelos mantêm elementos como tabelas, fórmulas matemáticas, códigos e listas preservados em sua ordem de leitura original, sem achatar o conteúdo em texto simples.",
-      "A versão maior (2B) prioriza a acurácia máxima, enquanto a versão menor (500M) oferece altíssima velocidade de processamento, ideal para grandes coleções de manuais técnicos e relatórios densos."
-    ],
-    "por_que_importa": "Isso importa para a consultoria de dados, facilitando a extração estruturada de especificações técnicas de manuais de máquinas e diagramas industriais.",
-    "dia": "2026-12-01"
-  },
-  {
     "url": "https://huggingface.co/blog/allenai/dr-tulu2",
     "fonte": "Hugging Face Blog",
     "tema": "agentes de ia",
@@ -128,20 +95,6 @@
     ],
     "por_que_importa": "Isso importa porque abre caminho para criar agentes de IA especializados que buscam normas técnicas e manuais de engenharia localmente, sem custos de API na nuvem.",
     "dia": "2026-12-02"
-  },
-  {
-    "url": "https://careersatdoordash.com/blog/how-doordash-reduced-llm-search-costs-by-98-without-losing-accuracy/",
-    "fonte": "Hacker News (descoberta)",
-    "tema": "custos e eficiencia",
-    "tipo": "discussao",
-    "categoria": "perfil",
-    "nota": 6.93,
-    "titulo": "DoorDash reduced LLM search costs by 98% without losing accuracy",
-    "paragrafos": [
-      "Só o título foi coletado (a fonte não entregou o texto); abra o original."
-    ],
-    "por_que_importa": "Sem resumo: não houve texto para resumir.",
-    "dia": "2026-12-01"
   },
   {
     "url": "https://openai.com/business/customer-stories/leave-a-nest",
@@ -175,36 +128,34 @@
     "dia": "2026-12-02"
   },
   {
-    "url": "https://huggingface.co/papers/2611.33757",
-    "fonte": "Hugging Face Papers (descoberta)",
+    "url": "https://latent.space/p/deep_dive_on_grok_bot_1_0_lauren_tan_matt_palmer_spacexsi/",
+    "fonte": "Latent Space",
     "tema": "agentes de ia",
     "tipo": "artigo",
     "categoria": "perfil",
-    "nota": 6.75,
-    "titulo": "TransHarness: From Benchmark Overfitting to Transferable Harness Evolution",
+    "nota": 6.78,
+    "titulo": "Deep Dive on Grok Bot 1.0",
     "paragrafos": [
-      "O método chamado TransHarness (Evolução Transferível de Harness) aprimora agentes de programação sem exigir atualizações diretas nos pesos dos modelos de inteligência artificial subjacentes.",
-      "Harness, neste contexto, refere-se ao ambiente de teste e execução que cerca o modelo. A nova técnica evita o sobreajuste (overfitting) a testes específicos, garantindo que o aprendizado seja transferível para novas tarefas.",
-      "O sistema utiliza comparações de sucesso e falha em tarefas cruzadas, alcançando pontuações superiores em benchmarks exigentes do setor de desenvolvimento de software."
+      "A equipe da SpaceXSI discutiu a aplicação prática de um robô inteligente capaz de integrar conversas internas de trabalho, participar de reuniões, capturar propostas e atribuir tarefas diretamente em ferramentas de desenvolvimento como o Cursor.",
+      "A demonstração focou em como uma ferramenta autônoma pode conectar informações perdidas em canais de comunicação à execução de tarefas técnicas, permitindo automatizar desde a verificação de bugs até a aplicação de correções."
     ],
-    "por_que_importa": "É só uma aposta de correlação sobre a estabilidade de ambientes de teste em automação avançada.",
-    "dia": "2026-12-01"
+    "por_que_importa": "É uma aposta de correlação para quem estuda agentes de IA aplicados a fluxos de trabalho reais e equipes de engenharia.",
+    "dia": "2026-12-04"
   },
   {
-    "url": "https://huggingface.co/blog/nvidia/autofa",
-    "fonte": "Hugging Face Blog",
-    "tema": "avaliacao de ia",
+    "url": "https://openai.com/business/customer-stories/intuit",
+    "fonte": "OpenAI News",
+    "tema": "agentes de ia",
     "tipo": "artigo",
     "categoria": "perfil",
-    "nota": 6.72,
-    "titulo": "AutoFA: Towards Targeted AI Improvement",
+    "nota": 6.78,
+    "titulo": "Intuit and OpenAI build NightFalcon to secure complex workflows",
     "paragrafos": [
-      "A NVIDIA apresentou o AutoFA, um kit de ferramentas de código aberto voltado para a análise sistemática de falhas em modelos de inteligência artificial, indo além de métricas agregadas de erro.",
-      "Uma falha isolada não revela por que o modelo errou, seja por má interpretação visual, exploração de atalhos lógicos ou respostas de referência incorretas.",
-      "O AutoFA categoriza modos de falha recorrentes em trajetórias complexas, ajudando a identificar se o problema exige correções nos dados de treinamento, no harness de avaliação ou no próprio modelo."
+      "A Intuit e a OpenAI desenvolveram o NightFalcon, um sistema de revisão de segurança movido a inteligência artificial para detectar falhas em fluxos de negócios complexos que cruzam múltiplos serviços e repositórios de código. O sistema conecta vulnerabilidades ao impacto comercial correspondente, facilitando o trabalho de correção pelos engenheiros.",
+      "Nos testes internos da Intuit, 87% das descobertas geradas pelo sistema foram confirmadas como vulnerabilidades reais que foram corrigidas, evidenciando a capacidade da ferramenta de rastrear brechas difíceis de mapear manualmente."
     ],
-    "por_que_importa": "Isso importa para a manutenção industrial, servindo de analogia para a análise de causa raiz de falhas em componentes mecânicos complejos.",
-    "dia": "2026-12-01"
+    "por_que_importa": "Isso importa para a manutenção industrial e gestão de ativos críticos, onde falhas de integração entre sistemas automatizados podem causar prejuízos severos.",
+    "dia": "2026-12-04"
   },
   {
     "url": "https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra",
@@ -236,5 +187,49 @@
     ],
     "por_que_importa": "Importante para consultoria de dados, pois ilustra como plataformas corporativas unificam dados de clientes e engenharia com agentes autônomos de IA.",
     "dia": "2026-12-03"
+  },
+  {
+    "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
+    "fonte": "Google AI Blog",
+    "tema": "ferramentas de ia",
+    "tipo": "artigo",
+    "categoria": "perfil",
+    "nota": 6.62,
+    "titulo": "Introducing mid-conversation instructions in the Gemini API",
+    "paragrafos": [
+      "O Google lançou uma atualização na API do Gemini que permite atualizar instruções de sistema e ferramentas no meio de uma conversa sem invalidar o cache de prompt. Isso significa que agentes autônomos podem se adaptar a novas regras e restrições durante execuções longas sem reprocessar todo o histórico.",
+      "Atualmente em versão prévia na API de Interações, a nova função evita o aumento de custos e latência que ocorria quando era necessário reescrever as instruções originais ou recorrer a artifícios para guiar o modelo em tempo de execução."
+    ],
+    "por_que_importa": "É uma melhoria técnica essencial para desenvolvedores que criam agentes de IA de longa duração, como sistemas de monitoramento em tempo real para energia solar.",
+    "dia": "2026-12-04"
+  },
+  {
+    "url": "https://www.superlogical.com/updates/rex-available-to-everyone",
+    "fonte": "Hacker News (descoberta)",
+    "tema": "ferramentas de ia",
+    "tipo": "discussao",
+    "categoria": "perfil",
+    "nota": 5.79,
+    "titulo": "Rex is now available to everyone",
+    "paragrafos": [
+      "O Rex, um terminal de computador que combina uma interface nativa com um multiplexador de tela no back-end, teve sua fase de testes encerrada e foi disponibilizado publicamente sem lista de espera para macOS, iPhone, iPad e servidores Linux, Windows e FreeBSD.",
+      "A ferramenta foi projetada para manter sessões ativas mesmo após desconexões, quedas de servidor ou reinicializações, permitindo que desenvolvedores e operadores gerenciem múltiplos processos em segundo plano de qualquer dispositivo com notificações estruturadas por estado de atividade."
+    ],
+    "por_que_importa": "É só uma aposta de correlação sobre ferramentas de linha de comando para ambientes de servidores e infraestrutura.",
+    "dia": "2026-12-04"
+  },
+  {
+    "url": "https://openai.com/business/customer-stories/pillsbury",
+    "fonte": "OpenAI News",
+    "tema": "aplicação de ia",
+    "tipo": "artigo",
+    "categoria": "adjacente",
+    "nota": 4.86,
+    "titulo": "Pillsbury is rethinking access to its collective legal knowledge",
+    "paragrafos": [
+      "O escritório de advocacia Pillsbury Winthrop Shaw Pittman implementou o ChatGPT Enterprise para permitir que seus advogados consultem rapidamente o histórico acumulado de contratos e acordos anteriores em fusões e aquisições, unindo dados passados ao julgamento humano especializado."
+    ],
+    "por_que_importa": "Isso importa para consultorias de dados e negócios que buscam extrair inteligência de bases documentais corporativas complexas.",
+    "dia": "2026-12-04"
   }
 ]

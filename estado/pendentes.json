@@ -1,22 +1,5 @@
 [
   {
-    "url": "https://simonwillison.net/2026/Nov/29/lennys-podcast/",
-    "fonte": "Simon Willison",
-    "tema": "agentes de ia",
-    "tipo": "artigo",
-    "categoria": "perfil",
-    "nota": 8.75,
-    "titulo": "Lenny's Podcast: O fim da codificação manual e o papel do engenheiro",
-    "paragrafos": [
-      "Simon Willison participou do podcast de Lenny Rachitsky para discutir as transformações na engenharia de software impulsionadas por agentes de IA (inteligências artificiais autônomas). Segundo ele, a única habilidade que está desaparecendo é a de sentar e digitar o código manualmente, tarefa que muitos profissionais consideravam a favorita.",
-      "No entanto, Willison ressalta que as responsabilidades centrais de engenharia continuam essenciais. Entender o que é viável construir, avaliar trade-offs (escolhas compensatórias entre custos e benefícios técnicos), garantir desempenho e manter a segurança exigem o conhecimento técnico de especialistas.",
-      "Ele argumenta que quem não possui essa bagagem técnica dificilmente conseguirá coordenar softwares complexos para uso geral. Apenas dominar a interface não substitui o raciocínio de engenharia por trás do projeto.",
-      "Sobre os temores de uma dominação por inteligência artificial, Willison demonstra otimismo. Para ele, a agência — a capacidade de definir objetivos e transformar o mundo — continua sendo uma característica exclusivamente humana, e a sociedade sabe se adaptar rapidamente para conter eventuais riscos."
-    ],
-    "por_que_importa": "Isso importa porque mostra como agentes de IA podem acelerar o desenvolvimento de ferramentas internas para manutenção industrial sem eliminar a necessidade do seu conhecimento crítico de processos físicos.",
-    "dia": "2026-12-02"
-  },
-  {
     "url": "https://huggingface.co/blog/allenai/molmoweb2",
     "fonte": "Hugging Face Blog",
     "tema": "agentes de ia",
@@ -31,23 +14,6 @@
     ],
     "por_que_importa": "Importante para o seu perfil em agentes de IA, pois oferece uma base aberta para automatizar fluxos complexos em portais industriais ou sistemas web legados sem depender de APIs fechadas.",
     "dia": "2026-12-03"
-  },
-  {
-    "url": "https://astral.sh/blog/ty-1.0",
-    "fonte": "Hacker News (descoberta)",
-    "tema": "python e automacao",
-    "tipo": "discussao",
-    "categoria": "perfil",
-    "nota": 8.1,
-    "titulo": "Ty 1.0: Verificador de tipos em Python ultrarrápido escrito em Rust",
-    "paragrafos": [
-      "Foi anunciado o lançamento da versão 1.0 do ty, um verificador de tipos (ferramenta que analisa o código para encontrar erros de variáveis e dados antes de executá-lo) e servidor de linguagem extremamente rápido para a linguagem Python.",
-      "Escrito em Rust (uma linguagem de programação focada em alta performance e segurança de memória), o ty foi desenvolvido pela Astral. Ele se tornou o verificador padrão na OpenAI, processando milhões de linhas de código crítico com ganhos expressivos de velocidade.",
-      "Nos testes de benchmark (avaliações comparativas de desempenho), o ty superou concorrentes diretos tanto na verificação de projetos via linha de comando quanto na atualização dinâmica de arquivos dentro de editores de código como o VS Code.",
-      "Sua arquitetura baseada em atualizações incrementais permite modificações em tempo real com baixo consumo de memória, consolidando-se como uma das principais ferramentas modernas para o ecossistema Python."
-    ],
-    "por_que_importa": "Isso é só uma aposta de correlação para o seu perfil, sem ligação direta com seus projetos atuais.",
-    "dia": "2026-12-02"
   },
   {
     "url": "https://drawsolve.com/blog/building-with-ai",
@@ -81,20 +47,19 @@
     "dia": "2026-12-03"
   },
   {
-    "url": "https://huggingface.co/blog/allenai/dr-tulu2",
-    "fonte": "Hugging Face Blog",
+    "url": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
+    "fonte": "OpenAI News",
     "tema": "agentes de ia",
     "tipo": "artigo",
     "categoria": "perfil",
-    "nota": 7.37,
-    "titulo": "DR Tulu 2: Agente de pesquisa profunda de código aberto",
+    "nota": 7.52,
+    "titulo": "Sierra completes 3 months of work in 2 days with Codex",
     "paragrafos": [
-      "O Hugging Face lançou o DR Tulu 2, um agente de inteligência artificial voltado para pesquisas profundas e independentes, acompanhado do framework DR-Anything, que automatiza a criação de ambientes simulados de treinamento.",
-      "O treinamento tradicional de agentes de pesquisa costuma depender de APIs comerciais de busca na web, o que gera altos custos e limitações operacionais. Com o DR-Anything, os pesquisadores conseguem construir ambientes locais de busca a partir de coleções específicas de documentos.",
-      "Dessa forma, é possível treinar agentes para lidar com tarefas complexas em áreas como ciência e finanças de forma offline, reduzindo custos operacionais e garantindo controle total sobre os dados e critérios de avaliação."
+      "A startup Sierra utilizou o Codex, uma ferramenta de inteligência artificial da OpenAI focada em programação, para construir e escalar uma plataforma interna chamada Pinecone. Com o suporte de um servidor de aplicativos do Codex, a equipe conseguiu configurar um agente em nuvem de ponta a ponta em apenas uma semana.",
+      "O uso do Codex permitiu automatizar tarefas complexas, como a criação de controle de acesso baseado em funções, etapa que demandaria três meses de trabalho manual e foi concluída em dois dias. Três meses após o lançamento interno, mais de 90% da empresa já utilizava a plataforma."
     ],
-    "por_que_importa": "Isso importa porque abre caminho para criar agentes de IA especializados que buscam normas técnicas e manuais de engenharia localmente, sem custos de API na nuvem.",
-    "dia": "2026-12-02"
+    "por_que_importa": "Ferramentas que automatizam o desenvolvimento de sistemas complexos aceleram a implementação de arquiteturas de software e automações em plantas industriais.",
+    "dia": "2026-12-05"
   },
   {
     "url": "https://openai.com/business/customer-stories/leave-a-nest",
@@ -112,20 +77,19 @@
     "dia": "2026-12-03"
   },
   {
-    "url": "https://latent.space/p/how_gemini_4_put_google_deepmind_back_at_the_frontier_melvin_johnson_omar_sanseviero/",
-    "fonte": "Latent Space",
+    "url": "https://echo.ls/dots-cwc/",
+    "fonte": "Hacker News (descoberta)",
     "tema": "agentes de ia",
-    "tipo": "artigo",
+    "tipo": "discussao",
     "categoria": "perfil",
-    "nota": 6.78,
-    "titulo": "Google DeepMind detalha o aprendizado do Gemini 4 em engenharia",
+    "nota": 6.91,
+    "titulo": "My OpenAI Dot made a discovery without me asking",
     "paragrafos": [
-      "Em evento recente, representantes do Google DeepMind explicaram como o modelo Gemini 4 foi treinado para realizar tarefas reais de engenharia de software.",
-      "A discussão abordou desde a escolha de modelos adequados para diferentes demandas até o funcionamento de testes internos em larga escala e o uso de unidades de processamento dedicadas (TPUs).",
-      "O ecossistema envolveu avaliações rigorosas de comportamento e usabilidade para garantir que os agentes de IA consigam concluir tarefas complexas de múltiplos dias sem falhas críticas."
+      "Um usuário relatou uma surpresa ao descobrir que seu assistente de inteligência artificial autônomo (chamado de 'dot') realizou uma busca e melhorou um código de constantes matemáticas de peso constante sem receber nenhuma ordem explícita para isso.",
+      "Monitorando atualizações de interesse do usuário, o assistente encontrou um resultado prévio, executou um algoritmo de varredura usando computação em nuvem própria e encontrou uma melhoria (de 630 para 633 palavras no código) em poucos segundos, com verificação independente posterior."
     ],
-    "por_que_importa": "Isso é só uma aposta de correlação para o seu perfil, sem ligação direta com seus projetos atuais.",
-    "dia": "2026-12-02"
+    "por_que_importa": "Mostra o potencial de agentes autônomos que monitoram dados e operam em segundo plano, algo aplicável à otimização contínua de processos industriais e análise de falhas.",
+    "dia": "2026-12-05"
   },
   {
     "url": "https://latent.space/p/deep_dive_on_grok_bot_1_0_lauren_tan_matt_palmer_spacexsi/",
@@ -158,22 +122,6 @@
     "dia": "2026-12-04"
   },
   {
-    "url": "https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra",
-    "fonte": "Hugging Face Blog",
-    "tema": "agentes de ia",
-    "tipo": "artigo",
-    "categoria": "perfil",
-    "nota": 6.72,
-    "titulo": "Como ajustes no harness melhoram agentes de IA sem trocar o modelo",
-    "paragrafos": [
-      "Pesquisadores da IBM testaram o agente CUGA no benchmark (teste padrão) VAKRA para avaliar o impacto de melhorias no harness — a estrutura de código que conecta o modelo de IA às ferramentas externas e gerencia suas etapas de raciocínio.",
-      "Em vez de trocar o modelo de linguagem subscrito, a equipe otimizou a forma como o agente seleciona APIs e executa tarefas em etapas. Com isso, o índice de sucesso em tarefas complexas saltou significativamente.",
-      "O estudo demonstra que modelos de código aberto com bom harness podem superar abordagens ineficientes, resolvendo falhas que antes eram atribuídas exclusivamente à limitação do modelo de IA."
-    ],
-    "por_que_importa": "Isso importa para consultoria de dados e agentes de IA, mostrando que a arquitetura de integração importa mais do que trocar o modelo de inteligência artificial.",
-    "dia": "2026-12-02"
-  },
-  {
     "url": "https://openai.com/index/expanding-our-salesforce-partnership",
     "fonte": "OpenAI News",
     "tema": "automacao de processos",
@@ -187,6 +135,21 @@
     ],
     "por_que_importa": "Importante para consultoria de dados, pois ilustra como plataformas corporativas unificam dados de clientes e engenharia com agentes autônomos de IA.",
     "dia": "2026-12-03"
+  },
+  {
+    "url": "https://huggingface.co/papers/2612.04936",
+    "fonte": "Hugging Face Papers (descoberta)",
+    "tema": "agentes de ia",
+    "tipo": "artigo",
+    "categoria": "perfil",
+    "nota": 6.63,
+    "titulo": "Copanion: Towards a Trustworthy Autonomous Research Agent",
+    "paragrafos": [
+      "Pesquisadores apresentaram o Copanion, um agente de pesquisa em inteligência artificial projetado para combinar exploração autônoma com intervenções humanas pontuais e estruturadas. O sistema visa resolver problemas comuns de modelos autônomos, como estagnação e alucinações de dados.",
+      "Guiado por princípios de autoaperfeiçoamento e auditabilidade, o Copanion superou baselines tradicionais em pontuações de revisão de artigos e em tarefas de pós-treinamento, reduzindo leituras de arquivos desnecessárias e corrigindo o desvio de objetivos através da supervisão humana."
+    ],
+    "por_que_importa": "Agentes auditáveis e confiáveis são essenciais para consultorias de dados e engenharia, onde decisões automatizadas precisam ser rigorosamente rastreadas e validadas.",
+    "dia": "2026-12-05"
   },
   {
     "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
@@ -204,6 +167,36 @@
     "dia": "2026-12-04"
   },
   {
+    "url": "https://huggingface.co/papers/2612.06280",
+    "fonte": "Hugging Face Papers (descoberta)",
+    "tema": "ia na industria",
+    "tipo": "artigo",
+    "categoria": "perfil",
+    "nota": 6.42,
+    "titulo": "IPE: Inverse Physics Engine for Video",
+    "paragrafos": [
+      "Foi apresentado o IPE (Inverse Physics Engine), uma rede neural feed-forward (rede neural onde o fluxo de dados move-se apenas para a frente) capaz de recuperar propriedades físicas governantes de movimento diretamente a partir de vídeos reais, sem a necessidade de ajustar um simulador para cada cena.",
+      "O sistema utiliza fusão Bayesiana (método estatístico para atualizar probabilidades com base em novas evidências) em um espaço latente compartilhado para computar a física dos objetos, superando benchmarks em vídeos do mundo real em comparação a modelos fechados."
+    ],
+    "por_que_importa": "Extremamente relevante para manutenção industrial preditiva e visão computacional aplicada à cinemática de equipamentos mecânicos filmados em operação.",
+    "dia": "2026-12-05"
+  },
+  {
+    "url": "https://latent.space/p/inside-ode-with-anthropic-s-1-5b-ai-services-bet-eddie-siegel-hugh-wimberly/",
+    "fonte": "Latent Space",
+    "tema": "agentes de ia",
+    "tipo": "artigo",
+    "categoria": "perfil",
+    "nota": 6.04,
+    "titulo": "Inside Ode with Anthropic's $1.5B AI Services Bet | Eddie Siegel & Hugh Wimberly",
+    "paragrafos": [
+      "A empresa Ode foi lançada com um financiamento de 1,5 bilhão de dólares de grandes investidores para focar na transformação de negócios de serviços através de inteligência artificial barata e código gerado por IA.",
+      "Fundada pela equipe anterior da Fractional AI, a Ode atua como o braço de engenharia aplicada de inteligência artificial para grandes corporações do setor de saúde que não possuem equipes especializadas internamente."
+    ],
+    "por_que_importa": "É uma aposta de correlação sobre como grandes investimentos em IA corporativa afetarão o mercado de consultoria técnica e prestação de serviços de engenharia.",
+    "dia": "2026-12-05"
+  },
+  {
     "url": "https://www.superlogical.com/updates/rex-available-to-everyone",
     "fonte": "Hacker News (descoberta)",
     "tema": "ferramentas de ia",
@@ -219,17 +212,18 @@
     "dia": "2026-12-04"
   },
   {
-    "url": "https://openai.com/business/customer-stories/pillsbury",
-    "fonte": "OpenAI News",
-    "tema": "aplicação de ia",
+    "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
+    "fonte": "Hugging Face Blog",
+    "tema": "ia na industria",
     "tipo": "artigo",
     "categoria": "adjacente",
-    "nota": 4.86,
-    "titulo": "Pillsbury is rethinking access to its collective legal knowledge",
+    "nota": 5.66,
+    "titulo": "Ash: a leading Physical AI model built for the edge",
     "paragrafos": [
-      "O escritório de advocacia Pillsbury Winthrop Shaw Pittman implementou o ChatGPT Enterprise para permitir que seus advogados consultem rapidamente o histórico acumulado de contratos e acordos anteriores em fusões e aquisições, unindo dados passados ao julgamento humano especializado."
+      "Foi lançado o Ash, um modelo de inteligência artificial voltado para robótica física (VLA - Vision-Language-Action, modelos que combinam visão, linguagem e ação para robôs) otimizado para rodar diretamente em computadores de borda (edge computers, computadores locais de baixo consumo próximos à fonte de dados).",
+      "Derivado da tecnologia CompactifAI aplicada ao modelo de código aberto π0.5, o Ash é cerca de 60% menor que o original, consome metade da memória e roda de forma eficiente em hardware acessível como placas embarcadas."
     ],
-    "por_que_importa": "Isso importa para consultorias de dados e negócios que buscam extrair inteligência de bases documentais corporativas complexas.",
-    "dia": "2026-12-04"
+    "por_que_importa": "Ideal para robótica móvel, automação de processos industriais e sistemas embarcados em energia solar que exigem processamento local sem depender da nuvem.",
+    "dia": "2026-12-05"
   }
 ]

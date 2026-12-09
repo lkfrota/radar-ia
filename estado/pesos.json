@@ -1,6 +1,6 @@
 {
   "temas": {
-    "agentes de ia": 0.17,
+    "agentes de ia": 0.03,
     "otimizacao de contextos": 0.08,
     "modelos de linguagem": -0.37,
     "seguranca de dados": 0.08,
@@ -23,22 +23,28 @@
     "ia para negocios": -0.15,
     "inferencia local": -0.15,
     "comunicação entre agentes": 0.08,
-    "execução local de modelos": 0.08
+    "execução local de modelos": 0.08,
+    "engenharia de agentes": -0.15,
+    "seguranca de codigo": -0.15,
+    "desenvolvimento de sw": 0.08,
+    "modelos de voz": 0.16,
+    "fisica em videos": -0.15,
+    "robotica industrial": -0.07
   },
   "fontes": {
-    "Hugging Face Papers (descoberta)": -0.12,
+    "Hugging Face Papers (descoberta)": -0.11,
     "Anthropic News": 0.06,
     "Matheus Battisti (YouTube)": 0.14,
-    "The Batch (DeepLearning.AI)": 0.29,
+    "The Batch (DeepLearning.AI)": 0.22,
     "Maestros da IA (YouTube)": 0.05,
     "IA em 6 Minutos (YouTube)": 0.05,
     "OpenAI News": -0.1,
     "Import AI": -0.02,
     "Google AI Blog": 0.03,
-    "Simon Willison": 0.03,
-    "Hugging Face Blog": -0.04,
-    "Hacker News (descoberta)": -0.1,
-    "Latent Space": -0.1
+    "Simon Willison": 0.06,
+    "Hugging Face Blog": -0.09,
+    "Hacker News (descoberta)": -0.09,
+    "Latent Space": -0.15
   },
   "conhecido": {
     "agentes de ia": 4,

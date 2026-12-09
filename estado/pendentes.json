@@ -1,145 +1,63 @@
 [
   {
-    "url": "https://www.deeplearning.ai/the-batch/introducing-practice-build-our-answer-to-the-shortcomings-of-chatbots-for-learning/",
-    "fonte": "The Batch (DeepLearning.AI)",
-    "tema": "agentes de ia",
-    "tipo": "artigo",
-    "categoria": "perfil",
-    "nota": 10,
-    "titulo": "Introducing Practice Build: Our answer to the shortcomings of chatbots for learning",
-    "paragrafos": [
-      "A DeepLearning.AI lançou um curso curto chamado Agent Harness Engineering que ensina a construir um agent harness. Um agent harness é um código que envolve um LLM (Large Language Model, um modelo de linguagem de grande porte) para fornecer contexto, ferramentas e restrições de segurança para criar uma aplicação.",
-      "O curso introduz um ambiente chamado Practice Build, onde você interage com um agente de programação para criar um organizador de arquivos. Para ajudar, um avatar virtual chamado AI Andrew observa seu progresso e dá dicas caso você fique travado.",
-      "O objetivo é ensinar como adicionar barreiras de segurança e sistemas de memória a um agente. Após concluir o exercício, você estará pronto para desenvolver softwares semelhantes em seu próprio computador usando seus próprios agentes de programação.",
-      "Os primeiros quatro vídeos do curso duram de cinco a oito minutos cada e cobrem os conceitos fundamentais sobre o que esses harnesses podem fazer e como operá-los na prática."
-    ],
-    "por_que_importa": "Como engenheiro mecânico, isso importa para automatizar a organização de arquivos de projetos e relatórios técnicos em sua rotina de manutenção industrial.",
-    "dia": "2026-12-08"
-  },
-  {
-    "url": "https://mistral.ai/products/vibe/",
+    "url": "https://www.nianticspatial.com/blog/vega",
     "fonte": "Hacker News (descoberta)",
-    "tema": "agentes de ia",
+    "tema": "manutencao industrial",
     "tipo": "discussao",
     "categoria": "perfil",
-    "nota": 7.64,
-    "titulo": "Mistral Vibe: O agente de IA para bases de código complexas",
+    "nota": 7.92,
+    "titulo": "Vega",
     "paragrafos": [
-      "O Mistral Vibe é um agente de Inteligência Artificial (sistema computacional que executa tarefas de forma autônoma) voltado para lidar com bases de código complexas e extensas, chamado na gíria de 'chonky codebases'.",
-      "A ferramenta foi desenhada para lidar com tarefas de longo prazo, integrando-se às ferramentas e ao conhecimento do usuário, com versões previstas para múltiplos sistemas operacionais, como macOS, Windows, Linux, iOS e Android."
+      "Foi introduzido o Vega, um modelo de fundação para inteligência artificial física focado em ajudar máquinas a compreenderem o mundo real. Ele reconstrói locais de clientes em escala métrica e localiza máquinas com precisão, operando de forma muito mais rápida que métodos anteriores para acelerar inspeções e a navegação de robôs.",
+      "O sistema consegue reconstruir espaços até 15 vezes mais rápido — como um vídeo de 360° em um minuto ou um levantamento por drone de 25 acres em menos de dois minutos. Ele funciona como uma mistura de especialistas que compartilham uma memória unificada, criando mapas neurais compactos a partir de dados como vídeos, LiDAR (técnica de medição de distância por laser) e imagens de satélite."
     ],
-    "por_que_importa": "Interessante para o seu foco em agentes de IA aplicados à automação.",
-    "dia": "2026-12-06"
+    "por_que_importa": "Útil para manutenção industrial e robótica móvel, facilitando a navegação autônoma e inspeções de campo sem GPS.",
+    "dia": "2026-12-09"
   },
   {
-    "url": "https://huggingface.co/papers/2612.04831",
-    "fonte": "Hugging Face Papers (descoberta)",
-    "tema": "agentes de ia",
-    "tipo": "artigo",
-    "categoria": "perfil",
-    "nota": 7.6,
-    "titulo": "LongMemOS: Zero-LLM-Write Deterministic Long-Term Memory for Enterprise AI Agents",
-    "paragrafos": [
-      "Agentes de inteligência artificial voltados para empresas precisam preservar fatos e preferências ao longo de múltiplas sessões. Os métodos tradicionais usam modelos de linguagem e embeddings (vetores numéricos que representam o significado de dados) no momento da escrita, o que adiciona custos e complexidade.",
-      "A pesquisa apresenta o LongMemOS, um sistema operacional de memória determinístico em Rust que elimina o uso de LLMs e embeddings na gravação de dados. Ele armazena as interações de forma criptografada e sequencial em um arquivo local, desacoplando o conflito de dados e o rastreamento das gravações.",
-      "Testes realizados com um binário congelado mostraram alta precisão em múltiplos benchmarks (conjuntos de dados padronizados para testes), mantendo tempos de inicialização rápidos e baixo consumo de memória, sem taxas de modelo no momento da escrita."
-    ],
-    "por_que_importa": "É uma aposta de correlação para o seu perfil, já que gerenciar histórico de longo prazo pode ser útil no futuro para agentes de IA em consultoria de dados.",
-    "dia": "2026-12-08"
-  },
-  {
-    "url": "https://latent.space/p/aisys/",
-    "fonte": "Latent Space",
-    "tema": "engenharia de agentes",
-    "tipo": "artigo",
-    "categoria": "perfil",
-    "nota": 7.56,
-    "titulo": "The Case for AI Systems Engineering",
-    "paragrafos": [
-      "O texto reflete sobre o estado da engenharia de IA (Inteligência Artificial, sistemas computacionais que simulam a inteligência humana) após 3,5 anos de sua popularização em massa. O autor aponta que, enquanto o discurso público oscila entre promessas exageradas de produtos revolucionários e o ceticismo de que o ganho de produtividade real é baixo, os laboratórios de ponta e equipes ágeis continuam multiplicando suas receitas e substituindo ferramentas legadas com eficiência.",
-      "Para sair do ciclo de culpas e opiniões baseadas em 'vibrações', a proposta é adotar uma visão de engenharia real baseada em restrições e na Lei de Amdahl (princípio que define o limite máximo de ganho de velocidade em um sistema ao otimizar apenas uma parte dele). Assim como na engenharia de software tradicional, onde os sistemas alternam entre limites de CPU (unidade central de processamento, o 'cérebro' do computador que executa os cálculos) e limites de I/O (entrada e saída de dados), a engenharia de IA precisa identificar claramente o que realmente trava a sua escalabilidade."
-    ],
-    "por_que_importa": "Isso importa para agentes de IA, pois ajuda a diagnosticar com rigor de engenharia mecânica quais são os gargalos reais de processamento e dados, em vez de depender de achismos.",
-    "dia": "2026-12-07"
-  },
-  {
-    "url": "https://huggingface.co/blog/harness-adapters-for-all",
+    "url": "https://huggingface.co/blog/allenai/specter3",
     "fonte": "Hugging Face Blog",
-    "tema": "agentes de ia",
+    "tema": "busca e patentes",
     "tipo": "artigo",
     "categoria": "perfil",
-    "nota": 7.23,
-    "titulo": "Harness Adapters for All, Now!",
+    "nota": 7.01,
+    "titulo": "SPECTER3: Embeddings for scientific search and patent retrieval",
     "paragrafos": [
-      "A comunidade de inteligência artificial está treinando adaptadores de harness para fazer com que modelos de peso aberto funcionem melhor nas ferramentas que as pessoas já utilizam. Harness adapters são pequenos conjuntos de pesos numéricos adicionados a um modelo de linguagem para ajudá-lo a utilizar ferramentas específicas de forma mais eficiente.",
-      "Quando um modelo genérico tem pouca prática com um harness específico, ele gasta tempo por tentativa e erro. Experimentos mostraram que o uso de adaptadores melhora drasticamente a taxa de sucesso em tarefas complexas, reduzindo o número de chamadas incorretas de ferramentas.",
-      "As receitas de treinamento estão disponíveis publicamente e utilizam técnicas como o LoRA (Low-Rank Adaptation, método para ajustar partes específicas de um modelo grande gastando menos recursos computacionais) para atualizar os modelos de forma eficiente em ambientes controlados."
+      "A Hugging Face apresentou a família SPECTER3 de modelos de 'embeddings' — representações numéricas (vetores) que transformam textos para que sistemas de busca comparem a proximidade entre documentos. Esses modelos são voltados para a busca de artigos científicos e patentes.",
+      "A nova versão adapta arquiteturas modernas de grandes modelos de linguagem para atender às demandas de pesquisadores e agentes de IA, que precisam encontrar evidências precisas em grandes bases de dados. São quatro modelos disponíveis, variando de 270 milhões a 4 bilhões de parâmetros."
     ],
-    "por_que_importa": "Interessante para otimizar modelos de IA locais que você venha a utilizar em projetos de agentes de IA.",
-    "dia": "2026-12-08"
+    "por_que_importa": "É só uma aposta de correlação para o seu perfil, sem aplicação mecânica direta no curto prazo.",
+    "dia": "2026-12-09"
   },
   {
-    "url": "https://www.deeplearning.ai/the-batch/major-flaw-in-java-found-using-codex/",
+    "url": "https://www.deeplearning.ai/the-batch/qwen4-available-as-35b-open-model/",
     "fonte": "The Batch (DeepLearning.AI)",
-    "tema": "seguranca de codigo",
+    "tema": "modelos abertos",
     "tipo": "artigo",
-    "categoria": "adjacente",
-    "nota": 7.22,
-    "titulo": "Major Flaw in Java Found Using Codex: Inside Java4Shell’s Memory Bug",
+    "categoria": "perfil",
+    "nota": 6.32,
+    "titulo": "Qwen4 available as 35B open model: Minimax M4 rivals top closed models on benchmarks",
     "paragrafos": [
-      "Uma falha crítica de segurança em módulos de baixo nível da linguagem Java foi descoberta com o auxílio de um modelo de IA em um agente de programação. A vulnerabilidade afeta servidores usando processadores Intel ou AMD recentes e permite que invasores executem códigos remotamente sem precisar de autenticação.",
-      "O problema ocorre no decodificador Base64 (método que converte dados binários em texto legível) do OpenJDK. Quando o programa processa grandes volumes de texto, o compilador substitui o código Java padrão por uma rotina otimizada em linguagem de montagem (assembly), que continha um erro de lógica no cálculo de caracteres e sobrescrevia espaços na memória.",
-      "A falha atinge versões recentes e ativas do Java em distribuições da Oracle, Amazon e Microsoft. Órgãos de segurança cibernética dos Estados Unidos recomendaram a aplicação imediata de correções de software pelas empresas afetadas."
+      "A Alibaba lançou o Qwen4-35B-A3B, um modelo de código aberto do tipo 'Mixture-of-Experts' (arquitetura que ativa apenas uma fração dos parâmetros por vez para economizar computação), capaz de processar texto, imagens e vídeos com uma janela de contexto nativa muito ampla.",
+      "Além disso, a MiniMax lançou o M4, um modelo massivo de 2,74 trilhões de parâmetros que opera via API, utilizando um novo esquema de atenção esparsa para reduzir o cache de dados e acelerar o processamento em hardware dedicado."
     ],
-    "por_que_importa": "Como engenheiro, você lida com sistemas de software industriais e servidores corporativos que podem rodar plataformas Java vulneráveis a esse tipo de falha.",
-    "dia": "2026-12-08"
+    "por_que_importa": "Interessante para quem desenvolve agentes de IA locais ou em nuvem para automação de processos.",
+    "dia": "2026-12-09"
   },
   {
-    "url": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb",
+    "url": "https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end",
     "fonte": "Hacker News (descoberta)",
-    "tema": "desenvolvimento de sw",
+    "tema": "programacao e automacao",
     "tipo": "discussao",
     "categoria": "perfil",
-    "nota": 7.2,
-    "titulo": "LLM UI smells and how to avoid them",
+    "nota": 6.1,
+    "titulo": "On Donald Knuth’s lecture “Claude and The Art of Computer Programming”",
     "paragrafos": [
-      "O artigo compara a interface de usuário gerada por LLMs (Large Language Models, modelos de linguagem de grande porte treinados para gerar texto) a um movimento de câmera desnecessário no cinema: elementos visuais excessivos que existem apenas para impressionar, sem servir à função prática. O texto aponta que modelos geram esse excesso visual ('poluição de interface') devido à convergência estatística com designs genéricos da internet e a armadilhas de feedback humano que recompensam aparências espalhafatosas.",
-      "Para evitar isso, a filosofia central é o 'movimento motivado': cada elemento visual, animação ou cor deve cumprir o propósito estrito de orientar o usuário, comunicar o estado do sistema ou reduzir o esforço cognitivo (carga mental necessária para processar a informação). Se um item não ajuda a entender a ferramenta, ele deve ser cortado."
+      "Donald Knuth, renomado autor da obra clássica 'The Art of Computer Programming' (TAOCP), apresentou sua tradicional palestra de Natal com o título espirituoso 'Claude and The Art of Computer Programming', fazendo um trocadilho com os modelos de linguagem modernos.",
+      "A palestra abordou a linha do tempo de seus encontros com modelos de IA (LLMs), mostrando desde um ceticismo inicial cômico até interações e debates sobre a precisão de códigos gerados por inteligência artificial em comparação ao rigor matemático tradicional."
     ],
-    "por_que_importa": "Isso importa para consultoria de dados, garantindo que os painéis e relatórios entregues aos clientes sejam limpos, funcionais e focados em tomada de decisão, sem poluição visual.",
-    "dia": "2026-12-07"
-  },
-  {
-    "url": "https://simonwillison.net/2026/Dec/7/transcribe-2/",
-    "fonte": "Simon Willison",
-    "tema": "modelos de voz",
-    "tipo": "artigo",
-    "categoria": "adjacente",
-    "nota": 6.49,
-    "titulo": "A web app for running live transcription through Cohere Transcribe 2",
-    "paragrafos": [
-      "A Cohere lançou a família de modelos de fala para texto Transcribe 2, composta por duas versões sob licença Apache 2.0: uma completa e uma variante menor chamada 'nano'. Para testá-los, o desenvolvedor usou a ferramenta Claude Code para criar um aplicativo web de transcrição ao vivo.",
-      "O aplicativo permite enviar áudios ou gravar diretamente pelo microfone, processando a fala em tempo real. Como os modelos originais não suportavam transcrição ao vivo nativamente, a aplicação foi programada para detectar pequenas pausas no áudio e reprocessar o trecho incrementalmente até um limite de 20 segundos.",
-      "O código foi disponibilizado publicamente em um repositório no GitHub para que outros desenvolvedores possam testar e adaptar a interface para uso próprio."
-    ],
-    "por_que_importa": "É uma aposta de correlação para o seu perfil, podendo inspirar o uso de transcrição de voz em aplicações de consultoria de dados ou assistentes industriais.",
-    "dia": "2026-12-08"
-  },
-  {
-    "url": "https://www.deeplearning.ai/the-batch/measuring-real-behavior-in-ai-videos/",
-    "fonte": "The Batch (DeepLearning.AI)",
-    "tema": "fisica em videos",
-    "tipo": "artigo",
-    "categoria": "adjacente",
-    "nota": 5.93,
-    "titulo": "Measuring Real Behavior in AI Videos: VeriPhy Evaluates Generated Images’ Physics",
-    "paragrafos": [
-      "Vídeos gerados por inteligência artificial frequentemente violam leis físicas básicas, como a gravidade ou a solidez de objetos. Pesquisadores desenvolveram o VeriPhy, um sistema de verificação que converte comandos de texto em regras testáveis para julgar o realismo físico das imagens geradas.",
-      "O sistema traduz comandos textuais em aspectos mensuráveis, como a posição de um objeto ou o tempo de um evento. Ele combina um modelo de visão e linguagem com ferramentas especializadas de segmentação, estimativa de profundidade e funções cinemáticas para verificar se o vídeo reflete a realidade.",
-      "Testado em um conjunto de 1,5 mil clipes com defeitos físicos identificados por humanos, o VeriPhy conseguiu apontar com precisão os problemas e suas localizações exatas nos vídeos avaliados."
-    ],
-    "por_que_importa": "Como engenheiro mecânico, a simulação de leis físicas e cinemáticas é o cerne da sua profissão, tornando este validador de IA diretamente alinhado à sua base técnica.",
-    "dia": "2026-12-08"
+    "por_que_importa": "É só uma aposta de correlação sobre a história da computação e IA.",
+    "dia": "2026-12-09"
   },
   {
     "url": "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/",
@@ -157,19 +75,34 @@
     "dia": "2026-12-08"
   },
   {
-    "url": "https://huggingface.co/papers/2611.37676",
+    "url": "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex",
+    "fonte": "OpenAI News",
+    "tema": "agentes de ia",
+    "tipo": "artigo",
+    "categoria": "perfil",
+    "nota": 5.86,
+    "titulo": "Perplexity builds and secures AI search with Codex and Daybreak",
+    "paragrafos": [
+      "A Perplexity está utilizando modelos avançados da OpenAI para alimentar sua plataforma de trabalho baseada em agentes de IA, permitindo que usuários concluam tarefas complexas de longa duração — desde a escrita de softwares até a criação de documentos.",
+      "A equipe de engenharia da Perplexity também emprega ferramentas automatizadas da OpenAI para gerenciar todo o ciclo de desenvolvimento de software, incluindo a escrita de códigos, testes e verificações de segurança em tempo real."
+    ],
+    "por_que_importa": "Útil para consultoria de dados e automação de fluxos de trabalho complexos de engenharia.",
+    "dia": "2026-12-09"
+  },
+  {
+    "url": "https://huggingface.co/papers/2612.04778",
     "fonte": "Hugging Face Papers (descoberta)",
-    "tema": "robotica industrial",
+    "tema": "visao computacional",
     "tipo": "artigo",
     "categoria": "adjacente",
-    "nota": 5.81,
-    "titulo": "Structuring Robotic Harnesses Through Adversarial and Collaborative Play",
+    "nota": 5.61,
+    "titulo": "Chain-of-Multimodal-Thought: Interleaved Textual and Latent Visual Reasoning",
     "paragrafos": [
-      "Pesquisadores apresentaram o RALLY, uma estrutura para treinar políticas de controle robótico baseadas em código. O sistema usa um jogo de dois agentes em que um modelo atua como adversário ou colaborador para expor falhas, testar variações de cenário e ensinar novas tarefas a robôs de forma automatizada.",
-      "Nos testes, o uso do RALLY aumentou significativamente a taxa de sucesso de modelos robóticos em ambientes novos e variados, tanto em simulações quanto em testes com robôs físicos, reduzindo custos operacionais."
+      "Foi introduzido o método Chain-of-Multimodal-Thought (CoMT), que combina raciocínio textual passo a passo com pensamentos visuais latentes (tokens contínuos que codificam detalhes como profundidade e limites de objetos).",
+      "O modelo utiliza supervisão de especialistas em visão computacional — como o DINOv2 para semântica de cenas, Depth Anything V2 para mapas de profundidade e o SAM 3 para segmentação de objetos — superando abordagens puramente textuais em tarefas centradas em percepção visual."
     ],
-    "por_que_importa": "Conecta-se diretamente com robótica e automação avançada, útil para engenheiros mecânicos que projetam células de manufatura flexíveis e precisam que braços robóticos lidem com imprevistos no chão de fábrica.",
-    "dia": "2026-12-08"
+    "por_que_importa": "Relevante para visão computacional aplicada à inspeção visual automatizada em manutenção industrial.",
+    "dia": "2026-12-09"
   },
   {
     "url": "https://www.deeplearning.ai/the-batch/astra-returns-after-safety-concerns/",
@@ -187,6 +120,21 @@
     "dia": "2026-12-08"
   },
   {
+    "url": "https://latent.space/p/apify/",
+    "fonte": "Latent Space",
+    "tema": "agentes de ia",
+    "tipo": "artigo",
+    "categoria": "perfil",
+    "nota": 5.43,
+    "titulo": "⚡️ The State of Agentic Commerce — Jan Čurn, CEO of Apify",
+    "paragrafos": [
+      "Na conferência AI Engineer CODE, Jan Čurn (CEO da Apify) discutiu o surgimento do comércio de agentes de IA, onde o software autônomo executa tarefas de busca e precisa pagar por ferramentas de terceiros em tempo real. A Apify viu seus pagamentos a desenvolvedores dispararem para mais de US$ 2 milhões mensais, impulsionados pela venda de scrapers (ferramentas de extração de dados da web) que agora atendem tanto humanos quanto agentes autônomos.",
+      "O podcast aborda os desafios práticos dessa economia de máquinas, incluindo como um agente paga por serviços usando protocolos como x402 e o Machine Payments Protocol. Para operar, essas ferramentas precisam lidar com cobranças dinâmicas e sistemas de faturamento automatizados, criando um mercado bilateral de ferramentas de desenvolvimento comparável ao papel do OpenRouter para modelos de linguagem."
+    ],
+    "por_que_importa": "Como engenheiro mecânico em agentes de IA, entender como sistemas autônomos realizam transações e compram APIs é essencial para projetar arquiteturas que interagem com o mundo físico e digital de forma autônoma.",
+    "dia": "2026-12-09"
+  },
+  {
     "url": "https://latent.space/p/neurips_2026_preview_alphaxiv_s_top_100_papers_of_2026/",
     "fonte": "Latent Space",
     "tema": "pesquisa em ia",
@@ -202,33 +150,74 @@
     "dia": "2026-12-07"
   },
   {
-    "url": "https://cohere.com/blog/transcribe-2",
-    "fonte": "Hacker News (descoberta)",
-    "tema": "modelos de voz",
-    "tipo": "discussao",
-    "categoria": "adjacente",
-    "nota": 5.4,
-    "titulo": "Cohere Transcribe 2: Open-Weight Speech Recognition",
-    "paragrafos": [
-      "A Cohere lançou os modelos Transcribe 2 e Transcribe 2 Nano para reconhecimento automático de fala (ASR, na sigla em inglês). Com código de pesos abertos (disponíveis para modificação e uso livre), eles lideram os rankings de precisão em ambientes reais ruidosos, multilíngues e com sotaques variados.",
-      "A versão Nano traz alta performance compactada para dispositivos de borda (processamento local em hardware próprio), enquanto a versão principal suporta marcação temporal exata por palavra e modos configuráveis de transcrição direta."
-    ],
-    "por_que_importa": "Uma aposta de correlação: útil se você precisar desenvolver aplicativos de ditado de campo ou relatórios de inspeção industrial gerados por voz em ambientes barulhentos sem depender de APIs na nuvem.",
-    "dia": "2026-12-08"
-  },
-  {
-    "url": "https://huggingface.co/papers/2612.05701",
-    "fonte": "Hugging Face Papers (descoberta)",
-    "tema": "robotica industrial",
+    "url": "https://openai.com/index/vulnerability-response-with-ai",
+    "fonte": "OpenAI News",
+    "tema": "seguranca e ciberseguranca",
     "tipo": "artigo",
     "categoria": "adjacente",
-    "nota": 5.19,
-    "titulo": "Levels of Embodied Intelligence: A Vision and Roadmap toward Self-Evolving Robots",
+    "nota": 5.13,
+    "titulo": "Scaling a coordinated response to critical vulnerabilities",
     "paragrafos": [
-      "O estudo propõe o 'Levels of Embodied Intelligence' (Níveis de Inteligência Corpórea), um modelo de seis níveis para classificar como sistemas robóticos físicos aprendem e retêm novas habilidades ao longo do tempo. O framework avalia desde o controle puramente programado até a melhoria autônoma do próprio processo de aprendizado.",
-      "A auditoria de 24 sistemas públicos revelou que nenhum atingiu a melhoria autônoma sustentada devido a limitações nos testes físicos. O artigo estabelece um roteiro de experimentos para comparar o aprendizado contínuo em operação com treinamentos offline tradicionais."
+      "A OpenAI detalhou o uso de modelos de inteligência artificial, especificamente o Codex, para acelerar a descoberta, análise e correção de vulnerabilidades cibernéticas críticas em softwares amplamente utilizados. Um caso recente envolveu a falha 'NemesIIS' no .NET do Windows, afetando produtos como Microsoft Exchange Server e SharePoint Server de maneiras distintas.",
+      "A IA foi utilizada para analisar binários complexos e rastrear a extensão do risco em ambientes controlados, reduzindo o trabalho braçal e demorado de engenheiros de segurança na triagem de código não documentado e na criação de correções antes da divulgação pública."
     ],
-    "por_que_importa": "Relevante para entender a evolução de longo prazo de máquinas autônomas e robôs móveis que operam em plantas industriais e usinas de energia solar.",
-    "dia": "2026-12-08"
+    "por_que_importa": "É só uma aposta de correlação com a robustez e confiabilidade exigidas em projetos de engenharia mecânica de missão crítica.",
+    "dia": "2026-12-09"
+  },
+  {
+    "url": "https://huggingface.co/papers/2612.11715",
+    "fonte": "Hugging Face Papers (descoberta)",
+    "tema": "visao computacional",
+    "tipo": "artigo",
+    "categoria": "adjacente",
+    "nota": 4.98,
+    "titulo": "LoopViM: Looped Visual Memory Transformer",
+    "paragrafos": [
+      "Pesquisadores apresentaram o LoopViM, um transformador de memória visual em loop projetado para raciocínio visual recorrente eficiente. O modelo reutiliza parâmetros e emprega uma memória de trabalho compacta combinada com recursos densos, permitindo ajuste de capacidade e profundidade em tempo de inferência. Em testes de reconstrução 3D multi-visão, o LoopViM alcançou desempenho comparável ao baseline tradicional com redução de até 4,7 vezes no custo computacional e aceleração de até 12 vezes."
+    ],
+    "por_que_importa": "Isso se conecta diretamente com visão computacional e gêmeos digitais 3D frequentemente explorados na automação de processos industriais.",
+    "dia": "2026-12-09"
+  },
+  {
+    "url": "https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/",
+    "fonte": "Google AI Blog",
+    "tema": "analise de dados",
+    "tipo": "artigo",
+    "categoria": "perfil",
+    "nota": 4.83,
+    "titulo": "See what worked in 2026 before you plan 2027, with Ask Advisor in Google Analytics.",
+    "paragrafos": [
+      "O Google lançou o 'Ask Advisor' no Google Analytics, uma ferramenta conversacional construída com tecnologia Gemini voltada para análises de desempenho de negócios. A solução permite que os usuários façam perguntas em linguagem natural sobre métricas de receita, taxas de conversão e pontos de abandono de clientes, diagnosticando alterações em vez de apenas exibir relatórios estáticos."
+    ],
+    "por_que_importa": "Útil para consultoria de dados, facilitando a extração rápida de insights operacionais sem dependência de consultas complexas de BI.",
+    "dia": "2026-12-09"
+  },
+  {
+    "url": "https://web.eecs.umich.edu/~paulgrub/essay.html",
+    "fonte": "Hacker News (descoberta)",
+    "tema": "pesquisa cientifica",
+    "tipo": "discussao",
+    "categoria": "adjacente",
+    "nota": 4.82,
+    "titulo": "Un cri de Cœur chiffré: restricting LLM usage for cryptography research is bad",
+    "paragrafos": [
+      "Um ensaio de Paul Grubbs discute o impacto negativo das crescentes restrições governamentais e de laboratórios de IA sobre o uso de grandes modelos de linguagem na pesquisa em criptografia. O autor argumenta que, embora preocupações de segurança sejam legítimas, banir o auxílio de IA na criptoanálise acadêmica pode estrangular a pesquisa independente e beneficiar agências de inteligência, enfraquecendo a segurança pública a longo prazo."
+    ],
+    "por_que_importa": "É só uma aposta de correlação com a importância da segurança de dados em sistemas industriais conectados (IoT).",
+    "dia": "2026-12-09"
+  },
+  {
+    "url": "https://blog.klabbet.com/2026/12/07/local-llm-development-is-here/",
+    "fonte": "Hacker News (descoberta)",
+    "tema": "modelos abertos",
+    "tipo": "discussao",
+    "categoria": "perfil",
+    "nota": 4.71,
+    "titulo": "Local LLM development is here?",
+    "paragrafos": [
+      "Um desenvolvedor relatou sua experiência testando modelos de IA locais, como o Qwen4 (de 35 bilhões de parâmetros com ativação parcial de 3B), comparando-os com serviços pagos na nuvem através de editores como o VS Code. O estudo de caso destaca ganhos expressivos em privacidade e redução drástica de custos operacionais (evitando gastos mensais elevados com ferramentas comerciais), mantendo a mesma eficiência em tarefas de desenvolvimento de software."
+    ],
+    "por_que_importa": "Excelente para manutenção industrial e ambientes restritos onde dados proprietários não podem sair da rede local por motivos de segurança e privacidade.",
+    "dia": "2026-12-09"
   }
 ]

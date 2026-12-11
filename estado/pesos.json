@@ -1,10 +1,10 @@
 {
   "temas": {
-    "agentes de ia": 0.03,
+    "agentes de ia": 0.19,
     "otimizacao de contextos": 0.08,
     "modelos de linguagem": -0.37,
     "seguranca de dados": 0.08,
-    "manutencao industrial": 0.0,
+    "manutencao industrial": 0.08,
     "otimizacao de modelos": -0.15,
     "recuperacao de informacao": 0.15,
     "analise de dados": -0.3,
@@ -29,21 +29,24 @@
     "desenvolvimento de sw": 0.08,
     "modelos de voz": 0.16,
     "fisica em videos": -0.15,
-    "robotica industrial": -0.07
+    "robotica industrial": -0.07,
+    "busca e patentes": -0.15,
+    "engenharia industrial": -0.15,
+    "otimização de modelos": -0.15
   },
   "fontes": {
-    "Hugging Face Papers (descoberta)": -0.11,
+    "Hugging Face Papers (descoberta)": -0.16,
     "Anthropic News": 0.06,
     "Matheus Battisti (YouTube)": 0.14,
     "The Batch (DeepLearning.AI)": 0.22,
     "Maestros da IA (YouTube)": 0.05,
     "IA em 6 Minutos (YouTube)": 0.05,
-    "OpenAI News": -0.1,
+    "OpenAI News": -0.15,
     "Import AI": -0.02,
     "Google AI Blog": 0.03,
     "Simon Willison": 0.06,
-    "Hugging Face Blog": -0.09,
-    "Hacker News (descoberta)": -0.09,
+    "Hugging Face Blog": -0.08,
+    "Hacker News (descoberta)": -0.06,
     "Latent Space": -0.15
   },
   "conhecido": {

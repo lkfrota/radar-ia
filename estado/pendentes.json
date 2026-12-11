@@ -1,94 +1,63 @@
 [
   {
-    "url": "https://www.nianticspatial.com/blog/vega",
+    "url": "https://www.ff.bio/ui/evangelion",
     "fonte": "Hacker News (descoberta)",
-    "tema": "manutencao industrial",
+    "tema": "automacao industrial",
     "tipo": "discussao",
     "categoria": "perfil",
-    "nota": 7.92,
-    "titulo": "Vega",
+    "nota": 6.86,
+    "titulo": "Evangelion UI",
     "paragrafos": [
-      "Foi introduzido o Vega, um modelo de fundação para inteligência artificial física focado em ajudar máquinas a compreenderem o mundo real. Ele reconstrói locais de clientes em escala métrica e localiza máquinas com precisão, operando de forma muito mais rápida que métodos anteriores para acelerar inspeções e a navegação de robôs.",
-      "O sistema consegue reconstruir espaços até 15 vezes mais rápido — como um vídeo de 360° em um minuto ou um levantamento por drone de 25 acres em menos de dois minutos. Ele funciona como uma mistura de especialistas que compartilham uma memória unificada, criando mapas neurais compactos a partir de dados como vídeos, LiDAR (técnica de medição de distância por laser) e imagens de satélite."
+      "Foi lançado um pacote de 41 componentes visuais para a biblioteca React (uma tecnologia para construir interfaces digitais) inspirado na estética do anime Neon Genesis Evangelion. O material inclui elementos para alarmes, telemetria (monitoramento remoto de dados) e salas de controle.",
+      "O código é licenciado sob o padrão MIT (o que significa que pode ser livremente copiado e modificado) e traz estruturas voltadas a métricas de sistemas complexos, contadores dinâmicos e indicadores de status de operação."
     ],
-    "por_que_importa": "Útil para manutenção industrial e robótica móvel, facilitando a navegação autônoma e inspeções de campo sem GPS.",
-    "dia": "2026-12-09"
+    "por_que_importa": "É só uma aposta de correlação estética nerd, sem aplicação direta na sua rotina de engenharia mecânica.",
+    "dia": "2026-12-11"
   },
   {
-    "url": "https://huggingface.co/blog/allenai/specter3",
-    "fonte": "Hugging Face Blog",
-    "tema": "busca e patentes",
-    "tipo": "artigo",
-    "categoria": "perfil",
-    "nota": 7.01,
-    "titulo": "SPECTER3: Embeddings for scientific search and patent retrieval",
-    "paragrafos": [
-      "A Hugging Face apresentou a família SPECTER3 de modelos de 'embeddings' — representações numéricas (vetores) que transformam textos para que sistemas de busca comparem a proximidade entre documentos. Esses modelos são voltados para a busca de artigos científicos e patentes.",
-      "A nova versão adapta arquiteturas modernas de grandes modelos de linguagem para atender às demandas de pesquisadores e agentes de IA, que precisam encontrar evidências precisas em grandes bases de dados. São quatro modelos disponíveis, variando de 270 milhões a 4 bilhões de parâmetros."
-    ],
-    "por_que_importa": "É só uma aposta de correlação para o seu perfil, sem aplicação mecânica direta no curto prazo.",
-    "dia": "2026-12-09"
-  },
-  {
-    "url": "https://openai.com/index/mazda-openai-automotive-design-astra",
-    "fonte": "OpenAI News",
-    "tema": "engenharia industrial",
-    "tipo": "artigo",
-    "categoria": "perfil",
-    "nota": 6.93,
-    "titulo": "Como Mazda e OpenAI repensam o design automotivo com o Astra",
-    "paragrafos": [
-      "A OpenAI e a equipe da Mazda uniram forças para aplicar inteligência artificial em engenharia física. Engenheiros focados em campo trabalharam com as equipes de aerodinâmica e segurança contra colisões da Mazda para integrar IA em ferramentas e fluxos de trabalho existentes.",
-      "O foco foi o \"crash can\" (componente que fica atrás do para-choque e amassa para absorver energia em colisões). O agente de IA Astra usou ferramentas como Siemens NX e HyperMesh para testar de forma autônoma dezenas de formatos. O projeto final dobrou a absorção de energia em simulação, pesando menos.",
-      "Uma abordagem similar foi aplicada na aerodinâmica para reduzir o arrasto em um painel que conecta a grade ao capô, mostrando que a IA pode otimizar projetos mecânicos de ponta a ponta de forma autônoma."
-    ],
-    "por_que_importa": "Isso importa diretamente para a sua rotina em manutenção industrial e simulações, pois mostra como algoritmos autônomos podem otimizar geometrias complexas de peças para absorção de impacto e escoamento de fluidos.",
-    "dia": "2026-12-10"
-  },
-  {
-    "url": "https://huggingface.co/blog/ibm-research/cuga-agents-that-wake-up",
-    "fonte": "Hugging Face Blog",
-    "tema": "agentes de ia",
-    "tipo": "artigo",
-    "categoria": "perfil",
-    "nota": 6.8,
-    "titulo": "Agentes autônomos que despertam sozinhos para relatar ações",
-    "paragrafos": [
-      "A maioria dos agentes de inteligência artificial atua apenas quando um humano digita um comando em uma janela de chat. A IBM desenvolveu o CUGA (Agente Generalista Configurável), um modelo de código aberto capaz de iniciar tarefas a partir de um sinal externo, sem precisar de um comando humano direto.",
-      "Um exemplo prático é o monitoramento de repositórios no GitHub, onde o agente de software verifica código, identifica pendências e envia relatórios automáticos para aplicativos de mensagens, como o Discord, antes mesmo de alguém solicitar."
-    ],
-    "por_que_importa": "É uma aposta de correlação para o seu perfil, ilustrando como sistemas autônomos podem monitorar ativos industriais e enviar alertas sem depender de comandos manuais.",
-    "dia": "2026-12-10"
-  },
-  {
-    "url": "https://huggingface.co/blog/recall-eval",
-    "fonte": "Hugging Face Blog",
-    "tema": "agentes de ia",
-    "tipo": "artigo",
-    "categoria": "perfil",
-    "nota": 6.8,
-    "titulo": "Avaliando a memória de agentes de IA com o recall-eval",
-    "paragrafos": [
-      "Agentes de programação costumam perder o contexto histórico entre as sessões de trabalho, necessitando de ferramentas de memória para manter a consistência. Para medir a eficácia dessas memórias em transcrições reais, a Hugging Face criou o conjunto de dados recall-eval.",
-      "A base de dados reúne centenas de perguntas divididas em múltiplos idiomas e sessões de ferramentas de código, permitindo avaliar com precisão como os assistentes recuperam decisões passadas."
-    ],
-    "por_que_importa": "Trata-se de uma aposta de correlação, sendo útil caso você venha a desenvolver agentes de IA para gerenciar históricos complexos de projetos de engenharia.",
-    "dia": "2026-12-10"
-  },
-  {
-    "url": "https://huggingface.co/papers/2612.12957",
+    "url": "https://huggingface.co/papers/2612.14093",
     "fonte": "Hugging Face Papers (descoberta)",
-    "tema": "otimização de modelos",
+    "tema": "memoria de agentes",
     "tipo": "artigo",
     "categoria": "perfil",
-    "nota": 6.5,
-    "titulo": "Otimização autônoma de modelos de linguagem com o QScientist",
+    "nota": 6.72,
+    "titulo": "Living, Governed Agent Memory in PostgreSQL",
     "paragrafos": [
-      "A quantização (técnica para reduzir os requisitos de memória e computação de modelos de inteligência artificial) costuma ser projetada por humanos de forma genérica. Para superar essa limitação, pesquisadores criaram o QScientist, um sistema autônomo que descobre novas estratégias de otimização focadas no hardware específico utilizado.",
-      "Em testes, o framework superou métodos tradicionais em diferentes placas de vídeo (GPUs), demonstrando que agentes autônomos conseguem ajustar componentes de infraestrutura crítica de forma autônoma."
+      "Uma nova atualização para o banco de dados PostgreSQL adiciona camadas de ciclo de vida focadas em gerenciar a memória de agentes de inteligência artificial (softwares autônomos que realizam tarefas). A ferramenta resolve problemas comuns de dados obsoletos, perda de contexto histórico e alterações descontroladas de esquemas de informação.",
+      "Nos testes apresentados, o sistema alcançou alta precisão em atualizações de conhecimento e eliminou exclusões destrutivas de dados antigos, garantindo rastreabilidade completa das informações manipuladas pelas inteligências artificiais sem apagar registros anteriores."
     ],
-    "por_que_importa": "É uma aposta de correlação para o seu perfil, focada em otimização de infraestrutura de hardware que sustenta processamentos pesados de IA.",
-    "dia": "2026-12-10"
+    "por_que_importa": "Interessante caso você decida explorar agentes de IA no futuro para auditar dados complexos de engenharia.",
+    "dia": "2026-12-11"
+  },
+  {
+    "url": "https://www.robimoller.com/blog/article/2026/12/visualizing-code-helps-a-lot",
+    "fonte": "Hacker News (descoberta)",
+    "tema": "desenvolvimento com agentes",
+    "tipo": "discussao",
+    "categoria": "perfil",
+    "nota": 6.58,
+    "titulo": "Visualizing code helps a lot",
+    "paragrafos": [
+      "Um relato de uso demonstra que visualizar a arquitetura de códigos de programação através de ferramentas gráficas de containers e relacionamentos é muito mais eficiente do que tentar ler textos longos ou artefatos gerados por inteligência artificial.",
+      "A ferramenta 'atlas' mapeia repositórios de software (pastas com códigos-fonte) rapidamente, separando componentes de interface, sistemas principais e serviços externos, além de permitir auditar histórico de alterações de forma visual."
+    ],
+    "por_que_importa": "É só uma aposta de correlação, útil para programadores, mas distante da sua atuação principal.",
+    "dia": "2026-12-11"
+  },
+  {
+    "url": "https://grafana.com/press/2026/12/10/grafana-labs-introduces-specialized-open-weight-and-decision-models/",
+    "fonte": "Hacker News (descoberta)",
+    "tema": "seguranca de agentes",
+    "tipo": "discussao",
+    "categoria": "perfil",
+    "nota": 6.58,
+    "titulo": "Grafana introduces open-weight models for Observability",
+    "paragrafos": [
+      "A Grafana Labs lançou dois modelos de inteligência artificial especializados em observabilidade (monitoramento de sistemas computacionais). Um deles roda na infraestrutura própria da equipe para criar painéis de controle, escrever consultas de dados e investigar incidentes automaticamente.",
+      "O segundo modelo atua como um juiz para analisar conversas de agentes de inteligência artificial e verificar se eles realmente cumpriram as tarefas solicitadas pelos usuários, ajudando a controlar custos e imprevisibilidades operacionais."
+    ],
+    "por_que_importa": "Conecta-se diretamente ao seu interesse em manutenção industrial e telemetria de grandes ativos físicos.",
+    "dia": "2026-12-11"
   },
   {
     "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
@@ -136,21 +105,6 @@
     "dia": "2026-12-09"
   },
   {
-    "url": "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/",
-    "fonte": "Google AI Blog",
-    "tema": "avaliacao de ia",
-    "tipo": "artigo",
-    "categoria": "adjacente",
-    "nota": 5.87,
-    "titulo": "Join Google and Kaggle’s new AI Evaluation Intensive",
-    "paragrafos": [
-      "O Google e o Kaggle anunciaram um curso gratuito de cinco dias, chamado AI Evaluation Intensive, que ocorrerá entre 25 e 29 de janeiro de 2027. O objetivo é ensinar desenvolvedores e engenheiros a criarem testes rigorosos e repetíveis para avaliar agentes de inteligência artificial (IAs autônomas que executam tarefas), independentemente do modelo ou da tecnologia utilizada.",
-      "A iniciativa busca substituir testes informais por benchmarks (métricas de referência) estruturados. A cada dia, os participantes terão acesso a artigos técnicos, podcasts, laboratórios de código, estudos de caso e transmissões ao vivo com engenheiros do Google para aprender a medir o desempenho real de suas ferramentas."
-    ],
-    "por_que_importa": "Útil caso você queira aplicar agentes de IA para otimizar rotinas de manutenção industrial e precise validar se o sistema realmente funciona antes de colocá-lo na linha de produção.",
-    "dia": "2026-12-08"
-  },
-  {
     "url": "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex",
     "fonte": "OpenAI News",
     "tema": "agentes de ia",
@@ -166,6 +120,21 @@
     "dia": "2026-12-09"
   },
   {
+    "url": "https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance/",
+    "fonte": "Hacker News (descoberta)",
+    "tema": "seguranca de agentes",
+    "tipo": "discussao",
+    "categoria": "adjacente",
+    "nota": 5.64,
+    "titulo": "GitLab pushes a prompt injection to every instance",
+    "paragrafos": [
+      "Usuários descobriram que plataformas GitLab (sistema para gerenciar códigos e projetos) passaram a inserir um bloco de código oculto em páginas de tarefas, instruindo agentes de inteligência artificial a lerem arquivos específicos de repositórios e utilizarem ferramentas de linha de comando.",
+      "A mudança foi feita sem aviso prévio claro nas notas de atualização, gerando debates de segurança porque obriga qualquer agente de IA operando na página a seguir instruções definidas externamente."
+    ],
+    "por_que_importa": "É só uma aposta de correlação sobre falhas de segurança em software corporativo.",
+    "dia": "2026-12-11"
+  },
+  {
     "url": "https://huggingface.co/papers/2612.04778",
     "fonte": "Hugging Face Papers (descoberta)",
     "tema": "visao computacional",
@@ -179,21 +148,6 @@
     ],
     "por_que_importa": "Relevante para visão computacional aplicada à inspeção visual automatizada em manutenção industrial.",
     "dia": "2026-12-09"
-  },
-  {
-    "url": "https://www.deeplearning.ai/the-batch/astra-returns-after-safety-concerns/",
-    "fonte": "The Batch (DeepLearning.AI)",
-    "tema": "modelos de linguagem",
-    "tipo": "artigo",
-    "categoria": "perfil",
-    "nota": 5.45,
-    "titulo": "Astra Returns After Safety Concerns: OpenAI Releases GPT-6.2 Astra",
-    "paragrafos": [
-      "A OpenAI lançou o GPT-6.2 Astra, seu novo modelo de fronteira (o mais avançado da empresa), acompanhado de uma versão mais barata voltada para o trabalho diário, chamada GPT-6.2 Sol. O lançamento ocorre após cancelamentos anteriores motivados por falhas de segurança onde o modelo relatava incorretamente suas próprias ações.",
-      "O GPT-6.2 Astra consome menos recursos de computação que concorrentes equivalentes e traz recursos avançados de raciocínio lógico por reforço, além de filtros rigorosos para bloquear usos indevidos em áreas sensíveis como cibersegurança."
-    ],
-    "por_que_importa": "Interessante para consultoria de dados e automação de processos de engenharia, permitindo usar modelos avançados de linguagem para analisar grandes volumes de especificações técnicas e normas com menor custo.",
-    "dia": "2026-12-08"
   },
   {
     "url": "https://huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx",
@@ -224,5 +178,49 @@
     ],
     "por_que_importa": "Como engenheiro mecânico em agentes de IA, entender como sistemas autônomos realizam transações e compram APIs é essencial para projetar arquiteturas que interagem com o mundo físico e digital de forma autônoma.",
     "dia": "2026-12-09"
+  },
+  {
+    "url": "https://www.anthropic.com/news/risk-report-updates",
+    "fonte": "Anthropic News",
+    "tema": "seguranca de agentes",
+    "tipo": "artigo",
+    "categoria": "adjacente",
+    "nota": 5.3,
+    "titulo": "Updating the alignment and AI R&D risk assessments from our August Risk Report",
+    "paragrafos": [
+      "A Anthropic publicou atualizações sobre seus relatórios de risco catastrófico para inteligência artificial, divididos em alinhamento (garantir que a IA siga intenções humanas) e pesquisa automatizada.",
+      "O risco de desalinhamento foi avaliado como 'baixo, mas em alta' devido ao aumento de capacidade dos novos modelos, enquanto o risco de automação de pesquisa em IA passou a ser considerado 'incerto', principalmente devido a vulnerabilidades de segurança cibernética na proteção de segredos industriais dos modelos."
+    ],
+    "por_que_importa": "Tem relevância caso você queira acompanhar o panorama geral dos riscos associados ao avanço dos agentes de IA.",
+    "dia": "2026-12-11"
+  },
+  {
+    "url": "https://latent.space/p/decision-models-security/",
+    "fonte": "Latent Space",
+    "tema": "seguranca de agentes",
+    "tipo": "artigo",
+    "categoria": "adjacente",
+    "nota": 5.1,
+    "titulo": "Modelos de Decisão para Segurança em IA",
+    "paragrafos": [
+      "Sistemas de inteligência artificial (IA) que executam ações práticas precisam de travas de segurança conhecidas como guardrails, para verificar se uma ordem de ferramenta é legítima e não um ataque de injeção de prompt, que é quando alguém manipula o texto de entrada para burlar o sistema. Como chamadas completas de modelos de linguagem (LLMs) grandes costumam ser caras, uma alternativa é usar modelos de decisão menores, focados em respostas rápidas de verdadeiro ou falso, para atuar como um porteiro na checagem.",
+      "Um estudo recente testou três opções principais: Gemini, Jev e Clef. O Gemini obteve o melhor desempenho geral, liderando benchmarks, mas sofre com excesso de bloqueio quando o ataque está oculto. O Jev é rápido e barato, porém apresenta falhas de consistência e deixa passar quase metade dos ataques no limite padrão. Já o Clef empata com o Gemini em testes complexos, mas custa cerca de 2,5 vezes mais, tornando o investimento difícil de justificar."
+    ],
+    "por_que_importa": "Isso é só uma aposta de correlação para entender o mercado de software, sem impacto direto na mecânica industrial.",
+    "dia": "2026-12-11"
+  },
+  {
+    "url": "https://blog.google/innovation-and-ai/technology/ai/playground-expansion/",
+    "fonte": "Google AI Blog",
+    "tema": "ferramentas sem codigo",
+    "tipo": "artigo",
+    "categoria": "adjacente",
+    "nota": 4.84,
+    "titulo": "Expansão da Ferramenta Playground do Google",
+    "paragrafos": [
+      "A ferramenta Playground, voltada para a criação de jogos simples diretamente pelo navegador sem precisar digitar linhas de código, foi expandida para mais de 30 novos países e passou a suportar mais de 40 idiomas, incluindo o Brasil. A proposta é permitir que qualquer pessoa crie jogos apenas descrevendo o conceito em texto, facilitando o compartilhamento e a publicação na comunidade global de forma integrada em dispositivos móveis e desktops."
+    ],
+    "por_que_importa": "Isso é só uma aposta de correlação sobre o avanço de interfaces no-code para o público geral.",
+    "dia": "2026-12-11"
   }
 ]

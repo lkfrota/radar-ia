@@ -1,5 +1,20 @@
 [
   {
+    "url": "https://www.deeplearning.ai/the-batch/we-need-better-ways-to-use-ai-to-learn/",
+    "fonte": "The Batch (DeepLearning.AI)",
+    "tema": "aprendizado e educacao",
+    "tipo": "artigo",
+    "categoria": "adjacente",
+    "nota": 6.95,
+    "titulo": "O perigo do aprendizado com chatbots de inteligência artificial",
+    "paragrafos": [
+      "Pesquisas recentes mostram que deixar a inteligência artificial (IA) pensar por você, um processo conhecido como descarregamento cognitivo, reduz a retenção de conhecimento. Em um estudo da Universidade da Pensilvânia, estudantes usando o GPT-4 se deram bem em exercícios práticos, mas tiraram notas piores em exames sem IA, sem perceberem que haviam aprendido menos.",
+      "Outros testes com programadores e estudantes reforçam que depender excessivamente de agentes de IA prejudica o aprendizado real e causa atrofia cognitiva a longo prazo. Os sistemas atuais foram desenhados para entregar respostas e realizar tarefas rapidamente, e não para ensinar o usuário."
+    ],
+    "por_que_importa": "Como engenheiro mecânico, isso é importante para lembrar que consultar manuais e resolver problemas complexos manualmente ainda é vital para manter sua capacidade técnica afiada na manutenção industrial.",
+    "dia": "2026-12-12"
+  },
+  {
     "url": "https://www.ff.bio/ui/evangelion",
     "fonte": "Hacker News (descoberta)",
     "tema": "automacao industrial",
@@ -60,6 +75,21 @@
     "dia": "2026-12-11"
   },
   {
+    "url": "https://www.deeplearning.ai/the-batch/ergo-turbocharges-u-s-open-models/",
+    "fonte": "The Batch (DeepLearning.AI)",
+    "tema": "modelos abertos",
+    "tipo": "artigo",
+    "categoria": "perfil",
+    "nota": 6.58,
+    "titulo": "Lançamento do Ergo: o novo modelo aberto da Amazon",
+    "paragrafos": [
+      "A Amazon lançou o Ergo, um modelo de linguagem grande (LLM, um sistema de IA treinado para entender e gerar texto) com 1,1 trilhão de parâmetros (variáveis internas que definem a capacidade de processamento do modelo) e pesos abertos, permitindo customização por empresas.",
+      "O modelo se destaca em agentes de programação e processamento rápido de textos. Seu treinamento foi feito em clusters de computadores na nuvem usando aceleradores proprietários da Amazon, demonstrando alta eficiência operacional."
+    ],
+    "por_que_importa": "É uma aposta de correlação para o seu perfil, já que modelos abertos gigantescos podem futuramente ser adaptados localmente para otimizar plantas industriais ou sistemas de energia solar.",
+    "dia": "2026-12-12"
+  },
+  {
     "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
     "fonte": "Google AI Blog",
     "tema": "ferramentas de ia",
@@ -75,49 +105,49 @@
     "dia": "2026-12-10"
   },
   {
-    "url": "https://www.deeplearning.ai/the-batch/qwen4-available-as-35b-open-model/",
-    "fonte": "The Batch (DeepLearning.AI)",
-    "tema": "modelos abertos",
+    "url": "https://huggingface.co/blog/training-swarms-part-2",
+    "fonte": "Hugging Face Blog",
+    "tema": "agentes de ia",
     "tipo": "artigo",
     "categoria": "perfil",
-    "nota": 6.32,
-    "titulo": "Qwen4 available as 35B open model: Minimax M4 rivals top closed models on benchmarks",
+    "nota": 6.15,
+    "titulo": "A comunicação entre múltiplos agentes de inteligência artificial",
     "paragrafos": [
-      "A Alibaba lançou o Qwen4-35B-A3B, um modelo de código aberto do tipo 'Mixture-of-Experts' (arquitetura que ativa apenas uma fração dos parâmetros por vez para economizar computação), capaz de processar texto, imagens e vídeos com uma janela de contexto nativa muito ampla.",
-      "Além disso, a MiniMax lançou o M4, um modelo massivo de 2,74 trilhões de parâmetros que opera via API, utilizando um novo esquema de atenção esparsa para reduzir o cache de dados e acelerar o processamento em hardware dedicado."
+      "Estudos sobre enxames de agentes (sistemas onde vários softwares de IA colaboram entre si) buscam entender se vale a pena gastar poder computacional para fazer diferentes inteligências conversarem entre si na solução de uma tarefa.",
+      "A pesquisa mede se a troca de pistas e o processamento paralelo entre múltiplos agentes realmente resolvem problemas mais rápido ou com melhor qualidade do que um único agente isolado consumindo o mesmo orçamento de tokens (unidades de texto processadas pela IA)."
     ],
-    "por_que_importa": "Interessante para quem desenvolve agentes de IA locais ou em nuvem para automação de processos.",
-    "dia": "2026-12-09"
+    "por_que_importa": "Interessante para a área de agentes de IA, ajudando a entender se sistemas multi-agentes trazem ganho real de eficiência ou se geram apenas custo desnecessário de processamento.",
+    "dia": "2026-12-12"
   },
   {
-    "url": "https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end",
-    "fonte": "Hacker News (descoberta)",
-    "tema": "programacao e automacao",
-    "tipo": "discussao",
-    "categoria": "perfil",
-    "nota": 6.1,
-    "titulo": "On Donald Knuth’s lecture “Claude and The Art of Computer Programming”",
-    "paragrafos": [
-      "Donald Knuth, renomado autor da obra clássica 'The Art of Computer Programming' (TAOCP), apresentou sua tradicional palestra de Natal com o título espirituoso 'Claude and The Art of Computer Programming', fazendo um trocadilho com os modelos de linguagem modernos.",
-      "A palestra abordou a linha do tempo de seus encontros com modelos de IA (LLMs), mostrando desde um ceticismo inicial cômico até interações e debates sobre a precisão de códigos gerados por inteligência artificial em comparação ao rigor matemático tradicional."
-    ],
-    "por_que_importa": "É só uma aposta de correlação sobre a história da computação e IA.",
-    "dia": "2026-12-09"
-  },
-  {
-    "url": "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex",
+    "url": "https://openai.com/business/customer-stories/mozilla-firefox-security",
     "fonte": "OpenAI News",
+    "tema": "seguranca e automacao",
+    "tipo": "artigo",
+    "categoria": "perfil",
+    "nota": 5.95,
+    "titulo": "Mozilla usa inteligência artificial para encontrar falhas no Firefox",
+    "paragrafos": [
+      "A Mozilla utilizou um fluxo de trabalho automatizado baseado no modelo GPT-6 Cyber para inspecionar o código do navegador Firefox. O sistema gerou casos de teste e descobriu 146 bugs em cerca de três semanas de testes ao vivo.",
+      "O processo combinou varreduras de código com ferramentas de teste de vulnerabilidade já utilizadas pelos pesquisadores da empresa. Os achados foram validados por agentes autônomos e depois revisados por engenheiros humanos antes de gerarem correções definitivas."
+    ],
+    "por_que_importa": "É uma aposta de correlação, mostrando como fluxos automatizados com IA podem ser aplicados na validação rigorosa de códigos e sistemas complexos.",
+    "dia": "2026-12-12"
+  },
+  {
+    "url": "https://huggingface.co/papers/2612.08451",
+    "fonte": "Hugging Face Papers (descoberta)",
     "tema": "agentes de ia",
     "tipo": "artigo",
     "categoria": "perfil",
     "nota": 5.86,
-    "titulo": "Perplexity builds and secures AI search with Codex and Daybreak",
+    "titulo": "EffiMem: gerenciamento eficiente de memória para agentes multimodais",
     "paragrafos": [
-      "A Perplexity está utilizando modelos avançados da OpenAI para alimentar sua plataforma de trabalho baseada em agentes de IA, permitindo que usuários concluam tarefas complexas de longa duração — desde a escrita de softwares até a criação de documentos.",
-      "A equipe de engenharia da Perplexity também emprega ferramentas automatizadas da OpenAI para gerenciar todo o ciclo de desenvolvimento de software, incluindo a escrita de códigos, testes e verificações de segurança em tempo real."
+      "Agentes multimodais (IAs capazes de processar diferentes tipos de dados, como texto e imagens visuais) sofrem com altos custos de processamento e cache ao tentarem lembrar de observações visuais passadas. Para resolver isso, foi criado o EffiMem, um framework que integra adaptação visual e alocação de memória guiada por perda.",
+      "A tecnologia otimiza o nível de detalhes do histórico visual e reduz custos de execução e armazenamento no cache de forma conjunta, mantendo a mesma precisão em tarefas complexas."
     ],
-    "por_que_importa": "Útil para consultoria de dados e automação de fluxos de trabalho complexos de engenharia.",
-    "dia": "2026-12-09"
+    "por_que_importa": "É uma aposta de correlação, relevante caso você trabalhe no futuro com visão computacional aplicada à monitoração de equipamentos industriais ou painéis solares.",
+    "dia": "2026-12-12"
   },
   {
     "url": "https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance/",
@@ -135,21 +165,6 @@
     "dia": "2026-12-11"
   },
   {
-    "url": "https://huggingface.co/papers/2612.04778",
-    "fonte": "Hugging Face Papers (descoberta)",
-    "tema": "visao computacional",
-    "tipo": "artigo",
-    "categoria": "adjacente",
-    "nota": 5.61,
-    "titulo": "Chain-of-Multimodal-Thought: Interleaved Textual and Latent Visual Reasoning",
-    "paragrafos": [
-      "Foi introduzido o método Chain-of-Multimodal-Thought (CoMT), que combina raciocínio textual passo a passo com pensamentos visuais latentes (tokens contínuos que codificam detalhes como profundidade e limites de objetos).",
-      "O modelo utiliza supervisão de especialistas em visão computacional — como o DINOv2 para semântica de cenas, Depth Anything V2 para mapas de profundidade e o SAM 3 para segmentação de objetos — superando abordagens puramente textuais em tarefas centradas em percepção visual."
-    ],
-    "por_que_importa": "Relevante para visão computacional aplicada à inspeção visual automatizada em manutenção industrial.",
-    "dia": "2026-12-09"
-  },
-  {
     "url": "https://huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx",
     "fonte": "Hugging Face Blog",
     "tema": "ferramentas de ia",
@@ -163,21 +178,6 @@
     ],
     "por_que_importa": "Isso importa para o seu perfil em consultoria de dados e segurança industrial, pois demonstra a viabilidade de rodar modelos de IA avançados localmente em estações de trabalho de alta performance, mantendo segredos industriais protegidos da nuvem.",
     "dia": "2026-12-10"
-  },
-  {
-    "url": "https://latent.space/p/apify/",
-    "fonte": "Latent Space",
-    "tema": "agentes de ia",
-    "tipo": "artigo",
-    "categoria": "perfil",
-    "nota": 5.43,
-    "titulo": "⚡️ The State of Agentic Commerce — Jan Čurn, CEO of Apify",
-    "paragrafos": [
-      "Na conferência AI Engineer CODE, Jan Čurn (CEO da Apify) discutiu o surgimento do comércio de agentes de IA, onde o software autônomo executa tarefas de busca e precisa pagar por ferramentas de terceiros em tempo real. A Apify viu seus pagamentos a desenvolvedores dispararem para mais de US$ 2 milhões mensais, impulsionados pela venda de scrapers (ferramentas de extração de dados da web) que agora atendem tanto humanos quanto agentes autônomos.",
-      "O podcast aborda os desafios práticos dessa economia de máquinas, incluindo como um agente paga por serviços usando protocolos como x402 e o Machine Payments Protocol. Para operar, essas ferramentas precisam lidar com cobranças dinâmicas e sistemas de faturamento automatizados, criando um mercado bilateral de ferramentas de desenvolvimento comparável ao papel do OpenRouter para modelos de linguagem."
-    ],
-    "por_que_importa": "Como engenheiro mecânico em agentes de IA, entender como sistemas autônomos realizam transações e compram APIs é essencial para projetar arquiteturas que interagem com o mundo físico e digital de forma autônoma.",
-    "dia": "2026-12-09"
   },
   {
     "url": "https://www.anthropic.com/news/risk-report-updates",
@@ -210,17 +210,18 @@
     "dia": "2026-12-11"
   },
   {
-    "url": "https://blog.google/innovation-and-ai/technology/ai/playground-expansion/",
-    "fonte": "Google AI Blog",
-    "tema": "ferramentas sem codigo",
-    "tipo": "artigo",
+    "url": "https://arxiv.org/abs/2509.24372",
+    "fonte": "Hacker News (descoberta)",
+    "tema": "fine-tuning",
+    "tipo": "discussao",
     "categoria": "adjacente",
-    "nota": 4.84,
-    "titulo": "Expansão da Ferramenta Playground do Google",
+    "nota": 4.98,
+    "titulo": "Estratégias de evolução para ajuste fino de modelos de linguagem",
     "paragrafos": [
-      "A ferramenta Playground, voltada para a criação de jogos simples diretamente pelo navegador sem precisar digitar linhas de código, foi expandida para mais de 30 novos países e passou a suportar mais de 40 idiomas, incluindo o Brasil. A proposta é permitir que qualquer pessoa crie jogos apenas descrevendo o conceito em texto, facilitando o compartilhamento e a publicação na comunidade global de forma integrada em dispositivos móveis e desktops."
+      "O aprendizado por reforço tem sido a técnica dominante para o ajuste fino (fine-tuning, o processo de adaptar um modelo pré-treinado para uma tarefa específica) de grandes modelos de linguagem. Contudo, uma nova pesquisa demonstrou que as estratégias de evolução (métodos inspirados na seleção natural para otimizar parâmetros) podem ser aplicadas com sucesso em modelos de bilionários parâmetros.",
+      "A abordagem se mostrou uma alternativa estável e sem retropropagação (backpropagation, o algoritmo matemático central para treinar redes neurais), oferecendo maior tolerância a recompensas atrasadas em comparação ao aprendizado por reforço tradicional."
     ],
-    "por_que_importa": "Isso é só uma aposta de correlação sobre o avanço de interfaces no-code para o público geral.",
-    "dia": "2026-12-11"
+    "por_que_importa": "É apenas uma aposta de correlação sobre avanços acadêmicos na matemática de treinamento de inteligências artificiais.",
+    "dia": "2026-12-12"
   }
 ]

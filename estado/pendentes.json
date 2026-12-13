@@ -1,5 +1,37 @@
 [
   {
+    "url": "https://www.deeplearning.ai/the-batch/an-agents-memories-are-its-choices/",
+    "fonte": "The Batch (DeepLearning.AI)",
+    "tema": "agentes de ia",
+    "tipo": "artigo",
+    "categoria": "perfil",
+    "nota": 10,
+    "titulo": "Novas memórias para agentes de inteligência artificial",
+    "paragrafos": [
+      "Sistemas de inteligência artificial baseados em agentes autônomos costumam usar memórias para registrar experiências passadas e guiar tarefas futuras. No entanto, se essas memórias forem imprecisas ou contraditórias, o desempenho da máquina cai drasticamente.",
+      "Para resolver esse problema, pesquisadores criaram o WikiTrace, um sistema de backend de memória que armazena ações e resultados. Quando o agente tem dúvidas sobre uma informação resgatada, ele pode checar os passos lógicos que o levaram àquela conclusão.",
+      "Em testes com tarefas práticas, robóticas e científicas, os modelos equipados com essa tecnologia superaram todas as outras abordagens de mercado, garantindo maior precisão e confiabilidade nas decisões operacionais tomadas pela IA."
+    ],
+    "por_que_importa": "Isso importa para a criação de agentes de IA mais confiáveis, reduzindo falhas lógicas em sistemas autônomos complexos.",
+    "dia": "2026-12-13"
+  },
+  {
+    "url": "https://www.deeplearning.ai/the-batch/securing-global-data-post-ai/",
+    "fonte": "The Batch (DeepLearning.AI)",
+    "tema": "seguranca de dados",
+    "tipo": "artigo",
+    "categoria": "perfil",
+    "nota": 9.68,
+    "titulo": "Alerta de segurança cibernética e criptografia pós-quântica",
+    "paragrafos": [
+      "A Agência de Segurança Nacional dos Estados Unidos (NSA), em conjunto com a OpenAI e a Anthropic, emitiu um alerta urgente para que organizações modernizem seus sistemas de criptografia antes do previsto.",
+      "O aviso decorre da descoberta de falhas matemáticas fundamentais em protocolos atuais de segurança digital, como a criptografia de curva elíptica. Embora a ameaça principal fosse esperada apenas para a chegada dos computadores quânticos, falhas na matemática subjacente mostraram vulnerabilidades imediatas que podem ser exploradas por IAs avançadas.",
+      "Grandes empresas de tecnologia e órgãos governamentais já anunciaram planos para acelerar a migração para a criptografia pós-quântica até o primeiro semestre de 2027, antecipando-se a possíveis ataques cibernéticos em larga escala."
+    ],
+    "por_que_importa": "É uma aposta de correlação sobre a segurança de redes industriais e dados sensíveis de infraestruturas críticas no futuro próximo.",
+    "dia": "2026-12-13"
+  },
+  {
     "url": "https://www.deeplearning.ai/the-batch/we-need-better-ways-to-use-ai-to-learn/",
     "fonte": "The Batch (DeepLearning.AI)",
     "tema": "aprendizado e educacao",
@@ -90,21 +122,6 @@
     "dia": "2026-12-12"
   },
   {
-    "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
-    "fonte": "Google AI Blog",
-    "tema": "ferramentas de ia",
-    "tipo": "artigo",
-    "categoria": "perfil",
-    "nota": 6.36,
-    "titulo": "Integração do plano Google AI Ultra em agentes de programação",
-    "paragrafos": [
-      "O Google lançou um programa piloto que permite a assinantes do Google AI Ultra utilizarem os modelos Gemini 4 diretamente dentro de ferramentas e agentes de programação de terceiros, como OpenCode e Pi.",
-      "Os usuários ganham uma cota mensal separada para rodar os modelos em aplicativos compatíveis, sem consumir os limites de uso das plataformas oficiais do Google."
-    ],
-    "por_que_importa": "Isso é só uma aposta de correlação, indicando a expansão do ecossistema de ferramentas de IA que você pode utilizar no suporte ao desenvolvimento técnico.",
-    "dia": "2026-12-10"
-  },
-  {
     "url": "https://huggingface.co/blog/training-swarms-part-2",
     "fonte": "Hugging Face Blog",
     "tema": "agentes de ia",
@@ -163,21 +180,6 @@
     ],
     "por_que_importa": "É só uma aposta de correlação sobre falhas de segurança em software corporativo.",
     "dia": "2026-12-11"
-  },
-  {
-    "url": "https://huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx",
-    "fonte": "Hugging Face Blog",
-    "tema": "ferramentas de ia",
-    "tipo": "artigo",
-    "categoria": "adjacente",
-    "nota": 5.45,
-    "titulo": "Processamento local de modelos de linguagem em hardware Lenovo e NVIDIA",
-    "paragrafos": [
-      "Uma equipe de tecnologia participou de uma maratona de programação usando uma estação de trabalho Lenovo ThinkStation PGX equipada com chip NVIDIA GB10 e 128 GB de memória unificada. O objetivo foi rodar inteligência artificial localmente para evitar o vazamento de dados confidenciais de empresas.",
-      "No período, a equipe treinou modelos, aplicou quantização para otimização de desempenho e manteve múltiplos modelos rodando simultaneamente na mesma máquina física."
-    ],
-    "por_que_importa": "Isso importa para o seu perfil em consultoria de dados e segurança industrial, pois demonstra a viabilidade de rodar modelos de IA avançados localmente em estações de trabalho de alta performance, mantendo segredos industriais protegidos da nuvem.",
-    "dia": "2026-12-10"
   },
   {
     "url": "https://www.anthropic.com/news/risk-report-updates",

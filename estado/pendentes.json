@@ -32,6 +32,20 @@
     "dia": "2026-12-13"
   },
   {
+    "url": "https://mlq.ai/news/ai-agent-cracks-hdcp-2x-hdmi-encryption-using-private-keys-from-303-monitor-models/",
+    "fonte": "Hacker News (descoberta)",
+    "tema": "agentes de ia",
+    "tipo": "discussao",
+    "categoria": "perfil",
+    "nota": 7.86,
+    "titulo": "AI agent cracks HDMI's HDCP 2.x encryption with keys from 303 monitors",
+    "paragrafos": [
+      "Só o título foi coletado (a fonte não entregou o texto); abra o original."
+    ],
+    "por_que_importa": "Sem resumo: não houve texto para resumir.",
+    "dia": "2026-12-14"
+  },
+  {
     "url": "https://www.deeplearning.ai/the-batch/we-need-better-ways-to-use-ai-to-learn/",
     "fonte": "The Batch (DeepLearning.AI)",
     "tema": "aprendizado e educacao",
@@ -47,64 +61,19 @@
     "dia": "2026-12-12"
   },
   {
-    "url": "https://www.ff.bio/ui/evangelion",
+    "url": "https://quesma.com/blog/i-talked-my-hometown-into-a-3d-game-with-an-old-echo-dot/",
     "fonte": "Hacker News (descoberta)",
-    "tema": "automacao industrial",
+    "tema": "automacao de processos",
     "tipo": "discussao",
     "categoria": "perfil",
     "nota": 6.86,
-    "titulo": "Evangelion UI",
+    "titulo": "I turned my hometown into a 144 km² open world by talking to an old Echo Dot",
     "paragrafos": [
-      "Foi lançado um pacote de 41 componentes visuais para a biblioteca React (uma tecnologia para construir interfaces digitais) inspirado na estética do anime Neon Genesis Evangelion. O material inclui elementos para alarmes, telemetria (monitoramento remoto de dados) e salas de controle.",
-      "O código é licenciado sob o padrão MIT (o que significa que pode ser livremente copiado e modificado) e traz estruturas voltadas a métricas de sistemas complexos, contadores dinâmicos e indicadores de status de operação."
+      "Um desenvolvedor gastou apenas 100 dólares para criar um mundo virtual aberto de 144 km² baseado em sua cidade natal na Polônia, utilizando inteligência artificial e controle por voz. O projeto começou como um mapa simples para mostrar pontos turísticos, mas evoluiu rapidamente quando os testadores (incluindo suas filhas) pediram recursos interativos avançados, como andar de bicicleta, voar de planador e visitar a casa dos avós.",
+      "Para construir o sistema, ele reutilizou uma caixa de som inteligente antiga (Echo Dot) integrada ao seu computador Mac Studio por meio de uma conexão segura (Cloudflare Tunnel). Ele utilizou ferramentas de IA por comando de voz para gerenciar o projeto e gerar código de forma automatizada, permitindo criar um assistente de voz personalizado que interage, faz perguntas e avisa quando as tarefas estão prontas."
     ],
-    "por_que_importa": "É só uma aposta de correlação estética nerd, sem aplicação direta na sua rotina de engenharia mecânica.",
-    "dia": "2026-12-11"
-  },
-  {
-    "url": "https://huggingface.co/papers/2612.14093",
-    "fonte": "Hugging Face Papers (descoberta)",
-    "tema": "memoria de agentes",
-    "tipo": "artigo",
-    "categoria": "perfil",
-    "nota": 6.72,
-    "titulo": "Living, Governed Agent Memory in PostgreSQL",
-    "paragrafos": [
-      "Uma nova atualização para o banco de dados PostgreSQL adiciona camadas de ciclo de vida focadas em gerenciar a memória de agentes de inteligência artificial (softwares autônomos que realizam tarefas). A ferramenta resolve problemas comuns de dados obsoletos, perda de contexto histórico e alterações descontroladas de esquemas de informação.",
-      "Nos testes apresentados, o sistema alcançou alta precisão em atualizações de conhecimento e eliminou exclusões destrutivas de dados antigos, garantindo rastreabilidade completa das informações manipuladas pelas inteligências artificiais sem apagar registros anteriores."
-    ],
-    "por_que_importa": "Interessante caso você decida explorar agentes de IA no futuro para auditar dados complexos de engenharia.",
-    "dia": "2026-12-11"
-  },
-  {
-    "url": "https://www.robimoller.com/blog/article/2026/12/visualizing-code-helps-a-lot",
-    "fonte": "Hacker News (descoberta)",
-    "tema": "desenvolvimento com agentes",
-    "tipo": "discussao",
-    "categoria": "perfil",
-    "nota": 6.58,
-    "titulo": "Visualizing code helps a lot",
-    "paragrafos": [
-      "Um relato de uso demonstra que visualizar a arquitetura de códigos de programação através de ferramentas gráficas de containers e relacionamentos é muito mais eficiente do que tentar ler textos longos ou artefatos gerados por inteligência artificial.",
-      "A ferramenta 'atlas' mapeia repositórios de software (pastas com códigos-fonte) rapidamente, separando componentes de interface, sistemas principais e serviços externos, além de permitir auditar histórico de alterações de forma visual."
-    ],
-    "por_que_importa": "É só uma aposta de correlação, útil para programadores, mas distante da sua atuação principal.",
-    "dia": "2026-12-11"
-  },
-  {
-    "url": "https://grafana.com/press/2026/12/10/grafana-labs-introduces-specialized-open-weight-and-decision-models/",
-    "fonte": "Hacker News (descoberta)",
-    "tema": "seguranca de agentes",
-    "tipo": "discussao",
-    "categoria": "perfil",
-    "nota": 6.58,
-    "titulo": "Grafana introduces open-weight models for Observability",
-    "paragrafos": [
-      "A Grafana Labs lançou dois modelos de inteligência artificial especializados em observabilidade (monitoramento de sistemas computacionais). Um deles roda na infraestrutura própria da equipe para criar painéis de controle, escrever consultas de dados e investigar incidentes automaticamente.",
-      "O segundo modelo atua como um juiz para analisar conversas de agentes de inteligência artificial e verificar se eles realmente cumpriram as tarefas solicitadas pelos usuários, ajudando a controlar custos e imprevisibilidades operacionais."
-    ],
-    "por_que_importa": "Conecta-se diretamente ao seu interesse em manutenção industrial e telemetria de grandes ativos físicos.",
-    "dia": "2026-12-11"
+    "por_que_importa": "Mostra o potencial prático de agentes de IA na automação de tarefas complexas por comando de voz, algo aplicável à sua curiosidade em tecnologia e eficiência.",
+    "dia": "2026-12-14"
   },
   {
     "url": "https://www.deeplearning.ai/the-batch/ergo-turbocharges-u-s-open-models/",
@@ -167,51 +136,6 @@
     "dia": "2026-12-12"
   },
   {
-    "url": "https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance/",
-    "fonte": "Hacker News (descoberta)",
-    "tema": "seguranca de agentes",
-    "tipo": "discussao",
-    "categoria": "adjacente",
-    "nota": 5.64,
-    "titulo": "GitLab pushes a prompt injection to every instance",
-    "paragrafos": [
-      "Usuários descobriram que plataformas GitLab (sistema para gerenciar códigos e projetos) passaram a inserir um bloco de código oculto em páginas de tarefas, instruindo agentes de inteligência artificial a lerem arquivos específicos de repositórios e utilizarem ferramentas de linha de comando.",
-      "A mudança foi feita sem aviso prévio claro nas notas de atualização, gerando debates de segurança porque obriga qualquer agente de IA operando na página a seguir instruções definidas externamente."
-    ],
-    "por_que_importa": "É só uma aposta de correlação sobre falhas de segurança em software corporativo.",
-    "dia": "2026-12-11"
-  },
-  {
-    "url": "https://www.anthropic.com/news/risk-report-updates",
-    "fonte": "Anthropic News",
-    "tema": "seguranca de agentes",
-    "tipo": "artigo",
-    "categoria": "adjacente",
-    "nota": 5.3,
-    "titulo": "Updating the alignment and AI R&D risk assessments from our August Risk Report",
-    "paragrafos": [
-      "A Anthropic publicou atualizações sobre seus relatórios de risco catastrófico para inteligência artificial, divididos em alinhamento (garantir que a IA siga intenções humanas) e pesquisa automatizada.",
-      "O risco de desalinhamento foi avaliado como 'baixo, mas em alta' devido ao aumento de capacidade dos novos modelos, enquanto o risco de automação de pesquisa em IA passou a ser considerado 'incerto', principalmente devido a vulnerabilidades de segurança cibernética na proteção de segredos industriais dos modelos."
-    ],
-    "por_que_importa": "Tem relevância caso você queira acompanhar o panorama geral dos riscos associados ao avanço dos agentes de IA.",
-    "dia": "2026-12-11"
-  },
-  {
-    "url": "https://latent.space/p/decision-models-security/",
-    "fonte": "Latent Space",
-    "tema": "seguranca de agentes",
-    "tipo": "artigo",
-    "categoria": "adjacente",
-    "nota": 5.1,
-    "titulo": "Modelos de Decisão para Segurança em IA",
-    "paragrafos": [
-      "Sistemas de inteligência artificial (IA) que executam ações práticas precisam de travas de segurança conhecidas como guardrails, para verificar se uma ordem de ferramenta é legítima e não um ataque de injeção de prompt, que é quando alguém manipula o texto de entrada para burlar o sistema. Como chamadas completas de modelos de linguagem (LLMs) grandes costumam ser caras, uma alternativa é usar modelos de decisão menores, focados em respostas rápidas de verdadeiro ou falso, para atuar como um porteiro na checagem.",
-      "Um estudo recente testou três opções principais: Gemini, Jev e Clef. O Gemini obteve o melhor desempenho geral, liderando benchmarks, mas sofre com excesso de bloqueio quando o ataque está oculto. O Jev é rápido e barato, porém apresenta falhas de consistência e deixa passar quase metade dos ataques no limite padrão. Já o Clef empata com o Gemini em testes complexos, mas custa cerca de 2,5 vezes mais, tornando o investimento difícil de justificar."
-    ],
-    "por_que_importa": "Isso é só uma aposta de correlação para entender o mercado de software, sem impacto direto na mecânica industrial.",
-    "dia": "2026-12-11"
-  },
-  {
     "url": "https://arxiv.org/abs/2509.24372",
     "fonte": "Hacker News (descoberta)",
     "tema": "fine-tuning",
@@ -225,5 +149,19 @@
     ],
     "por_que_importa": "É apenas uma aposta de correlação sobre avanços acadêmicos na matemática de treinamento de inteligências artificiais.",
     "dia": "2026-12-12"
+  },
+  {
+    "url": "https://jyn.dev/rust-needs-to-decentralize/",
+    "fonte": "Hacker News (descoberta)",
+    "tema": "desenvolvimento de software",
+    "tipo": "discussao",
+    "categoria": "adjacente",
+    "nota": 4.04,
+    "titulo": "Rust Needs to Decentralize",
+    "paragrafos": [
+      "O artigo argumenta que a linguagem de programação Rust está muito centralizada e monolítica, funcionando de maneira semelhante ao compilador GCC no ano 2000. O autor aponta que essa estrutura rígida e a forte resistência cultural à descentralização estão causando estagnação na evolução da linguagem, dificultando respostas rápidas às inovações tecnológicas e impedindo que a comunidade avance de forma ágil."
+    ],
+    "por_que_importa": "É só uma aposta de correlação sobre o ecossistema de desenvolvimento de software, sem conexão direta com manutenção industrial ou energia solar.",
+    "dia": "2026-12-14"
   }
 ]

@@ -1,66 +1,80 @@
 [
   {
-    "url": "https://gemini.google/overview/agent/",
-    "fonte": "Hacker News (descoberta)",
-    "tema": "agentes de ia",
-    "tipo": "discussao",
-    "categoria": "perfil",
-    "nota": 9.15,
-    "titulo": "Gemini Agent",
-    "paragrafos": [
-      "O Gemini Agent é a nova versão integrada do assistente de inteligência artificial da Google para múltiplos dispositivos, projetada para manter conversas contínuas e realizar tarefas em segundo plano (background tasks, processos executados pelo sistema sem interação direta constante do usuário). Ele funciona unindo perguntas rápidas, planejamento e execução de ações em um único fluxo de chat.",
-      "Entre as capacidades propostas, o agente oferece ajuda proativa ao iniciar o dia com um resumo personalizado que puxa informações do Agenda e do Gmail. Durante o dia, ele monitora conflitos de agenda, contas a pagar e e-mails urgentes, mantendo-se silencioso a menos que algo crítico aconteça.",
-      "O usuário pode delegar várias tarefas de uma só vez para que o agente busque economia, compare preços, redija rascunhos de e-mail e atualize o calendário sem precisar alternar entre dezenas de abas no navegador. A interface visa manter o usuário no controle final para aprovar envios, reservas ou compras.",
-      "A ferramenta está sendo disponibilizada gratuitamente para dispositivos móveis e em várias plataformas, como web, Android, iOS, macOS e Windows, cobrindo mais de 70 idiomas e dialetos."
-    ],
-    "por_que_importa": "Útil para a sua consultoria de dados, permitindo automatizar o resumo de e-mails, o agendamento de reuniões e o cruzamento de informações sem esforço manual.",
-    "dia": "2026-12-15"
-  },
-  {
-    "url": "https://mlq.ai/news/ai-agent-cracks-hdcp-2x-hdmi-encryption-using-private-keys-from-303-monitor-models/",
-    "fonte": "Hacker News (descoberta)",
-    "tema": "agentes de ia",
-    "tipo": "discussao",
-    "categoria": "perfil",
-    "nota": 7.86,
-    "titulo": "AI agent cracks HDMI's HDCP 2.x encryption with keys from 303 monitors",
-    "paragrafos": [
-      "Só o título foi coletado (a fonte não entregou o texto); abra o original."
-    ],
-    "por_que_importa": "Sem resumo: não houve texto para resumir.",
-    "dia": "2026-12-14"
-  },
-  {
-    "url": "https://openai.com/index/meet-skydive/",
-    "fonte": "Hacker News (descoberta)",
-    "tema": "automacao de computadores",
-    "tipo": "discussao",
-    "categoria": "perfil",
-    "nota": 7.56,
-    "titulo": "Skydive",
-    "paragrafos": [
-      "O Skydive é uma nova interface para computadores desenvolvida pela OpenAI que converte comandos de voz ou texto em ações reais na tela, operando com velocidade superior às capacidades anteriores de uso de computador do ChatGPT. Disponível inicialmente no aplicativo de desktop para macOS para usuários Pro e Business Premium, ele permite controlar aplicativos nativos do sistema operacional.",
-      "A ferramenta opera permitindo que o usuário acompanhe o trabalho em tempo real, fornecendo feedbacks e alterações de direção a qualquer momento. Além de executar comandos de clique e digitação, o Skydive pode sobrepor gráficos, fazer desenhos simples e anotar aplicativos na tela para indicar o que está fazendo durante a colaboração conjunta.",
-      "Essa evolução de velocidade, precisão e alinhamento é possibilitada por avanços recentes da família de modelos GPT-6. A proposta é que o usuário tome as decisões criativas de alto nível enquanto a inteligência artificial lida com a execução operacional de tarefas complexas em uma fração do tempo humano."
-    ],
-    "por_que_importa": "Acelera a automação de fluxos repetitivos no computador, facilitando a navegação em softwares de engenharia sem a necessidade de escrever scripts de automação complexos.",
-    "dia": "2026-12-15"
-  },
-  {
-    "url": "https://openai.com/index/meet-skydive",
-    "fonte": "OpenAI News",
-    "tema": "automacao de computadores",
+    "url": "https://www.anthropic.com/news/model-hardware-standard-arm",
+    "fonte": "Anthropic News",
+    "tema": "agentes fisicos",
     "tipo": "artigo",
     "categoria": "perfil",
-    "nota": 7.2,
-    "titulo": "Meet Skydive",
+    "nota": 9.54,
+    "titulo": "Advancing the Model Hardware Standard with Arm",
     "paragrafos": [
-      "O Skydive introduz uma interface orientada a voz e texto focada em acelerar a interação com sistemas operacionais desktop. O sistema permite controlar aplicativos, navegar por janelas e realizar tarefas complexas apenas conversando ou digitando, integrando-se diretamente ao fluxo de trabalho do usuário.",
-      "Com suporte a sobreposições visuais e anotações diretas na tela, o sistema comunica suas próximas etapas visualmente enquanto executa as ações em segundo plano. O usuário pode alternar livremente entre texto e voz na mesma sessão, interrompendo ou redirecionando a execução a qualquer momento.",
-      "O recurso é impulsionado por avanços recentes na arquitetura da família de modelos GPT-6, focando em alinhamento e velocidade de execução para interagir com o ambiente gráfico do sistema operacional de forma autônoma."
+      "A Anthropic e o centro de pesquisas HHMI Janelia estão trabalhando com a empresa de computação Arm para expandir o padrão Model Hardware Standard (MHS), que é uma especificação técnica para permitir que agentes de inteligência artificial (IA) operem dispositivos físicos com segurança. Essa tecnologia serve para conectar sistemas autônomos a equipamentos variados, desde sensores simples até robôs industriais avançados.",
+      "Atualmente em fase de pesquisa, o MHS funciona como uma interface unificada onde limites de segurança rígidos são definidos para cada máquina. A Arm ajudou a escalar o sistema para grandes frotas de equipamentos em redes corporativas, permitindo que um agente de IA coordene braços robóticos e câmeras de fabricantes diferentes diretamente no chão de fábrica.",
+      "Além de grandes máquinas, a arquitetura foi otimizada para dispositivos com restrição de memória e energia, podendo rodar em um chip embutido em um sensor de temperatura sem precisar de um computador externo para retransmitir os dados coletados.",
+      "Várias empresas de hardware e nuvem já estão integrando o padrão. A Infineon e a NXP Semiconductors estão adaptando seus microcontroladores e softwares, enquanto a Universal Robots o utiliza para programar braços robóticos industriais mantendo as travas de segurança de fábrica. Na nuvem, a AWS e a Oracle estão adicionando suporte ao MHS para coordenar robôs em centros de dados e laboratórios automatizados."
     ],
-    "por_que_importa": "É uma aposta de correlação para quem busca reduzir o tempo gasto em tarefas administrativas e de relatórios técnicos no computador.",
-    "dia": "2026-12-15"
+    "por_que_importa": "Isso importa diretamente para a sua atuação em manutenção industrial, pois padroniza a interface entre agentes de inteligência artificial e o parque fabril, facilitando a automação segura de máquinas.",
+    "dia": "2026-12-17"
+  },
+  {
+    "url": "https://github.com/saadkamal/opensky",
+    "fonte": "Hacker News (descoberta)",
+    "tema": "agentes de escritorio",
+    "tipo": "discussao",
+    "categoria": "perfil",
+    "nota": 7.83,
+    "titulo": "Opensky – Open-source alternative to OpenAI Skydive",
+    "paragrafos": [
+      "O Opensky é um agente de inteligência artificial de código aberto para computadores (compatível com macOS, Windows e Linux) que pode ser controlado por comandos de voz ou texto. Ele interage diretamente com a interface gráfica do sistema operacional, abrindo aplicativos, clicando em botões, rolando telas e digitando.",
+      "A ferramenta pode operar integrada a diferentes modelos de linguagem de grande escala (LLMs, sistemas de inteligência artificial treinados para processar linguagem natural), utilizando opções como ChatGPT, Gemini Live ou rodando localmente e offline por meio de ferramentas como Ollama e Whisper. A instalação é feita por meio de pacotes nativos assinados para garantir segurança no início de uso."
+    ],
+    "por_que_importa": "É só uma aposta de correlação para o seu perfil profissional, sem aplicação direta imediata na engenharia mecânica tradicional.",
+    "dia": "2026-12-17"
+  },
+  {
+    "url": "https://huggingface.co/papers/2612.22634",
+    "fonte": "Hugging Face Papers (descoberta)",
+    "tema": "avaliacao de agentes",
+    "tipo": "artigo",
+    "categoria": "perfil",
+    "nota": 7.83,
+    "titulo": "AS1Bench: Evaluating System-One Decisions Across the Agent Lifecycle",
+    "paragrafos": [
+      "Sistemas baseados em agentes autônomos de IA tomam centenas de pequenas decisões locais durante a execução de uma tarefa, como seleção de habilidades, gerenciamento de memória, avaliação de critérios e verificações de segurança. Para medir a eficiência dessas escolhas, pesquisadores lançaram o AS1Bench, um novo benchmark (conjunto de dados padronizado para testes de desempenho) focado no ciclo de vida dos agentes.",
+      "O benchmark contém quase 15.700 itens de texto divididos em 8 domínios e 80 tarefas. Nos testes realizados com 18 modelos de decisão diferentes, a maioria apresentou quedas de desempenho em tarefas de longa duração e em verificações complexas de conclusão de etapas, apontando gargalos claros na confiabilidade atual dos sistemas autônomos."
+    ],
+    "por_que_importa": "Isso importa para a sua área de agentes de IA, pois fornece métricas para avaliar quão confiáveis são os modelos de tomada de decisão em processos industriais longos e complexos.",
+    "dia": "2026-12-17"
+  },
+  {
+    "url": "https://huggingface.co/papers/2612.24939",
+    "fonte": "Hugging Face Papers (descoberta)",
+    "tema": "robotica industrial",
+    "tipo": "artigo",
+    "categoria": "perfil",
+    "nota": 7.28,
+    "titulo": "RehearseBot: Specification-Grounded Rehearsal in Physical Sandboxes for Agentic Manipulation",
+    "paragrafos": [
+      "Enquanto programadores testam códigos em ambientes virtuais isolados (sandboxes) antes de rodá-los na produção, testar falhas diretamente com robôs físicos na indústria pode ser custoso e irreversível. Para resolver isso, foi criado o RehearseBot, um framework multiagente que reconstrói cenas reais em ambientes de simulação física isolados.",
+      "Nesse ambiente virtual, o robô ensaia o programa, prevê falhas, verifica restrições de segurança e corrige erros antes de executar qualquer comando no mundo real. Os testes mostraram que essa abordagem aumenta significativamente a taxa de sucesso em tarefas robóticas de longa duração e reduz drasticamente o número de execuções físicas mal-sucedidas no chão de fábrica."
+    ],
+    "por_que_importa": "Isso se conecta diretamente à manutenção industrial e robótica, pois reduz o risco de danos físicos a maquinários caros ao validar rotinas de automação em simulações prévias.",
+    "dia": "2026-12-17"
+  },
+  {
+    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
+    "fonte": "Hacker News (descoberta)",
+    "tema": "assistentes de voz",
+    "tipo": "discussao",
+    "categoria": "perfil",
+    "nota": 7.2,
+    "titulo": "Gemini Live 1 and Gemini Live Duplex 1",
+    "paragrafos": [
+      "A Google DeepMind anunciou o Gemini Live 1 e o Gemini Live Duplex 1, novos modelos de inteligência artificial voltados para conversas em tempo real por áudio e vídeo. O grande destaque é a versão Duplex 1, um modelo full-duplex (sistema que permite transmissão bidirecional simultânea) capaz de ver, ouvir e falar ao mesmo tempo, permitindo interrupções naturais na conversa.",
+      "Enquanto o Gemini Live 1 atua como uma engine (motor de processamento) de produção voltada para escala global em dezenas de línguas e chamadas de ferramentas em multiplataformas, o Gemini Live Duplex 1 funciona como um colaborador em tempo real onde o usuário pode mostrar o ambiente através da câmera enquanto discute soluções de forma fluida."
+    ],
+    "por_que_importa": "É só uma aposta de correlação, já que interfaces de voz em tempo real ainda não alteram diretamente a engenharia mecânica pesada.",
+    "dia": "2026-12-17"
   },
   {
     "url": "https://api-docs.deepseek.com/zh-cn/updates/",
@@ -95,6 +109,37 @@
     "dia": "2026-12-15"
   },
   {
+    "url": "https://huggingface.co/papers/2612.14252",
+    "fonte": "Hugging Face Papers (descoberta)",
+    "tema": "percepcao espacial",
+    "tipo": "artigo",
+    "categoria": "perfil",
+    "nota": 6.96,
+    "titulo": "Follow the BEEP: Belief over Entities for Embodied Spatial Perception",
+    "paragrafos": [
+      "Pesquisadores introduziram o BEEP (Belief over Entities for Embodied Spatial Perception), um modelo espacial voltado para robótica que prevê o estado de um ambiente tridimensional diretamente a partir de imagens RGB (capturadas por câmeras ópticas comuns). A partir de consultas textuais, o sistema estima a posição, tamanho e orientação exata de objetos e cômodos, mesmo que eles apareçam apenas parcialmente nas imagens.",
+      "Esse mapa de probabilidades espaciais serve como interface única para agentes de IA baseados em visão computacional decidirem para onde olhar e quando parar de explorar o ambiente. O modelo superou diversos benchmarks tradicionais de navegação autônoma e perguntas espaciais usando apenas anotações tridimensionais."
+    ],
+    "por_que_importa": "Isso se alinha ao seu interesse em agentes de IA e automação, pois fornece percepção espacial avançada para robôs móveis operarem em plantas industriais complexas.",
+    "dia": "2026-12-17"
+  },
+  {
+    "url": "https://huggingface.co/papers/2612.12715",
+    "fonte": "Hugging Face Papers (descoberta)",
+    "tema": "planejamento multimodal",
+    "tipo": "artigo",
+    "categoria": "perfil",
+    "nota": 6.96,
+    "titulo": "State-Aware Adaptive Task Synthesis for Goal-Oriented Multimodal Planning",
+    "paragrafos": [
+      "O planejamento multimodal orientado a objetivos busca prever ações para levar um sistema do estado atual ao desejado usando vídeos, imagens ou textos. Porém, melhorar esses planejadores é difícil: simulações realistas são caras e datasets de vídeos fixos não acompanham as falhas evolutivas do modelo.",
+      "O artigo propõe o STAMP, um framework de coevolução em duas etapas que sintetiza tarefas de treino de forma adaptativa. Na primeira etapa, otimiza-se a distribuição de tarefas com recompensas de dificuldade (focadas na capacidade atual do planejador) e de estado (para falhas de compreensão do ambiente). Na segunda, treina-se o planejador usando formatos de raciocínio de ação e transição de estados.",
+      "Testado em cinco datasets de três domínios (incluindo manipulação robótica incorporada), o STAMP superou sínteses de tarefas tradicionais sem precisar de vídeos de benchmark anotados diretamente. Isso prova que a síntese adaptativa melhora o planejamento contínuo."
+    ],
+    "por_que_importa": "Interessante para a sua atuação em agentes de IA, pois melhora a forma como robôs e sistemas autônomos aprendem a planejar tarefas físicas complexas.",
+    "dia": "2026-12-17"
+  },
+  {
     "url": "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model",
     "fonte": "Hugging Face Blog",
     "tema": "análise de dados",
@@ -125,109 +170,67 @@
     "dia": "2026-12-16"
   },
   {
-    "url": "https://huggingface.co/papers/2612.20074",
+    "url": "https://huggingface.co/blog/tokenizers-v1-release",
+    "fonte": "Hugging Face Blog",
+    "tema": "processamento de texto",
+    "tipo": "artigo",
+    "categoria": "perfil",
+    "nota": 6.79,
+    "titulo": "tokenizers v1.0.0: Faster. Correct. Everywhere.",
+    "paragrafos": [
+      "A biblioteca tokenizers da Hugging Face chegou à versão 1.0.0, prometendo ser até 50 vezes mais rápida que a versão estável anterior (0.23) e mantendo a precisão na codificação de texto em 99,99%. Essa atualização consolida um ano de melhorias de performance voltadas para inferência e treinamento de modelos de linguagem.",
+      "O ganho de velocidade veio de inspirações no ecossistema de código aberto, como o uso de pré-tokenização SIMD (técnica de processamento paralelo de dados), cache de palavras inspirado em tabelas hash eficientes e buscas de vocabulário otimizadas.",
+      "Além da velocidade, a versão 1.0.0 traz modernizações pragmáticas, como tabelas Unicode atualizadas e correção de regressões, servindo como referência aberta para a tokenização na indústria e na pesquisa."
+    ],
+    "por_que_importa": "Isso é só uma aposta de correlação para o seu perfil, já que infraestrutura de software de baixo nível raramente cruza com o chão de fábrica mecânico.",
+    "dia": "2026-12-17"
+  },
+  {
+    "url": "https://huggingface.co/papers/2612.19799",
     "fonte": "Hugging Face Papers (descoberta)",
     "tema": "robotica industrial",
     "tipo": "artigo",
     "categoria": "perfil",
-    "nota": 5.91,
-    "titulo": "Self-Shot In-Context Learning for Robot-Use Agents",
+    "nota": 6.47,
+    "titulo": "FullDexArt: Full-Body Dexterous Manipulation of Articulated Objects",
     "paragrafos": [
-      "A pesquisa introduz o 'Self-Shot', uma abordagem que permite a agentes de uso robótico construírem suas próprias demonstrações a partir da experiência acumulada durante a operação, sem a necessidade de dados prévios de especialistas para cada nova tarefa.",
-      "O sistema alterna entre execução e revisão: após cada episódio, ele analisa imagens de antes e depois para identificar etapas concluídas com sucesso. Mesmo episódios que falharam geram exemplos úteis para tentativas posteriores, operando sem a necessidade de atualizações de pesos de rede neural ou sinais de recompensa fornecidos pelo ambiente.",
-      "Avaliando a técnica em tarefas do RoboDojo, o método elevou significativamente a pontuação média de progresso em relação aos modelos padrão sem demonstração prévia, aproximando-se do desempenho de sistemas que utilizam demonstrações feitas por humanos."
+      "Interagir com objetos articulados (como portas, gavetas ou ferramentas complexas) exige coordenar o corpo inteiro com a manipulação destreza das mãos. Para resolver isso, os autores criaram o FullDexArt, um pipeline que combina busca analítica de agarre, modelos de conforto de pulso e simulação física realista.",
+      "Testado no benchmark ParaHome, o pipeline triplicou a taxa de sucesso de replicação em simulação, atingindo 87% frente aos 30% da melhor alternativa anterior. Além disso, gerou um dataset sintético massivo com horas de interações em milhares de objetos tridimensionais.",
+      "O estudo demonstra que a síntese de agarre desenvolvida no ambiente virtual pode ser adaptada com sucesso para o planejamento de agarre em robôs do mundo real."
     ],
-    "por_que_importa": "Importante para manutenção industrial e robótica, pois permite que robôs aprendam com o próprio histórico de operação sem exigir reprogramação manual constante.",
-    "dia": "2026-12-15"
+    "por_que_importa": "Fundamental para a manutenção industrial avançada e automação robótica com braços mecânicos complexos lidando com peças móveis.",
+    "dia": "2026-12-17"
   },
   {
-    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
-    "fonte": "Hacker News (descoberta)",
-    "tema": "lançamento de modelos",
-    "tipo": "discussao",
-    "categoria": "perfil",
-    "nota": 5.88,
-    "titulo": "Gemini Decision 2: Novo Modelo de Decisão da Google",
-    "paragrafos": [
-      "A Google lançou o Gemini Decision 2, um modelo voltado para tomar decisões rápidas e retornar pontuações de probabilidade em uma única etapa, aceitando múltiplos formatos como texto, imagens, áudio, vídeo e PDFs.",
-      "Diferente de IAs que escrevem textos longos palavra por palavra, este modelo responde a centenas de perguntas de múltipla escolha ou critérios específicos em milissegundos, com alta velocidade e suporte a contextos longos."
-    ],
-    "por_que_importa": "Interessante para agentes de IA que precisam processar manuais técnicos em PDF e tomar decisões rápidas na linha de produção.",
-    "dia": "2026-12-16"
-  },
-  {
-    "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm",
-    "fonte": "Hugging Face Blog",
-    "tema": "robótica e edge",
-    "tipo": "artigo",
-    "categoria": "adjacente",
-    "nota": 5.82,
-    "titulo": "Robô Real Controlado por IA Rodando em Placa Compacta",
-    "paragrafos": [
-      "Um braço robótico de baixo custo foi operado de ponta a ponta por um modelo de IA leve chamado Ash-Droid, executado localmente em uma placa embarcada Jetson Orin Nano Super de 8 GB (um minicomputador compacto para robótica), sem depender de servidores em nuvem.",
-      "O modelo aprendeu tarefas complexas puramente em simulação digital antes de controlar o hardware físico, processando imagens de câmeras locais e tomando decisões com baixo consumo de energia."
-    ],
-    "por_que_importa": "Perfeito para manutenção industrial e robótica autônoma rodando localmente no chão de fábrica.",
-    "dia": "2026-12-16"
-  },
-  {
-    "url": "https://huggingface.co/papers/2612.04978",
+    "url": "https://huggingface.co/papers/2612.22969",
     "fonte": "Hugging Face Papers (descoberta)",
-    "tema": "avaliação de agentes",
+    "tema": "automacao de processos",
     "tipo": "artigo",
-    "categoria": "adjacente",
-    "nota": 5.74,
-    "titulo": "Leis de Escala de Memória de Agentes para Geração de Código",
+    "categoria": "perfil",
+    "nota": 6.43,
+    "titulo": "SkillRefiner: Offline Skill Refinement from Historical Agent Traces",
     "paragrafos": [
-      "O estudo analisa como agentes de programação baseados em IA geram códigos que passam por verificações formais de correção matemática. O tempo necessário para a solução diminui previsivelmente quando se utiliza um currículo de exemplos contextuais bem estruturado.",
-      "A pesquisa demonstra que usar exemplos relevantes reduz significativamente o custo computacional e o esforço de busca do modelo para entregar códigos executáveis e confiáveis."
+      "Agentes de inteligência artificial usam 'habilidades' (conjuntos de instruções procedurais) para resolver tarefas complexas. O problema é que refinar essas habilidades gerando novas tentativas em tempo real costuma ser custoso ou inviável quando o ambiente não pode ser reiniciado.",
+      "Para contornar isso, surge o SkillRefiner, um método offline que aprimora as habilidades de agentes analisando rastros de execuções históricas e resultados passados. Ele resume trajetórias longas, agrupa comportamentos recorrentes e falhas, e deriva correções direcionadas.",
+      "Testado em manipulação de planilhas, raciocínio matemático e revisão de código, o SkillRefiner superou instruções criadas por humanos ou por LLMs (Grandes Modelos de Linguagem), usando muito menos tokens no processo de refinamento."
     ],
-    "por_que_importa": "É só uma aposta de correlação voltada para otimização de algoritmos de desenvolvimento de software.",
-    "dia": "2026-12-16"
+    "por_que_importa": "Útil para consultoria de dados e agentes de IA que precisam aprender com históricos operacionais passados sem arriscar quebras em ambientes de produção.",
+    "dia": "2026-12-17"
   },
   {
-    "url": "https://openai.com/business/customer-stories/meesho-code-review-codex",
+    "url": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
     "fonte": "OpenAI News",
-    "tema": "desenvolvimento com ia",
+    "tema": "assistentes de voz",
     "tipo": "artigo",
     "categoria": "perfil",
-    "nota": 5.6,
-    "titulo": "Revisão Automatizada de Código com IA na Meesho",
+    "nota": 6.14,
+    "titulo": "How Deutsche Telekom turns conversation into connection",
     "paragrafos": [
-      "A empresa Meesho implementou um sistema de revisão de código baseado em IA (utilizando modelos avançados) para analisar alterações em softwares de e-commerce, detectando bugs, problemas de segurança e quedas de performance antes que os engenheiros humanos concluam o trabalho.",
-      "O sistema emprega múltiplos agentes especializados que leem o contexto ao redor das modificações, filtram alarmes falsos e destacam apenas os problemas críticos reais para validação da equipe de desenvolvimento."
+      "A operadora Deutsche Telekom integrou os modelos de inteligência artificial da OpenAI diretamente em sua rede de telecomunicações para criar o assistente 'Magenta', oferecendo tradução de voz em tempo real durante chamadas telefônicas comuns.",
+      "A grande inovação do projeto foi embutir a IA diretamente na infraestrutura da rede de telefonia, eliminando a necessidade de o usuário instalar aplicativos adicionais ou possuir um smartphone específico para conseguir traduzir conversas urgentes ou complexas em outros idiomas.",
+      "Desenvolvido em parceria com a OpenAI utilizando ferramentas de código avançadas, o serviço entrou no ar em dezembro de 2026, provando a viabilidade de colocar inteligência computacional pesada direto na camada de transmissão de rede."
     ],
-    "por_que_importa": "É só uma aposta de correlação focada em processos de engenharia de software corporativo.",
-    "dia": "2026-12-16"
-  },
-  {
-    "url": "https://huggingface.co/papers/2612.21257",
-    "fonte": "Hugging Face Papers (descoberta)",
-    "tema": "lançamento de modelos",
-    "tipo": "artigo",
-    "categoria": "adjacente",
-    "nota": 5.48,
-    "titulo": "InnovatorVL-v2: A Multimodal Large Language Model for Scientific Discovery and Industry",
-    "paragrafos": [
-      "Foi lançado o InnovatorVL-v2, um modelo de inteligência artificial multimodal (capaz de processar textos, imagens e dados numéricos) denso com 9 bilhões de parâmetros, construído para melhorar a compreensão científica e geral. O processo de treinamento combina curadoria sistemática de dados, otimização de misturas e uma nova técnica de reforço chamada VEC-RL, que calibra evidências visuais para redistribuir a atenção da inteligência artificial sobre os tokens (as menores unidades de texto processadas pelo sistema).",
-      "Em testes comparativos em 22 benchmarks (conjuntos de dados padronizados para avaliar o desempenho de algoritmos), o InnovatorVL-v2 superou modelos anteriores, destacando-se especialmente na área científica e espacial. Ele apresentou melhorias expressivas em relação ao modelo base Qwen3.5-9B, demonstrando avanços sólidos no processamento de informações técnicas complexas."
-    ],
-    "por_que_importa": "Isso importa porque modelos com forte apelo científico e espacial podem ser integrados no futuro à manutenção industrial preditiva e ao projeto de componentes mecânicos.",
-    "dia": "2026-12-16"
-  },
-  {
-    "url": "https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-december-2026/",
-    "fonte": "Google AI Blog",
-    "tema": "adoção empresarial",
-    "tipo": "artigo",
-    "categoria": "adjacente",
-    "nota": 5.46,
-    "titulo": "3 things we learned from 60 million AI interactions",
-    "paragrafos": [
-      "Um relatório recente da Google analisou 60 milhões de interações anônimas com inteligência artificial em 151 países para entender como a tecnologia está sendo usada no dia a dia. Os dados mostram que jovens adultos lideram a adoção e que trabalhadores em mais de 90% das ocupações utilizam ferramentas de IA para tarefas como redação, análise de dados e planejamento de projetos.",
-      "Fora do ambiente de trabalho, as pessoas recorrem a essas ferramentas para aprendizado, reparos de veículos e tarefas domésticas. O estudo evidencia que a inteligência artificial deixou de ser uma novidade experimental e se tornou uma assistente prática e disseminada na rotina global."
-    ],
-    "por_que_importa": "Isso é só uma aposta de correlação sem impacto direto imediato na sua rotina de engenharia mecânica.",
-    "dia": "2026-12-16"
+    "por_que_importa": "Isso é só uma aposta de correlação, pois o foco em telecomunicações móveis para consumidor final fica distante da engenharia mecânica industrial.",
+    "dia": "2026-12-17"
   }
 ]

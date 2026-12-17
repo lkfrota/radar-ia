@@ -36,7 +36,8 @@
     "aprendizado e educacao": 0.08,
     "automacao de processos": -0.15,
     "seguranca e automacao": -0.15,
-    "fine-tuning": -0.15
+    "fine-tuning": -0.15,
+    "automacao de computadores": 0.16
   },
   "fontes": {
     "Hugging Face Papers (descoberta)": -0.13,
@@ -45,12 +46,12 @@
     "The Batch (DeepLearning.AI)": 0.18,
     "Maestros da IA (YouTube)": 0.05,
     "IA em 6 Minutos (YouTube)": 0.05,
-    "OpenAI News": -0.2,
+    "OpenAI News": -0.17,
     "Import AI": -0.02,
     "Google AI Blog": 0.03,
     "Simon Willison": 0.06,
     "Hugging Face Blog": -0.03,
-    "Hacker News (descoberta)": -0.16,
+    "Hacker News (descoberta)": -0.1,
     "Latent Space": -0.15
   },
   "conhecido": {

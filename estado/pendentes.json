@@ -1,127 +1,115 @@
 [
   {
-    "url": "https://www.anthropic.com/news/model-hardware-standard-arm",
-    "fonte": "Anthropic News",
-    "tema": "agentes fisicos",
+    "url": "https://huggingface.co/blog/nvidia/nemotron-decide-handoff",
+    "fonte": "Hugging Face Blog",
+    "tema": "agentes de ia",
     "tipo": "artigo",
     "categoria": "perfil",
     "nota": 9.54,
-    "titulo": "Advancing the Model Hardware Standard with Arm",
+    "titulo": "Fine-Tuning NVIDIA Nemotron 3.5 Decision for Model Handoff in Agents",
     "paragrafos": [
-      "A Anthropic e o centro de pesquisas HHMI Janelia estão trabalhando com a empresa de computação Arm para expandir o padrão Model Hardware Standard (MHS), que é uma especificação técnica para permitir que agentes de inteligência artificial (IA) operem dispositivos físicos com segurança. Essa tecnologia serve para conectar sistemas autônomos a equipamentos variados, desde sensores simples até robôs industriais avançados.",
-      "Atualmente em fase de pesquisa, o MHS funciona como uma interface unificada onde limites de segurança rígidos são definidos para cada máquina. A Arm ajudou a escalar o sistema para grandes frotas de equipamentos em redes corporativas, permitindo que um agente de IA coordene braços robóticos e câmeras de fabricantes diferentes diretamente no chão de fábrica.",
-      "Além de grandes máquinas, a arquitetura foi otimizada para dispositivos com restrição de memória e energia, podendo rodar em um chip embutido em um sensor de temperatura sem precisar de um computador externo para retransmitir os dados coletados.",
-      "Várias empresas de hardware e nuvem já estão integrando o padrão. A Infineon e a NXP Semiconductors estão adaptando seus microcontroladores e softwares, enquanto a Universal Robots o utiliza para programar braços robóticos industriais mantendo as travas de segurança de fábrica. Na nuvem, a AWS e a Oracle estão adicionando suporte ao MHS para coordenar robôs em centros de dados e laboratórios automatizados."
+      "A NVIDIA fine-touziu (ajustou um modelo pré-treinado para uma tarefa específica) o modelo Nemotron 3.5 Decision para prever o momento exato em que um agente de programação autônomo pode transferir a execução para um modelo de linguagem menor e mais eficiente.",
+      "O sistema resultante, chamado Switchyard, usa esse detector para avaliar o histórico de conversas e chamadas de ferramentas. Quando o índice de prontidão ultrapassa um limite configurável, a tarefa é passada para o modelo eficiente.",
+      "Nos testes em benchmarks (conjuntos de dados padronizados para testes) como o Terminal-Bench 2.1 e o DeepSWE 1.1, essa estratégia reduziu os custos com APIs (interfaces de programação de aplicativos que cobram por uso de computação) entre 39% e 44%, mantendo taxas de resolução de tarefas muito próximas às de modelos caros sozinhos.",
+      "A abordagem usa um modelo maior como 'professor' para marcar o momento ideal de transição em execuções passadas, treinando o modelo menor para imitar essa decisão com base apenas no histórico disponível em cada turno."
     ],
-    "por_que_importa": "Isso importa diretamente para a sua atuação em manutenção industrial, pois padroniza a interface entre agentes de inteligência artificial e o parque fabril, facilitando a automação segura de máquinas.",
-    "dia": "2026-12-17"
+    "por_que_importa": "Para o seu perfil em agentes de IA, mostra como otimizar a arquitetura de inferência para cortar drasticamente os custos operacionais de modelos em produção sem perda crítica de performance.",
+    "dia": "2026-12-18"
   },
   {
-    "url": "https://github.com/saadkamal/opensky",
+    "url": "https://latent.space/p/top-5-ai-dev-trends-2026/",
+    "fonte": "Latent Space",
+    "tema": "agentes de ia",
+    "tipo": "artigo",
+    "categoria": "perfil",
+    "nota": 9.26,
+    "titulo": "Top 5 AI Software Development Trends of 2026",
+    "paragrafos": [
+      "O ecossistema de engenharia de software com inteligência artificial evoluiu em 2026 de simples ferramentas de auxílio de código para agentes totalmente autônomos executando tarefas em computadores isolados na nuvem.",
+      "Esse cenário popularizou o conceito de 'fábricas de software' (software factories), onde operadores humanos gerenciam múltiplos agentes simultaneamente, operando no modelo de 'fábricas cinzas' (dim factories), que exigem forte auditoria e verificação automatizada.",
+      "A autonomia crescente aumentou a ambição dos desenvolvedores, mas também gerou alto consumo de tokens (unidades de processamento de texto de IA), forçando empresas a controlarem os custos no segundo semestre de 2026."
+    ],
+    "por_que_importa": "Isso é apenas uma aposta de correlação sobre o mercado geral de software, sem conexão direta com a sua atuação prática diária.",
+    "dia": "2026-12-18"
+  },
+  {
+    "url": "https://latent.space/p/langchain-agents/",
+    "fonte": "Latent Space",
+    "tema": "agentes de ia",
+    "tipo": "artigo",
+    "categoria": "perfil",
+    "nota": 9.1,
+    "titulo": "The State of Agent Engineering — Harrison Chase & Julia Schottenstein, LangChain",
+    "paragrafos": [
+      "Líderes da LangChain discutiram os desafios reais de operar agentes autônomos em ambientes corporativos, destacando que dar autonomia irrestrita pode gerar falhas bizarras, como apagar um repositório de código inteiro para eliminar todos os bugs.",
+      "A conversa abordou a diferença entre supervisionar um agente generalista enquanto você está no teclado e delegar para múltiplos agentes especialistas quando você está ausente, exigindo permissões e instruções granulares.",
+      "Também foram discutidos mecanismos de governança, o uso de memória versus habilidades específicas, e como ferramentas como o LangSmith Engine ajudam a rastrear falhas recorrentes em requisições não respondidas."
+    ],
+    "por_que_importa": "Para o seu perfil em agentes de IA, ilustra a importância de criar governança rígida e limites operacionais claros ao implantar automações que tomam decisões físicas ou digitais sem supervisão humana constante.",
+    "dia": "2026-12-18"
+  },
+  {
+    "url": "https://huggingface.co/blog/mapping-evaluation-ecosystem",
+    "fonte": "Hugging Face Blog",
+    "tema": "avaliacao de ia",
+    "tipo": "artigo",
+    "categoria": "perfil",
+    "nota": 7.47,
+    "titulo": "Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness",
+    "paragrafos": [
+      "Avaliações de terceiros exercem um papel central na análise de segurança e confiabilidade de sistemas de IA antes e depois de sua implantação comercial.",
+      "Um levantamento recente mapeou 72 organizações focadas em avaliação, revelando que apenas uma fração minoritária possui acesso pré-lançamento a modelos de fronteira, com forte concentração nos Estados Unidos e Reino Unido.",
+      "Além disso, o estudo aponta que entidades focadas em salvaguardas técnicas recebem muito mais acesso do que aquelas dedicadas a avaliar danos sociais ou justiça algorítmica."
+    ],
+    "por_que_importa": "Isso é apenas uma aposta de correlação sobre tendências de regulação e auditoria de modelos de grande porte.",
+    "dia": "2026-12-18"
+  },
+  {
+    "url": "https://huggingface.co/papers/2612.25282",
+    "fonte": "Hugging Face Papers (descoberta)",
+    "tema": "agentes de ia",
+    "tipo": "artigo",
+    "categoria": "perfil",
+    "nota": 7.18,
+    "titulo": "RoVeRSI: Rolling-Verified Recursive Self-Improvement from Noisy Feedback in Batched Data Streams",
+    "paragrafos": [
+      "O autoaperfeiçoamento recursivo (RSI) permite que agentes de IA ajustem suas próprias configurações com base em feedback de comportamento, automatizando melhorias contínuas sem engenharia manual constante.",
+      "No entanto, em ambientes industriais, o feedback gerado por interações cotidianas costuma ser barulhento — ou seja, incompleto ou inconsistente —, fazendo com que métodos tradicionais de IA aprendam e reproduzam erros do passado.",
+      "Para resolver isso, os autores introduziram o RoVeRSI, um fluxo de trabalho verificado que avalia mudanças propostas com base em lotes de dados subsequentes, permitindo o aprendizado incremental a partir de fluxos de feedback ruidosos sem precisar de supervisão humana limpa."
+    ],
+    "por_que_importa": "Para o seu perfil em manutenção industrial e agentes de IA, esta pesquisa aponta caminhos para criar sistemas autônomos capazes de aprender com dados operacionais imperfeitos do chão de fábrica sem corromper sua lógica de controle.",
+    "dia": "2026-12-18"
+  },
+  {
+    "url": "https://huggingface.co/papers/2612.25636",
+    "fonte": "Hugging Face Papers (descoberta)",
+    "tema": "agentes de ia",
+    "tipo": "artigo",
+    "categoria": "perfil",
+    "nota": 7.18,
+    "titulo": "Apriel Agent Preview: Efficient Post-Training for Enterprise Agents",
+    "paragrafos": [
+      "Apresentou-se o Apriel Agent Preview, um modelo corporativo de pesos abertos (cujos parâmetros internos estão disponíveis publicamente para modificação) pós-treinado a partir do Gemma 4 com um orçamento computacional modesto de 12.500 GPU-hours (horas de uso de unidades de processamento gráfico para treino de IA).",
+      "O treinamento utilizou o AutoSynthData, um pipeline (fluxo automatizado de dados) para gerar problemas verificáveis direcionados a lacunas específicas de capacidade, organizando o aprendizado de tarefas simples para as mais complexas.",
+      "Nos testes de automação de fluxos de trabalho e suporte técnico, o modelo superou opções abertas concorrentes de tamanho similar e até modelos maiores, mantendo a versatilidade do modelo base."
+    ],
+    "por_que_importa": "Para o seu perfil em agentes de IA, demonstra a viabilidade de ajustar modelos de linguagem especializados para ambientes corporativos pesados utilizando orçamentos computacionais realistas.",
+    "dia": "2026-12-18"
+  },
+  {
+    "url": "https://www.anthropic.com/conjectures",
     "fonte": "Hacker News (descoberta)",
-    "tema": "agentes de escritorio",
+    "tema": "agentes de ia",
     "tipo": "discussao",
     "categoria": "perfil",
-    "nota": 7.83,
-    "titulo": "Opensky – Open-source alternative to OpenAI Skydive",
+    "nota": 7.15,
+    "titulo": "Claude Conjectures",
     "paragrafos": [
-      "O Opensky é um agente de inteligência artificial de código aberto para computadores (compatível com macOS, Windows e Linux) que pode ser controlado por comandos de voz ou texto. Ele interage diretamente com a interface gráfica do sistema operacional, abrindo aplicativos, clicando em botões, rolando telas e digitando.",
-      "A ferramenta pode operar integrada a diferentes modelos de linguagem de grande escala (LLMs, sistemas de inteligência artificial treinados para processar linguagem natural), utilizando opções como ChatGPT, Gemini Live ou rodando localmente e offline por meio de ferramentas como Ollama e Whisper. A instalação é feita por meio de pacotes nativos assinados para garantir segurança no início de uso."
+      "A equipe de biologia molecular do Claude trabalhou com agentes de inteligência artificial (sistemas de software autônomos que executam tarefas) para analisar dados públicos de genômica (estudo do DNA e dos genes). Eles geraram dezenas de milhares de descobertas candidatas e agora publicaram um catálogo aberto chamado Claude Conjectures, com centenas de ideias refinadas por cientistas humanos.",
+      "O catálogo abrange desde códigos genéticos lidos em blocos de oito letras até novos receptores olfativos em tubarões. O termo conjectura significa que há forte evidência baseada em dados, mas falta a confirmação por testes físicos. Para incentivar a validação, a iniciativa está oferecendo até 100 milhões de dólares em subsídios para que pesquisadores realizem os experimentos necessários."
     ],
-    "por_que_importa": "É só uma aposta de correlação para o seu perfil profissional, sem aplicação direta imediata na engenharia mecânica tradicional.",
-    "dia": "2026-12-17"
-  },
-  {
-    "url": "https://huggingface.co/papers/2612.22634",
-    "fonte": "Hugging Face Papers (descoberta)",
-    "tema": "avaliacao de agentes",
-    "tipo": "artigo",
-    "categoria": "perfil",
-    "nota": 7.83,
-    "titulo": "AS1Bench: Evaluating System-One Decisions Across the Agent Lifecycle",
-    "paragrafos": [
-      "Sistemas baseados em agentes autônomos de IA tomam centenas de pequenas decisões locais durante a execução de uma tarefa, como seleção de habilidades, gerenciamento de memória, avaliação de critérios e verificações de segurança. Para medir a eficiência dessas escolhas, pesquisadores lançaram o AS1Bench, um novo benchmark (conjunto de dados padronizado para testes de desempenho) focado no ciclo de vida dos agentes.",
-      "O benchmark contém quase 15.700 itens de texto divididos em 8 domínios e 80 tarefas. Nos testes realizados com 18 modelos de decisão diferentes, a maioria apresentou quedas de desempenho em tarefas de longa duração e em verificações complexas de conclusão de etapas, apontando gargalos claros na confiabilidade atual dos sistemas autônomos."
-    ],
-    "por_que_importa": "Isso importa para a sua área de agentes de IA, pois fornece métricas para avaliar quão confiáveis são os modelos de tomada de decisão em processos industriais longos e complexos.",
-    "dia": "2026-12-17"
-  },
-  {
-    "url": "https://huggingface.co/papers/2612.24939",
-    "fonte": "Hugging Face Papers (descoberta)",
-    "tema": "robotica industrial",
-    "tipo": "artigo",
-    "categoria": "perfil",
-    "nota": 7.28,
-    "titulo": "RehearseBot: Specification-Grounded Rehearsal in Physical Sandboxes for Agentic Manipulation",
-    "paragrafos": [
-      "Enquanto programadores testam códigos em ambientes virtuais isolados (sandboxes) antes de rodá-los na produção, testar falhas diretamente com robôs físicos na indústria pode ser custoso e irreversível. Para resolver isso, foi criado o RehearseBot, um framework multiagente que reconstrói cenas reais em ambientes de simulação física isolados.",
-      "Nesse ambiente virtual, o robô ensaia o programa, prevê falhas, verifica restrições de segurança e corrige erros antes de executar qualquer comando no mundo real. Os testes mostraram que essa abordagem aumenta significativamente a taxa de sucesso em tarefas robóticas de longa duração e reduz drasticamente o número de execuções físicas mal-sucedidas no chão de fábrica."
-    ],
-    "por_que_importa": "Isso se conecta diretamente à manutenção industrial e robótica, pois reduz o risco de danos físicos a maquinários caros ao validar rotinas de automação em simulações prévias.",
-    "dia": "2026-12-17"
-  },
-  {
-    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
-    "fonte": "Hacker News (descoberta)",
-    "tema": "assistentes de voz",
-    "tipo": "discussao",
-    "categoria": "perfil",
-    "nota": 7.2,
-    "titulo": "Gemini Live 1 and Gemini Live Duplex 1",
-    "paragrafos": [
-      "A Google DeepMind anunciou o Gemini Live 1 e o Gemini Live Duplex 1, novos modelos de inteligência artificial voltados para conversas em tempo real por áudio e vídeo. O grande destaque é a versão Duplex 1, um modelo full-duplex (sistema que permite transmissão bidirecional simultânea) capaz de ver, ouvir e falar ao mesmo tempo, permitindo interrupções naturais na conversa.",
-      "Enquanto o Gemini Live 1 atua como uma engine (motor de processamento) de produção voltada para escala global em dezenas de línguas e chamadas de ferramentas em multiplataformas, o Gemini Live Duplex 1 funciona como um colaborador em tempo real onde o usuário pode mostrar o ambiente através da câmera enquanto discute soluções de forma fluida."
-    ],
-    "por_que_importa": "É só uma aposta de correlação, já que interfaces de voz em tempo real ainda não alteram diretamente a engenharia mecânica pesada.",
-    "dia": "2026-12-17"
-  },
-  {
-    "url": "https://api-docs.deepseek.com/zh-cn/updates/",
-    "fonte": "Hacker News (descoberta)",
-    "tema": "lancamento de modelos",
-    "tipo": "discussao",
-    "categoria": "perfil",
-    "nota": 6.99,
-    "titulo": "DeepSeek-v4.1-Flash-1214",
-    "paragrafos": [
-      "A DeepSeek atualizou seu modelo para a versão DeepSeek-V4.1-Flash-1214, treinado em conjunto com GPUs (Unidades de Processamento Gráfico, chips especializados em processamento paralelo) da Nvidia e aceleradores locais, mantendo os custos e métodos de acesso anteriores por API (Interface de Programação de Aplicações, conjunto de rotinas que permite a sistemas conversarem entre si).",
-      "O novo modelo apresenta ganhos expressivos em benchmarks (testes padronizados de desempenho) voltados para programação e resolução de problemas matemáticos de nível de pesquisa. Ele utiliza chamadas paralelas de ferramentas (tool calling, execução simultânea de funções externas pelo modelo) para reduzir o tempo de espera e acelerar a entrega de tarefas ponta a ponta.",
-      "Além disso, a atualização reforça a capacidade de uso autônomo de computadores e a geração de projetos do zero a partir de instruções mínimas, incluindo modelagem 3D, e expande o acesso corporativo a recursos integrados como busca na internet e processamento de arquivos diretamente via API."
-    ],
-    "por_que_importa": "Interessante para agentes de IA e engenharia, barateando a execução de tarefas complexas de programação e processamento técnico via API.",
-    "dia": "2026-12-15"
-  },
-  {
-    "url": "https://huggingface.co/papers/2612.21234",
-    "fonte": "Hugging Face Papers (descoberta)",
-    "tema": "avaliacao de agentes",
-    "tipo": "artigo",
-    "categoria": "perfil",
-    "nota": 6.96,
-    "titulo": "PreMortem: Predicting the Payoff of Agentic Code Changes",
-    "paragrafos": [
-      "O artigo investiga o uso de juízes baseados em LLMs (Modelos de Linguagem de Grande Porte, inteligências artificiais treinadas para processar e gerar texto semelhante ao humano) para prever se alterações de código propostas por agentes autônomos trarão melhorias reais antes de sua execução custosa em termos computacionais.",
-      "Os pesquisadores criaram o benchmark PREMORTEM com 448 modificações em tarefas de engenharia de desempenho, aprendizado de máquina e otimização de kernels (núcleos de processamento ou rotinas de baixo nível) de GPU. Os testes mostraram que modelos avaliadores conseguem prever o sucesso de planos de implementação com precisão estatística superior ao acaso.",
-      "Contudo, a predição em nível de pares (distinguir ganhos de regressões) provou ser mais difícil, e os testes revelaram um viés sistemático em que os avaliadores favorecem alterações baseadas em melhorias anteriores, mesmo quando as anteriores eram de menor qualidade. O uso de histórico medido ajudou a mitigar esse viés em alguns modelos."
-    ],
-    "por_que_importa": "Diretamente conectado ao desenvolvimento de agentes de IA, ajudando a filtrar códigos e otimizações antes de testá-los em ambientes físicos ou de produção.",
-    "dia": "2026-12-15"
-  },
-  {
-    "url": "https://huggingface.co/papers/2612.14252",
-    "fonte": "Hugging Face Papers (descoberta)",
-    "tema": "percepcao espacial",
-    "tipo": "artigo",
-    "categoria": "perfil",
-    "nota": 6.96,
-    "titulo": "Follow the BEEP: Belief over Entities for Embodied Spatial Perception",
-    "paragrafos": [
-      "Pesquisadores introduziram o BEEP (Belief over Entities for Embodied Spatial Perception), um modelo espacial voltado para robótica que prevê o estado de um ambiente tridimensional diretamente a partir de imagens RGB (capturadas por câmeras ópticas comuns). A partir de consultas textuais, o sistema estima a posição, tamanho e orientação exata de objetos e cômodos, mesmo que eles apareçam apenas parcialmente nas imagens.",
-      "Esse mapa de probabilidades espaciais serve como interface única para agentes de IA baseados em visão computacional decidirem para onde olhar e quando parar de explorar o ambiente. O modelo superou diversos benchmarks tradicionais de navegação autônoma e perguntas espaciais usando apenas anotações tridimensionais."
-    ],
-    "por_que_importa": "Isso se alinha ao seu interesse em agentes de IA e automação, pois fornece percepção espacial avançada para robôs móveis operarem em plantas industriais complexas.",
-    "dia": "2026-12-17"
+    "por_que_importa": "Isso é só uma aposta de correlação sem aplicação direta imediata na sua rotina de engenharia mecânica.",
+    "dia": "2026-12-18"
   },
   {
     "url": "https://huggingface.co/papers/2612.12715",
@@ -216,6 +204,21 @@
     ],
     "por_que_importa": "Útil para consultoria de dados e agentes de IA que precisam aprender com históricos operacionais passados sem arriscar quebras em ambientes de produção.",
     "dia": "2026-12-17"
+  },
+  {
+    "url": "https://huggingface.co/papers/2612.24873",
+    "fonte": "Hugging Face Papers (descoberta)",
+    "tema": "agentes de ia",
+    "tipo": "artigo",
+    "categoria": "perfil",
+    "nota": 6.42,
+    "titulo": "Memory Enables Continual Improvement of Biomedical AI Agents",
+    "paragrafos": [
+      "Pesquisadores criaram o Distilled Memory Evolution (DiME), uma memória externa que permite a agentes de IA em biomedicina aprenderem com suas próprias experiências analíticas sem precisar reescrever o código do modelo ou receber respostas gabaritadas. O sistema avalia cada tentativa e traduz a experiência em princípios legíveis por humanos, focando em estratégias de análise e checagem.",
+      "Em testes com problemas bioinformáticos (análise de dados biológicos por computadores), o DiME elevou significativamente o desempenho de modelos como o Claude Opus e o DeepSeek. Especialistas cegos (que avaliam os resultados sem saber qual IA os gerou) preferiram as interpretações geradas com essa memória, mostrando que o método ajuda agentes a acumularem conhecimento metodológico útil."
+    ],
+    "por_que_importa": "Interessante para o seu trabalho com agentes de IA, pois demonstra como criar uma memória externa para aprendizado contínuo sem re-treinar modelos.",
+    "dia": "2026-12-18"
   },
   {
     "url": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",

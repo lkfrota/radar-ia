@@ -12,7 +12,7 @@
     "ajuste de modelos": 0.08,
     "modelos abertos": -0.45,
     "projetos cad e ia": -0.15,
-    "lancamento de modelos": 0.08,
+    "lancamento de modelos": -0.07,
     "mercado de ia": -0.15,
     "automacao e robotica": -0.3,
     "engenharia e agentes": 0.15,
@@ -29,7 +29,7 @@
     "desenvolvimento de sw": 0.08,
     "modelos de voz": 0.16,
     "fisica em videos": -0.15,
-    "robotica industrial": -0.07,
+    "robotica industrial": -0.22,
     "busca e patentes": -0.15,
     "engenharia industrial": -0.15,
     "otimização de modelos": -0.15,
@@ -37,11 +37,16 @@
     "automacao de processos": -0.15,
     "seguranca e automacao": -0.15,
     "fine-tuning": -0.15,
-    "automacao de computadores": 0.16
+    "automacao de computadores": 0.16,
+    "agentes fisicos": -0.15,
+    "agentes de escritorio": -0.15,
+    "avaliacao de agentes": -0.37,
+    "assistentes de voz": 0.08,
+    "percepcao espacial": 0.08
   },
   "fontes": {
-    "Hugging Face Papers (descoberta)": -0.13,
-    "Anthropic News": 0.06,
+    "Hugging Face Papers (descoberta)": -0.27,
+    "Anthropic News": 0.01,
     "Matheus Battisti (YouTube)": 0.14,
     "The Batch (DeepLearning.AI)": 0.18,
     "Maestros da IA (YouTube)": 0.05,
@@ -51,7 +56,7 @@
     "Google AI Blog": 0.03,
     "Simon Willison": 0.06,
     "Hugging Face Blog": -0.03,
-    "Hacker News (descoberta)": -0.1,
+    "Hacker News (descoberta)": -0.17,
     "Latent Space": -0.15
   },
   "conhecido": {

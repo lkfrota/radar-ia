@@ -49,6 +49,38 @@
     "dia": "2026-12-18"
   },
   {
+    "url": "https://latent.space/p/databricks-unity-ontology/",
+    "fonte": "Latent Space",
+    "tema": "agentes de ia",
+    "tipo": "artigo",
+    "categoria": "perfil",
+    "nota": 8.21,
+    "titulo": "A Batalha pela Camada de Contexto: O Databricks Abre o Código do Unity Ontology",
+    "paragrafos": [
+      "O Databricks anunciou a abertura de código (open-source) do Unity Ontology, uma camada de contexto para dados que antes se chamava Genie Ontology. Essa novidade acompanha o lançamento recente de uma nova versão do Genie, o assistente autônomo (software que executa tarefas sozinho) da empresa para trabalhos corporativos.",
+      "Para entender como funcionam, o produto conecta dados de uso a ferramentas de mensagens, cruzando dados de negócios com conversas internas e com clientes. O sistema desenvolve uma compreensão de como esses diálogos se conectam a pessoas e tópicos, redigindo rascunhos de mensagens automaticamente.",
+      "A empresa descreve o Unity Ontology como uma camada de contexto aberta e governada que cada negócio pode possuir. A implementação inicial foi lançada no Unity Catalog OSS, integrando dados, inteligência artificial e o contexto empresarial sob um único modelo de governança.",
+      "Com aporte estratégico de bilhões e forte crescimento na receita, o Databricks demonstra que está apostando totalmente em agentes corporativos, expandindo sua atuação além de um simples repositório de dados corporativos (data lakes)."
+    ],
+    "por_que_importa": "Isso importa para a sua consultoria de dados, pois novas camadas de contexto e governança aberta definem como grandes empresas estruturam e integram dados de múltiplas fontes para uso com IA.",
+    "dia": "2026-12-19"
+  },
+  {
+    "url": "https://huggingface.co/blog/qwen4-harness-adapters",
+    "fonte": "Hugging Face Blog",
+    "tema": "engenharia com agentes",
+    "tipo": "artigo",
+    "categoria": "perfil",
+    "nota": 7.76,
+    "titulo": "Os Melhores Adaptadores Qwen4: Eficiência em Codificação por Agentes",
+    "paragrafos": [
+      "O Hugging Face lançou novos adaptadores de ajuste fino treinados com aprendizado por reforço (método onde o software aprende por tentativa e erro) dentro de um ambiente de controle de agentes. Utilizando a técnica LoRA (que ajusta pesos específicos mantendo o modelo base congelado), o modelo Qwen4-35B-A3B-pi-adapted consegue gastar menos tokens (partes de palavras processadas pela IA) de saída por tarefa resolvida.",
+      "O objetivo foi treinar um único adaptador para três níveis diferentes de raciocínio no agente de programação Pi. A equipe utilizou dados de tarefas de engenharia de software e de terminais de computador, permitindo que o sistema execute chamadas de ferramentas de forma mais eficiente."
+    ],
+    "por_que_importa": "Isso importa porque mostra como modelos de IA menores e locais podem ser otimizados para tarefas técnicas complexas de engenharia, reduzindo custos computacionais.",
+    "dia": "2026-12-19"
+  },
+  {
     "url": "https://huggingface.co/blog/mapping-evaluation-ecosystem",
     "fonte": "Hugging Face Blog",
     "tema": "avaliacao de ia",
@@ -63,6 +95,21 @@
     ],
     "por_que_importa": "Isso é apenas uma aposta de correlação sobre tendências de regulação e auditoria de modelos de grande porte.",
     "dia": "2026-12-18"
+  },
+  {
+    "url": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/",
+    "fonte": "Google AI Blog",
+    "tema": "agentes de ia",
+    "tipo": "artigo",
+    "categoria": "adjacente",
+    "nota": 7.42,
+    "titulo": "Retrospectiva de 2026 do Google: Avanços em Pesquisa para a Era dos Agentes",
+    "paragrafos": [
+      "O Google destacou seus marcos de pesquisa ao longo de 2026, abrangendo modelos Gemini, hardware personalizado e ferramentas científicas. Esses avanços visam acelerar descobertas médicas, melhorar alertas de desastres para comunidades e otimizar fluxos de trabalho diários.",
+      "A empresa enfatiza que a inteligência artificial generativa (sistemas que criam conteúdos novos a partir de dados) impulsionou a chamada 'era dos agentes', transformando a resolução de problemas em diversas áreas. Tudo isso vem acompanhado de salvaguardas de segurança para garantir o desenvolvimento responsável."
+    ],
+    "por_que_importa": "É só uma aposta de correlação genérica sobre tendências de mercado da gigante da tecnologia.",
+    "dia": "2026-12-19"
   },
   {
     "url": "https://huggingface.co/papers/2612.25282",
@@ -112,6 +159,21 @@
     "dia": "2026-12-18"
   },
   {
+    "url": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
+    "fonte": "OpenAI News",
+    "tema": "consultoria de ia",
+    "tipo": "artigo",
+    "categoria": "perfil",
+    "nota": 6.97,
+    "titulo": "Como uma Pequena Empresa de Gestão Patrimonial Usa ChatGPT e Ferramentas de IA",
+    "paragrafos": [
+      "A Abundance Wealth Counselors integrou inteligência artificial para automatizar tarefas administrativas, criar ferramentas personalizadas e resolver problemas operacionais em sua rotina financeira. Começando com o ChatGPT para separar arquivos PDF de formulários fiscais, a equipe expandiu o uso para extrair dados de e-mails automaticamente.",
+      "Além disso, a empresa utiliza scripts em Python (linguagem de programação de alto nível) desenvolvidos com ajuda de IA para otimizar fluxos de trabalho de comunicação com clientes e criar vídeos de atualização de mercado, mantendo a continuidade operacional e reduzindo o trabalho manual repetitivo."
+    ],
+    "por_que_importa": "Isso importa para a sua consultoria de dados ao ilustrar aplicações práticas de automação de processos repetitivos e manipulação de arquivos em empresas de pequeno porte.",
+    "dia": "2026-12-19"
+  },
+  {
     "url": "https://huggingface.co/papers/2612.12715",
     "fonte": "Hugging Face Papers (descoberta)",
     "tema": "planejamento multimodal",
@@ -126,36 +188,6 @@
     ],
     "por_que_importa": "Interessante para a sua atuação em agentes de IA, pois melhora a forma como robôs e sistemas autônomos aprendem a planejar tarefas físicas complexas.",
     "dia": "2026-12-17"
-  },
-  {
-    "url": "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model",
-    "fonte": "Hugging Face Blog",
-    "tema": "análise de dados",
-    "tipo": "artigo",
-    "categoria": "perfil",
-    "nota": 6.79,
-    "titulo": "NVIDIA Kumo-Labs Tabular Language Prediction Model",
-    "paragrafos": [
-      "A NVIDIA lançou o Kumo-Labs TLP, um modelo de linguagem multimodal voltado para predições em dados tabulares (planilhas e tabelas). Ele combina descrições em texto das colunas com o conhecimento prévio de inteligência artificial para realizar análises precisas usando menos exemplos práticos.",
-      "O modelo foi treinado apenas com dados sintéticos (gerados artificialmente) e está disponível de forma aberta para uso comercial no Hugging Face e GitHub, facilitando a integração de dados estruturados operacionais em sistemas inteligentes."
-    ],
-    "por_que_importa": "Útil para consultoria de dados ao automatizar predições em planilhas industriais complexas.",
-    "dia": "2026-12-16"
-  },
-  {
-    "url": "https://huggingface.co/blog/ibm-research/rad-tfm",
-    "fonte": "Hugging Face Blog",
-    "tema": "análise de dados",
-    "tipo": "artigo",
-    "categoria": "perfil",
-    "nota": 6.79,
-    "titulo": "Modelos Fundacionais Tabulares Robustos e Adaptados",
-    "paragrafos": [
-      "Pesquisadores da IBM apresentaram o RAD-TFM, uma estrutura para aprimorar modelos fundacionais de dados tabulares (sistemas de IA genéricos para tabelas). O foco é identificar e corrigir pontos cegos usando geração direcionada de dados sintéticos.",
-      "A abordagem superou modelos tradicionais em métricas de predição utilizando menos de 0,1% dos dados originais de pré-treinamento, demonstrando que a qualidade dos dados sintéticos direcionados supera o simples aumento de volume de dados brutos."
-    ],
-    "por_que_importa": "É só uma aposta de correlação sem impacto direto imediato na sua rotina de engenharia mecânica.",
-    "dia": "2026-12-16"
   },
   {
     "url": "https://huggingface.co/blog/tokenizers-v1-release",
@@ -203,37 +235,6 @@
       "Testado em manipulação de planilhas, raciocínio matemático e revisão de código, o SkillRefiner superou instruções criadas por humanos ou por LLMs (Grandes Modelos de Linguagem), usando muito menos tokens no processo de refinamento."
     ],
     "por_que_importa": "Útil para consultoria de dados e agentes de IA que precisam aprender com históricos operacionais passados sem arriscar quebras em ambientes de produção.",
-    "dia": "2026-12-17"
-  },
-  {
-    "url": "https://huggingface.co/papers/2612.24873",
-    "fonte": "Hugging Face Papers (descoberta)",
-    "tema": "agentes de ia",
-    "tipo": "artigo",
-    "categoria": "perfil",
-    "nota": 6.42,
-    "titulo": "Memory Enables Continual Improvement of Biomedical AI Agents",
-    "paragrafos": [
-      "Pesquisadores criaram o Distilled Memory Evolution (DiME), uma memória externa que permite a agentes de IA em biomedicina aprenderem com suas próprias experiências analíticas sem precisar reescrever o código do modelo ou receber respostas gabaritadas. O sistema avalia cada tentativa e traduz a experiência em princípios legíveis por humanos, focando em estratégias de análise e checagem.",
-      "Em testes com problemas bioinformáticos (análise de dados biológicos por computadores), o DiME elevou significativamente o desempenho de modelos como o Claude Opus e o DeepSeek. Especialistas cegos (que avaliam os resultados sem saber qual IA os gerou) preferiram as interpretações geradas com essa memória, mostrando que o método ajuda agentes a acumularem conhecimento metodológico útil."
-    ],
-    "por_que_importa": "Interessante para o seu trabalho com agentes de IA, pois demonstra como criar uma memória externa para aprendizado contínuo sem re-treinar modelos.",
-    "dia": "2026-12-18"
-  },
-  {
-    "url": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
-    "fonte": "OpenAI News",
-    "tema": "assistentes de voz",
-    "tipo": "artigo",
-    "categoria": "perfil",
-    "nota": 6.14,
-    "titulo": "How Deutsche Telekom turns conversation into connection",
-    "paragrafos": [
-      "A operadora Deutsche Telekom integrou os modelos de inteligência artificial da OpenAI diretamente em sua rede de telecomunicações para criar o assistente 'Magenta', oferecendo tradução de voz em tempo real durante chamadas telefônicas comuns.",
-      "A grande inovação do projeto foi embutir a IA diretamente na infraestrutura da rede de telefonia, eliminando a necessidade de o usuário instalar aplicativos adicionais ou possuir um smartphone específico para conseguir traduzir conversas urgentes ou complexas em outros idiomas.",
-      "Desenvolvido em parceria com a OpenAI utilizando ferramentas de código avançadas, o serviço entrou no ar em dezembro de 2026, provando a viabilidade de colocar inteligência computacional pesada direto na camada de transmissão de rede."
-    ],
-    "por_que_importa": "Isso é só uma aposta de correlação, pois o foco em telecomunicações móveis para consumidor final fica distante da engenharia mecânica industrial.",
     "dia": "2026-12-17"
   }
 ]

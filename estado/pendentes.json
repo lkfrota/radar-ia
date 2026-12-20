@@ -174,67 +174,60 @@
     "dia": "2026-12-19"
   },
   {
-    "url": "https://huggingface.co/papers/2612.12715",
-    "fonte": "Hugging Face Papers (descoberta)",
-    "tema": "planejamento multimodal",
+    "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+    "fonte": "Anthropic News",
+    "tema": "seguranca de modelos",
     "tipo": "artigo",
-    "categoria": "perfil",
-    "nota": 6.96,
-    "titulo": "State-Aware Adaptive Task Synthesis for Goal-Oriented Multimodal Planning",
+    "categoria": "adjacente",
+    "nota": 5.76,
+    "titulo": "Expandindo salvaguardas em pesquisa de IA",
     "paragrafos": [
-      "O planejamento multimodal orientado a objetivos busca prever ações para levar um sistema do estado atual ao desejado usando vídeos, imagens ou textos. Porém, melhorar esses planejadores é difícil: simulações realistas são caras e datasets de vídeos fixos não acompanham as falhas evolutivas do modelo.",
-      "O artigo propõe o STAMP, um framework de coevolução em duas etapas que sintetiza tarefas de treino de forma adaptativa. Na primeira etapa, otimiza-se a distribuição de tarefas com recompensas de dificuldade (focadas na capacidade atual do planejador) e de estado (para falhas de compreensão do ambiente). Na segunda, treina-se o planejador usando formatos de raciocínio de ação e transição de estados.",
-      "Testado em cinco datasets de três domínios (incluindo manipulação robótica incorporada), o STAMP superou sínteses de tarefas tradicionais sem precisar de vídeos de benchmark anotados diretamente. Isso prova que a síntese adaptativa melhora o planejamento contínuo."
+      "A Anthropic anunciou que vai bloquear pesquisas sobre pré-treinamento — a primeira etapa na construção de Modelos de Linguagem Grande (LLMs, sistemas de inteligência artificial treinados em vastos volumes de texto) — a partir do seu próximo modelo Opus. A empresa também modificou o treinamento de modelos públicos para desacelerar a evolução deles em P&D de IA, garantindo que não superem o Claude Opus 5.5 nessa área, sem bloquear pesquisas em outras frentes como finanças ou detecção de fraudes.",
+      "A decisão visa evitar que o Claude ajude na criação de modelos perigosos ou alimente uma explosão de inteligência incontrolável. A empresa reconhece que a medida será impopular e frustrará clientes, mas defende que limitar o conhecimento do modelo é uma forma necessária de mitigar os riscos de um desenvolvimento acelerado de IA."
     ],
-    "por_que_importa": "Interessante para a sua atuação em agentes de IA, pois melhora a forma como robôs e sistemas autônomos aprendem a planejar tarefas físicas complexas.",
-    "dia": "2026-12-17"
+    "por_que_importa": "Para você que atua com agentes de IA, isso mostra que os próprios desenvolvedores estão limitando o acesso a certas arquiteturas para evitar riscos descontrolados.",
+    "dia": "2026-12-20"
   },
   {
-    "url": "https://huggingface.co/blog/tokenizers-v1-release",
-    "fonte": "Hugging Face Blog",
-    "tema": "processamento de texto",
+    "url": "https://latent.space/p/ainews-gpt-live-1-2/",
+    "fonte": "Latent Space",
+    "tema": "modelos de linguagem",
     "tipo": "artigo",
     "categoria": "perfil",
-    "nota": 6.79,
-    "titulo": "tokenizers v1.0.0: Faster. Correct. Everywhere.",
+    "nota": 4.66,
+    "titulo": "Evolução das IAs de Áudio e Vídeo em Tempo Real",
     "paragrafos": [
-      "A biblioteca tokenizers da Hugging Face chegou à versão 1.0.0, prometendo ser até 50 vezes mais rápida que a versão estável anterior (0.23) e mantendo a precisão na codificação de texto em 99,99%. Essa atualização consolida um ano de melhorias de performance voltadas para inferência e treinamento de modelos de linguagem.",
-      "O ganho de velocidade veio de inspirações no ecossistema de código aberto, como o uso de pré-tokenização SIMD (técnica de processamento paralelo de dados), cache de palavras inspirado em tabelas hash eficientes e buscas de vocabulário otimizadas.",
-      "Além da velocidade, a versão 1.0.0 traz modernizações pragmáticas, como tabelas Unicode atualizadas e correção de regressões, servindo como referência aberta para a tokenização na indústria e na pesquisa."
+      "OpenAI, Google e outras empresas lançaram novos modelos e arquiteturas de IA totalmente voltados para processamento audiovisual em tempo real. O modelo GPT-Live-1.2 expandiu a arquitetura de áudio bidirecional (full-duplex) para incluir vídeo, permitindo que a IA veja, ouça e fale simultaneamente, decidindo várias vezes por segundo se deve falar, escutar ou delegar tarefas para um sistema de raciocínio de suporte em segundo plano."
     ],
-    "por_que_importa": "Isso é só uma aposta de correlação para o seu perfil, já que infraestrutura de software de baixo nível raramente cruza com o chão de fábrica mecânico.",
-    "dia": "2026-12-17"
+    "por_que_importa": "É só uma aposta de correlação com pouca relevância direta para a sua rotina atual de engenharia mecânica.",
+    "dia": "2026-12-20"
   },
   {
-    "url": "https://huggingface.co/papers/2612.19799",
-    "fonte": "Hugging Face Papers (descoberta)",
-    "tema": "robotica industrial",
-    "tipo": "artigo",
-    "categoria": "perfil",
-    "nota": 6.47,
-    "titulo": "FullDexArt: Full-Body Dexterous Manipulation of Articulated Objects",
+    "url": "https://github.com/LEXUGE/robotic",
+    "fonte": "Hacker News (descoberta)",
+    "tema": "seguranca de modelos",
+    "tipo": "discussao",
+    "categoria": "adjacente",
+    "nota": 3.9,
+    "titulo": "Como bloquear o tráfego da Anthropic em seus servidores",
     "paragrafos": [
-      "Interagir com objetos articulados (como portas, gavetas ou ferramentas complexas) exige coordenar o corpo inteiro com a manipulação destreza das mãos. Para resolver isso, os autores criaram o FullDexArt, um pipeline que combina busca analítica de agarre, modelos de conforto de pulso e simulação física realista.",
-      "Testado no benchmark ParaHome, o pipeline triplicou a taxa de sucesso de replicação em simulação, atingindo 87% frente aos 30% da melhor alternativa anterior. Além disso, gerou um dataset sintético massivo com horas de interações em milhares de objetos tridimensionais.",
-      "O estudo demonstra que a síntese de agarre desenvolvida no ambiente virtual pode ser adaptada com sucesso para o planejamento de agarre em robôs do mundo real."
+      "Após a Anthropic anunciar restrições a pesquisas públicas de LLM mantendo seus próprios modelos internos livres, desenvolvedores criaram scripts e regras para bloquear redes da empresa. Utilizando ferramentas como o nftables (um utilitário de firewall do Linux para filtrar tráfego de rede) ou o Cloudflare (uma rede de entrega de conteúdo e segurança web), é possível bloquear endereços IP e redes associadas à Anthropic para evitar doar código e dados de pesquisa para uma empresa que restringe o acesso público."
     ],
-    "por_que_importa": "Fundamental para a manutenção industrial avançada e automação robótica com braços mecânicos complexos lidando com peças móveis.",
-    "dia": "2026-12-17"
+    "por_que_importa": "É só uma aposta de correlação sobre disputas de acesso a dados na web.",
+    "dia": "2026-12-20"
   },
   {
-    "url": "https://huggingface.co/papers/2612.22969",
-    "fonte": "Hugging Face Papers (descoberta)",
-    "tema": "automacao de processos",
-    "tipo": "artigo",
-    "categoria": "perfil",
-    "nota": 6.43,
-    "titulo": "SkillRefiner: Offline Skill Refinement from Historical Agent Traces",
+    "url": "https://colinhacks.com/essays/typescript-content-mappers",
+    "fonte": "Hacker News (descoberta)",
+    "tema": "ferramentas de desenvolvimento",
+    "tipo": "discussao",
+    "categoria": "adjacente",
+    "nota": 3.82,
+    "titulo": "Nova API de Mapeamento de Conteúdo do TypeScript",
     "paragrafos": [
-      "Agentes de inteligência artificial usam 'habilidades' (conjuntos de instruções procedurais) para resolver tarefas complexas. O problema é que refinar essas habilidades gerando novas tentativas em tempo real costuma ser custoso ou inviável quando o ambiente não pode ser reiniciado.",
-      "Para contornar isso, surge o SkillRefiner, um método offline que aprimora as habilidades de agentes analisando rastros de execuções históricas e resultados passados. Ele resume trajetórias longas, agrupa comportamentos recorrentes e falhas, e deriva correções direcionadas.",
-      "Testado em manipulação de planilhas, raciocínio matemático e revisão de código, o SkillRefiner superou instruções criadas por humanos ou por LLMs (Grandes Modelos de Linguagem), usando muito menos tokens no processo de refinamento."
+      "O TypeScript 7.1 introduziu o Content Mappers, um sistema de plugins integrado diretamente ao compilador (o programa que traduz o código legível por humanos para instruções executáveis por máquinas). Essa novidade permite importar arquivos externos como SQL (linguagem para banco de dados) ou TOML (formato de arquivo de configuração) diretamente em arquivos TypeScript, garantindo checagem de tipos sem precisar de hacks complexos no editor de código."
     ],
-    "por_que_importa": "Útil para consultoria de dados e agentes de IA que precisam aprender com históricos operacionais passados sem arriscar quebras em ambientes de produção.",
-    "dia": "2026-12-17"
+    "por_que_importa": "É só uma aposta de correlação para quem não desenvolve software profissionalmente em TypeScript.",
+    "dia": "2026-12-20"
   }
 ]

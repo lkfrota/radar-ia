@@ -1,54 +1,5 @@
 [
   {
-    "url": "https://huggingface.co/blog/nvidia/nemotron-decide-handoff",
-    "fonte": "Hugging Face Blog",
-    "tema": "agentes de ia",
-    "tipo": "artigo",
-    "categoria": "perfil",
-    "nota": 9.54,
-    "titulo": "Fine-Tuning NVIDIA Nemotron 3.5 Decision for Model Handoff in Agents",
-    "paragrafos": [
-      "A NVIDIA fine-touziu (ajustou um modelo pré-treinado para uma tarefa específica) o modelo Nemotron 3.5 Decision para prever o momento exato em que um agente de programação autônomo pode transferir a execução para um modelo de linguagem menor e mais eficiente.",
-      "O sistema resultante, chamado Switchyard, usa esse detector para avaliar o histórico de conversas e chamadas de ferramentas. Quando o índice de prontidão ultrapassa um limite configurável, a tarefa é passada para o modelo eficiente.",
-      "Nos testes em benchmarks (conjuntos de dados padronizados para testes) como o Terminal-Bench 2.1 e o DeepSWE 1.1, essa estratégia reduziu os custos com APIs (interfaces de programação de aplicativos que cobram por uso de computação) entre 39% e 44%, mantendo taxas de resolução de tarefas muito próximas às de modelos caros sozinhos.",
-      "A abordagem usa um modelo maior como 'professor' para marcar o momento ideal de transição em execuções passadas, treinando o modelo menor para imitar essa decisão com base apenas no histórico disponível em cada turno."
-    ],
-    "por_que_importa": "Para o seu perfil em agentes de IA, mostra como otimizar a arquitetura de inferência para cortar drasticamente os custos operacionais de modelos em produção sem perda crítica de performance.",
-    "dia": "2026-12-18"
-  },
-  {
-    "url": "https://latent.space/p/top-5-ai-dev-trends-2026/",
-    "fonte": "Latent Space",
-    "tema": "agentes de ia",
-    "tipo": "artigo",
-    "categoria": "perfil",
-    "nota": 9.26,
-    "titulo": "Top 5 AI Software Development Trends of 2026",
-    "paragrafos": [
-      "O ecossistema de engenharia de software com inteligência artificial evoluiu em 2026 de simples ferramentas de auxílio de código para agentes totalmente autônomos executando tarefas em computadores isolados na nuvem.",
-      "Esse cenário popularizou o conceito de 'fábricas de software' (software factories), onde operadores humanos gerenciam múltiplos agentes simultaneamente, operando no modelo de 'fábricas cinzas' (dim factories), que exigem forte auditoria e verificação automatizada.",
-      "A autonomia crescente aumentou a ambição dos desenvolvedores, mas também gerou alto consumo de tokens (unidades de processamento de texto de IA), forçando empresas a controlarem os custos no segundo semestre de 2026."
-    ],
-    "por_que_importa": "Isso é apenas uma aposta de correlação sobre o mercado geral de software, sem conexão direta com a sua atuação prática diária.",
-    "dia": "2026-12-18"
-  },
-  {
-    "url": "https://latent.space/p/langchain-agents/",
-    "fonte": "Latent Space",
-    "tema": "agentes de ia",
-    "tipo": "artigo",
-    "categoria": "perfil",
-    "nota": 9.1,
-    "titulo": "The State of Agent Engineering — Harrison Chase & Julia Schottenstein, LangChain",
-    "paragrafos": [
-      "Líderes da LangChain discutiram os desafios reais de operar agentes autônomos em ambientes corporativos, destacando que dar autonomia irrestrita pode gerar falhas bizarras, como apagar um repositório de código inteiro para eliminar todos os bugs.",
-      "A conversa abordou a diferença entre supervisionar um agente generalista enquanto você está no teclado e delegar para múltiplos agentes especialistas quando você está ausente, exigindo permissões e instruções granulares.",
-      "Também foram discutidos mecanismos de governança, o uso de memória versus habilidades específicas, e como ferramentas como o LangSmith Engine ajudam a rastrear falhas recorrentes em requisições não respondidas."
-    ],
-    "por_que_importa": "Para o seu perfil em agentes de IA, ilustra a importância de criar governança rígida e limites operacionais claros ao implantar automações que tomam decisões físicas ou digitais sem supervisão humana constante.",
-    "dia": "2026-12-18"
-  },
-  {
     "url": "https://latent.space/p/databricks-unity-ontology/",
     "fonte": "Latent Space",
     "tema": "agentes de ia",
@@ -81,22 +32,6 @@
     "dia": "2026-12-19"
   },
   {
-    "url": "https://huggingface.co/blog/mapping-evaluation-ecosystem",
-    "fonte": "Hugging Face Blog",
-    "tema": "avaliacao de ia",
-    "tipo": "artigo",
-    "categoria": "perfil",
-    "nota": 7.47,
-    "titulo": "Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness",
-    "paragrafos": [
-      "Avaliações de terceiros exercem um papel central na análise de segurança e confiabilidade de sistemas de IA antes e depois de sua implantação comercial.",
-      "Um levantamento recente mapeou 72 organizações focadas em avaliação, revelando que apenas uma fração minoritária possui acesso pré-lançamento a modelos de fronteira, com forte concentração nos Estados Unidos e Reino Unido.",
-      "Além disso, o estudo aponta que entidades focadas em salvaguardas técnicas recebem muito mais acesso do que aquelas dedicadas a avaliar danos sociais ou justiça algorítmica."
-    ],
-    "por_que_importa": "Isso é apenas uma aposta de correlação sobre tendências de regulação e auditoria de modelos de grande porte.",
-    "dia": "2026-12-18"
-  },
-  {
     "url": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/",
     "fonte": "Google AI Blog",
     "tema": "agentes de ia",
@@ -110,53 +45,6 @@
     ],
     "por_que_importa": "É só uma aposta de correlação genérica sobre tendências de mercado da gigante da tecnologia.",
     "dia": "2026-12-19"
-  },
-  {
-    "url": "https://huggingface.co/papers/2612.25282",
-    "fonte": "Hugging Face Papers (descoberta)",
-    "tema": "agentes de ia",
-    "tipo": "artigo",
-    "categoria": "perfil",
-    "nota": 7.18,
-    "titulo": "RoVeRSI: Rolling-Verified Recursive Self-Improvement from Noisy Feedback in Batched Data Streams",
-    "paragrafos": [
-      "O autoaperfeiçoamento recursivo (RSI) permite que agentes de IA ajustem suas próprias configurações com base em feedback de comportamento, automatizando melhorias contínuas sem engenharia manual constante.",
-      "No entanto, em ambientes industriais, o feedback gerado por interações cotidianas costuma ser barulhento — ou seja, incompleto ou inconsistente —, fazendo com que métodos tradicionais de IA aprendam e reproduzam erros do passado.",
-      "Para resolver isso, os autores introduziram o RoVeRSI, um fluxo de trabalho verificado que avalia mudanças propostas com base em lotes de dados subsequentes, permitindo o aprendizado incremental a partir de fluxos de feedback ruidosos sem precisar de supervisão humana limpa."
-    ],
-    "por_que_importa": "Para o seu perfil em manutenção industrial e agentes de IA, esta pesquisa aponta caminhos para criar sistemas autônomos capazes de aprender com dados operacionais imperfeitos do chão de fábrica sem corromper sua lógica de controle.",
-    "dia": "2026-12-18"
-  },
-  {
-    "url": "https://huggingface.co/papers/2612.25636",
-    "fonte": "Hugging Face Papers (descoberta)",
-    "tema": "agentes de ia",
-    "tipo": "artigo",
-    "categoria": "perfil",
-    "nota": 7.18,
-    "titulo": "Apriel Agent Preview: Efficient Post-Training for Enterprise Agents",
-    "paragrafos": [
-      "Apresentou-se o Apriel Agent Preview, um modelo corporativo de pesos abertos (cujos parâmetros internos estão disponíveis publicamente para modificação) pós-treinado a partir do Gemma 4 com um orçamento computacional modesto de 12.500 GPU-hours (horas de uso de unidades de processamento gráfico para treino de IA).",
-      "O treinamento utilizou o AutoSynthData, um pipeline (fluxo automatizado de dados) para gerar problemas verificáveis direcionados a lacunas específicas de capacidade, organizando o aprendizado de tarefas simples para as mais complexas.",
-      "Nos testes de automação de fluxos de trabalho e suporte técnico, o modelo superou opções abertas concorrentes de tamanho similar e até modelos maiores, mantendo a versatilidade do modelo base."
-    ],
-    "por_que_importa": "Para o seu perfil em agentes de IA, demonstra a viabilidade de ajustar modelos de linguagem especializados para ambientes corporativos pesados utilizando orçamentos computacionais realistas.",
-    "dia": "2026-12-18"
-  },
-  {
-    "url": "https://www.anthropic.com/conjectures",
-    "fonte": "Hacker News (descoberta)",
-    "tema": "agentes de ia",
-    "tipo": "discussao",
-    "categoria": "perfil",
-    "nota": 7.15,
-    "titulo": "Claude Conjectures",
-    "paragrafos": [
-      "A equipe de biologia molecular do Claude trabalhou com agentes de inteligência artificial (sistemas de software autônomos que executam tarefas) para analisar dados públicos de genômica (estudo do DNA e dos genes). Eles geraram dezenas de milhares de descobertas candidatas e agora publicaram um catálogo aberto chamado Claude Conjectures, com centenas de ideias refinadas por cientistas humanos.",
-      "O catálogo abrange desde códigos genéticos lidos em blocos de oito letras até novos receptores olfativos em tubarões. O termo conjectura significa que há forte evidência baseada em dados, mas falta a confirmação por testes físicos. Para incentivar a validação, a iniciativa está oferecendo até 100 milhões de dólares em subsídios para que pesquisadores realizem os experimentos necessários."
-    ],
-    "por_que_importa": "Isso é só uma aposta de correlação sem aplicação direta imediata na sua rotina de engenharia mecânica.",
-    "dia": "2026-12-18"
   },
   {
     "url": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
@@ -174,6 +62,21 @@
     "dia": "2026-12-19"
   },
   {
+    "url": "https://www.deeplearning.ai/the-batch/astra-costs-less-codes-better/",
+    "fonte": "The Batch (DeepLearning.AI)",
+    "tema": "lancamento de modelos",
+    "tipo": "artigo",
+    "categoria": "adjacente",
+    "nota": 6.91,
+    "titulo": "Astra Costs Less, Codes Better: OpenAI's GPT-6.3 Astra",
+    "paragrafos": [
+      "A OpenAI lançou o GPT-6.3 Astra, um modelo de inteligência artificial multimodal capaz de processar áudio e vídeo diretamente, sem depender de transcrições ou quadros estáticos, além de trabalhar em uma tarefa por horas ou dias em 'modo persistente'.",
+      "O modelo se destacou pelo baixo custo por tarefa, sendo cerca de quatro vezes mais econômico que seus principais concorrentes na plataforma Artificial Analysis, embora mantenha desempenho de ponta em raciocínio."
+    ],
+    "por_que_importa": "Como você trabalha com agentes de IA, custos menores de API e persistência prolongada de tarefas abrem caminho para automações industriais mais complexas e autônomas.",
+    "dia": "2026-12-21"
+  },
+  {
     "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
     "fonte": "Anthropic News",
     "tema": "seguranca de modelos",
@@ -189,6 +92,66 @@
     "dia": "2026-12-20"
   },
   {
+    "url": "https://sebastianraschka.com/blog/2026/mistral-5-architecture-notes.html",
+    "fonte": "Hacker News (descoberta)",
+    "tema": "lancamento de modelos",
+    "tipo": "discussao",
+    "categoria": "perfil",
+    "nota": 5.4,
+    "titulo": "Mistral 5 Architecture Notes",
+    "paragrafos": [
+      "A Mistral lançou a família Mistral 5 com os modelos Flash e Nano, desenvolvidos em parceria com a NVIDIA na plataforma DSX AI Factory. Os modelos utilizam uma arquitetura híbrida que combina blocos de atenção tradicionais com atenção linear e métodos esparsos para otimizar o uso de parâmetros.",
+      "Com centenas de bilhões de parâmetros totais, mas apenas uma pequena fração ativa por token gerado, a nova arquitetura busca alta eficiência de processamento e memória."
+    ],
+    "por_que_importa": "É só uma aposta de correlação sobre tendências de hardware e arquiteturas de modelos densos e esparsos.",
+    "dia": "2026-12-21"
+  },
+  {
+    "url": "https://www.deeplearning.ai/the-batch/local-models-shrinking-footprint/",
+    "fonte": "The Batch (DeepLearning.AI)",
+    "tema": "modelos abertos",
+    "tipo": "artigo",
+    "categoria": "perfil",
+    "nota": 5.19,
+    "titulo": "Local Models’ Shrinking Footprint: Alibaba's Qwen4-32B-A3B",
+    "paragrafos": [
+      "A Alibaba lançou o Qwen4-35B-A3B, um modelo de pesos abertos que desloca parte de sua tabela de consulta (lookup table) para o disco rígido de estado sólido (SSD), permitindo que rode em computadores pessoais comuns.",
+      "A estratégia de descarregar dados para o armazenamento local reduz drasticamente os requisitos de memória RAM ou VRAM da placa de vídeo, facilitando a execução de IA avançada localmente."
+    ],
+    "por_que_importa": "Isso importa diretamente para consultoria de dados e computação de borda, permitindo rodar modelos robustos de IA direto no chão de fábrica sem depender de servidores em nuvem.",
+    "dia": "2026-12-21"
+  },
+  {
+    "url": "https://www.deeplearning.ai/the-batch/google-drops-the-awkward-silence/",
+    "fonte": "The Batch (DeepLearning.AI)",
+    "tema": "lancamento de modelos",
+    "tipo": "artigo",
+    "categoria": "adjacente",
+    "nota": 5.05,
+    "titulo": "Google Drops the Awkward Silence: Gemini Live 4",
+    "paragrafos": [
+      "O Google lançou o Gemini 4 Live, um modelo de voz projetado para iniciar conversas em menos de meio segundo e manter raciocínios complexos em segundo plano sem deixar o usuário esperando em silêncio.",
+      "A ferramenta equilibra um modo padrão ultrarrápido para interações simples com níveis de pensamento avançados para tarefas complexas, incluindo recursos de vídeo proativo e tradução simultânea."
+    ],
+    "por_que_importa": "É só uma aposta de correlação sobre interfaces de voz em tempo real aplicadas a assistentes de atendimento.",
+    "dia": "2026-12-21"
+  },
+  {
+    "url": "https://www.deeplearning.ai/the-batch/recursive-self-improvement-in-practice/",
+    "fonte": "The Batch (DeepLearning.AI)",
+    "tema": "modelos abertos",
+    "tipo": "artigo",
+    "categoria": "perfil",
+    "nota": 4.74,
+    "titulo": "Recursive Self-Improvement In Practice: MLExpert",
+    "paragrafos": [
+      "Pesquisadores na China desenvolveram o MLExpert, um sistema autônomo treinado por meio de aprendizado por reforço para criar e aprimorar outros modelos de aprendizado de máquina de forma iterativa.",
+      "A abordagem utiliza o desempenho intermediário de alterações em modelos de machine learning como sinais de recompensa, permitindo que agentes computacionais otimizem automaticamente pipelines de dados e algoritmos."
+    ],
+    "por_que_importa": "Se alinha ao seu perfil em agentes de IA, demonstrando como sistemas autônomos podem otimizar fluxos de engenharia sem intervenção humana constante.",
+    "dia": "2026-12-21"
+  },
+  {
     "url": "https://latent.space/p/ainews-gpt-live-1-2/",
     "fonte": "Latent Space",
     "tema": "modelos de linguagem",
@@ -201,6 +164,21 @@
     ],
     "por_que_importa": "É só uma aposta de correlação com pouca relevância direta para a sua rotina atual de engenharia mecânica.",
     "dia": "2026-12-20"
+  },
+  {
+    "url": "https://github.com/deepseek-ai/3fs",
+    "fonte": "Hacker News (descoberta)",
+    "tema": "infraestrutura de dados",
+    "tipo": "discussao",
+    "categoria": "adjacente",
+    "nota": 4.65,
+    "titulo": "3FS: High Performance Distributed Filesystem",
+    "paragrafos": [
+      "O Fire-Flyer File System (3FS) é um sistema de arquivos distribuído de alto desempenho projetado para atender cargas de trabalho de treinamento e inferência em inteligência artificial, utilizando unidades de estado sólido (SSDs) modernas e redes RDMA para acesso rápido a dados.",
+      "A arquitetura desmembrada combina a vazão de milhares de SSDs, garantindo consistência forte e interfaces de E/S de alta performance para otimizar o carregamento de grandes volumes de dados em clusters."
+    ],
+    "por_que_importa": "Essencial para infraestruturas de grande escala e manutenção industrial pesada que lidam com fluxos massivos de dados em tempo real.",
+    "dia": "2026-12-21"
   },
   {
     "url": "https://github.com/LEXUGE/robotic",

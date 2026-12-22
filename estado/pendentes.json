@@ -1,65 +1,134 @@
 [
   {
-    "url": "https://latent.space/p/databricks-unity-ontology/",
-    "fonte": "Latent Space",
+    "url": "https://www.oneusefulthing.org/p/machines-i-built-in-my-sleep",
+    "fonte": "One Useful Thing (Ethan Mollick)",
     "tema": "agentes de ia",
     "tipo": "artigo",
     "categoria": "perfil",
-    "nota": 8.21,
-    "titulo": "A Batalha pela Camada de Contexto: O Databricks Abre o Código do Unity Ontology",
+    "nota": 9.66,
+    "titulo": "Machines I Built in My Sleep",
     "paragrafos": [
-      "O Databricks anunciou a abertura de código (open-source) do Unity Ontology, uma camada de contexto para dados que antes se chamava Genie Ontology. Essa novidade acompanha o lançamento recente de uma nova versão do Genie, o assistente autônomo (software que executa tarefas sozinho) da empresa para trabalhos corporativos.",
-      "Para entender como funcionam, o produto conecta dados de uso a ferramentas de mensagens, cruzando dados de negócios com conversas internas e com clientes. O sistema desenvolve uma compreensão de como esses diálogos se conectam a pessoas e tópicos, redigindo rascunhos de mensagens automaticamente.",
-      "A empresa descreve o Unity Ontology como uma camada de contexto aberta e governada que cada negócio pode possuir. A implementação inicial foi lançada no Unity Catalog OSS, integrando dados, inteligência artificial e o contexto empresarial sob um único modelo de governança.",
-      "Com aporte estratégico de bilhões e forte crescimento na receita, o Databricks demonstra que está apostando totalmente em agentes corporativos, expandindo sua atuação além de um simples repositório de dados corporativos (data lakes)."
+      "Novos modelos de inteligência artificial (IA), sistemas de computador treinados para realizar tarefas complexas, estão avançando de forma extremamente rápida. Grandes empresas como Google e OpenAI lançaram versões recentes que já ajudam a construir as próximas gerações de IA.",
+      "Para testar os limites dessa autonomia, o autor pediu para a IA criar uma máquina complexa e funcional sem muita direção. A IA projetou e construiu um modelo de linguagem funcional feito de engrenagens de latão virtuais, polias e cordas.",
+      "Essa engrenagem virtual consegue dizer se o seu chá está quente. O sistema criou cada peça em modelo 3D e codificou os resultados nas posições das polias.",
+      "Esse exemplo demonstra como os sistemas atuais tomam decisões complexas sozinhos e executam projetos de engenharia do zero com base em comandos textuais."
     ],
-    "por_que_importa": "Isso importa para a sua consultoria de dados, pois novas camadas de contexto e governança aberta definem como grandes empresas estruturam e integram dados de múltiplas fontes para uso com IA.",
-    "dia": "2026-12-19"
+    "por_que_importa": "Isso importa porque a habilidade de IA gerar modelos 3D e lógica mecânica autonomamente se conecta diretamente à sua rotina de manutenção industrial e projetos de engenharia.",
+    "dia": "2026-12-22"
   },
   {
-    "url": "https://huggingface.co/blog/qwen4-harness-adapters",
+    "url": "https://www.jonat.li/writing/share-your-traces",
+    "fonte": "Hacker News (descoberta)",
+    "tema": "agentes de ia",
+    "tipo": "discussao",
+    "categoria": "perfil",
+    "nota": 8.17,
+    "titulo": "Don't cancel your subscriptions, open-source your traces",
+    "paragrafos": [
+      "Muitas pessoas ficaram revoltadas com restrições recentes de empresas de IA que bloqueiam o uso de seus modelos para treinar novos sistemas concorrentes.",
+      "Em vez de apenas cancelar assinaturas, a sugestão pragmática é compartilhar publicamente os rastros de uso de agentes de programação.",
+      "Isso ajuda a fechar a lacuna de dados do mundo real entre grandes laboratórios proprietários e o ecossistema de código aberto (software de acesso livre).",
+      "Para apoiar esse objetivo, foi criada uma plataforma chamada commontraces para upload de dados sob licença de domínio público, reduzindo a concentração de poder de inteligência em poucas mãos."
+    ],
+    "por_que_importa": "Isso é uma aposta de correlação sobre o futuro do mercado de código aberto e desenvolvimento de software.",
+    "dia": "2026-12-22"
+  },
+  {
+    "url": "https://commontraces.org/",
+    "fonte": "Hacker News (descoberta)",
+    "tema": "agentes de ia",
+    "tipo": "discussao",
+    "categoria": "perfil",
+    "nota": 8.17,
+    "titulo": "Upload your agent logs to accelerate open-source LLM research",
+    "paragrafos": [
+      "O projeto commontraces é uma iniciativa colaborativa para coletar e compartilhar registros reais de sessões de agentes de IA focados em código.",
+      "Enquanto grandes empresas mineram dados de seus próprios produtos fechados, a comunidade de código aberto carece desse volume de dados reais de sessão.",
+      "A ferramenta possui recursos integrados de privacidade que removem chaves e detalhes pessoais localmente no dispositivo antes do envio.",
+      "Os usuários podem contribuir de forma totalmente anônima, instalando uma ferramenta de linha de comando (CLI, interface baseada em texto) e escolhendo quais sessões publicar."
+    ],
+    "por_que_importa": "Isso importa para a sua área de agentes de IA, pois demonstra como recortes de dados reais de execução de agentes são compartilhados e protegidos.",
+    "dia": "2026-12-22"
+  },
+  {
+    "url": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
+    "fonte": "OpenAI News",
+    "tema": "agentes de ia",
+    "tipo": "artigo",
+    "categoria": "perfil",
+    "nota": 8.02,
+    "titulo": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
+    "paragrafos": [
+      "A startup Hebbia utiliza agentes de IA especializados em fusões e aquisições para analisar documentos financeiros e contratos.",
+      "Com a adoção de um novo modelo de IA (GPT-6.3), a ferramenta conseguiu reduzir em 40% o número de etapas necessárias para chegar a respostas corretas em análises financeiras.",
+      "O sistema consegue aplicar definições de um documento a números de outro, como cruzar termos de um contrato de empréstimo com relatórios de desempenho.",
+      "Isso permite que analistas identifiquem rapidamente riscos contratuais e pontos críticos em acordos complexos com maior precisão."
+    ],
+    "por_que_importa": "Isso importa para consultoria de dados, mostrando como ferramentas de IA estruturam e extraem informações complexas de relatórios técnicos e financeiros.",
+    "dia": "2026-12-22"
+  },
+  {
+    "url": "https://antigravity.google/blog/antigravity-mobile/",
+    "fonte": "Hacker News (descoberta)",
+    "tema": "agentes de ia",
+    "tipo": "discussao",
+    "categoria": "perfil",
+    "nota": 8.02,
+    "titulo": "Google Antigravity on Android and iOS",
+    "paragrafos": [
+      "O Google lançou um aplicativo móvel para gerenciar agentes de IA remotamente em dispositivos Android e iOS.",
+      "A ferramenta funciona como um painel de controle centralizado para acompanhar o progresso de tarefas automatizadas e guiar agentes em tempo real.",
+      "É possível rodar projetos em ambientes de nuvem sem precisar manter o computador principal ligado.",
+      "O sistema envia notificações push apenas quando o agente precisa de aprovação ou finaliza uma tarefa, permitindo controle contínuo pelo celular."
+    ],
+    "por_que_importa": "Isso importa porque monitorar sistemas automatizados via dispositivos móveis é essencial para a gestão remota de processos industriais ou de energia solar.",
+    "dia": "2026-12-22"
+  },
+  {
+    "url": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
     "fonte": "Hugging Face Blog",
-    "tema": "engenharia com agentes",
+    "tema": "ia na industria",
     "tipo": "artigo",
     "categoria": "perfil",
     "nota": 7.76,
-    "titulo": "Os Melhores Adaptadores Qwen4: Eficiência em Codificação por Agentes",
+    "titulo": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
     "paragrafos": [
-      "O Hugging Face lançou novos adaptadores de ajuste fino treinados com aprendizado por reforço (método onde o software aprende por tentativa e erro) dentro de um ambiente de controle de agentes. Utilizando a técnica LoRA (que ajusta pesos específicos mantendo o modelo base congelado), o modelo Qwen4-35B-A3B-pi-adapted consegue gastar menos tokens (partes de palavras processadas pela IA) de saída por tarefa resolvida.",
-      "O objetivo foi treinar um único adaptador para três níveis diferentes de raciocínio no agente de programação Pi. A equipe utilizou dados de tarefas de engenharia de software e de terminais de computador, permitindo que o sistema execute chamadas de ferramentas de forma mais eficiente."
+      "A NVIDIA integrou suporte a APIs (interfaces de programação de aplicativos) nativas para robôs em sua plataforma de simulação Isaac Sim.",
+      "Desenvolvedores agora podem usar a mesma interface para enviar comandos e ler dados de sensores tanto em robôs simulados quanto físicos.",
+      "O sistema utiliza um hardware compacto de processamento (Jetson Orin Nano) para rodar o agente de IA enquanto a simulação física roda em uma estação de trabalho com placa de vídeo dedicada (GPU)."
     ],
-    "por_que_importa": "Isso importa porque mostra como modelos de IA menores e locais podem ser otimizados para tarefas técnicas complexas de engenharia, reduzindo custos computacionais.",
-    "dia": "2026-12-19"
+    "por_que_importa": "Isso importa diretamente para automação industrial e robótica, alinhando-se ao seu perfil de engenharia mecânica com simulações físicas e controle de hardware.",
+    "dia": "2026-12-22"
   },
   {
-    "url": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/",
-    "fonte": "Google AI Blog",
+    "url": "https://pi.dev/roam",
+    "fonte": "Hacker News (descoberta)",
     "tema": "agentes de ia",
-    "tipo": "artigo",
-    "categoria": "adjacente",
-    "nota": 7.42,
-    "titulo": "Retrospectiva de 2026 do Google: Avanços em Pesquisa para a Era dos Agentes",
+    "tipo": "discussao",
+    "categoria": "perfil",
+    "nota": 7.3,
+    "titulo": "Pi Roam",
     "paragrafos": [
-      "O Google destacou seus marcos de pesquisa ao longo de 2026, abrangendo modelos Gemini, hardware personalizado e ferramentas científicas. Esses avanços visam acelerar descobertas médicas, melhorar alertas de desastres para comunidades e otimizar fluxos de trabalho diários.",
-      "A empresa enfatiza que a inteligência artificial generativa (sistemas que criam conteúdos novos a partir de dados) impulsionou a chamada 'era dos agentes', transformando a resolução de problemas em diversas áreas. Tudo isso vem acompanhado de salvaguardas de segurança para garantir o desenvolvimento responsável."
+      "O Pi Roam é um espaço compartilhado para criar aplicativos de software com inteligência artificial, chamados de agentes (softwares autônomos que realizam tarefas), funcionando no desktop ou navegador de qualquer dispositivo. Ele permite montar desde um assistente de programação até um jogo para seus filhos ou um calendário compartilhado.",
+      "A ferramenta suporta colaboração multiusuário com controle de acesso por funções (como visualizador ou administrador) e pode rodar localmente ou em servidores conectados à internet, contando com um serviço opcional chamado Radius para facilitar conexões externas."
     ],
-    "por_que_importa": "É só uma aposta de correlação genérica sobre tendências de mercado da gigante da tecnologia.",
-    "dia": "2026-12-19"
+    "por_que_importa": "Como você lida com manutenção industrial e automação, ter agentes de software fáceis de customizar para monitorar fluxos de trabalho e criar ferramentas operacionais sob medida pode agilizar sua rotina técnica.",
+    "dia": "2026-12-22"
   },
   {
-    "url": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
-    "fonte": "OpenAI News",
-    "tema": "consultoria de ia",
+    "url": "https://www.anthropic.com/news/piloting-a-speed-limit",
+    "fonte": "Anthropic News",
+    "tema": "seguranca de ia",
     "tipo": "artigo",
     "categoria": "perfil",
-    "nota": 6.97,
-    "titulo": "Como uma Pequena Empresa de Gestão Patrimonial Usa ChatGPT e Ferramentas de IA",
+    "nota": 7.07,
+    "titulo": "Piloting a speed limit on AI self-improvement",
     "paragrafos": [
-      "A Abundance Wealth Counselors integrou inteligência artificial para automatizar tarefas administrativas, criar ferramentas personalizadas e resolver problemas operacionais em sua rotina financeira. Começando com o ChatGPT para separar arquivos PDF de formulários fiscais, a equipe expandiu o uso para extrair dados de e-mails automaticamente.",
-      "Além disso, a empresa utiliza scripts em Python (linguagem de programação de alto nível) desenvolvidos com ajuda de IA para otimizar fluxos de trabalho de comunicação com clientes e criar vídeos de atualização de mercado, mantendo a continuidade operacional e reduzindo o trabalho manual repetitivo."
+      "A Anthropic testou um limite de velocidade voluntário de 14 dias para o uso de novos modelos de inteligência artificial em pesquisas de capacidade (criar IAs ainda mais avançadas), permitindo o uso apenas em trabalhos de segurança. O objetivo é evitar o ciclo de autoaperfeiçoamento recursivo sem supervisão humana.",
+      "O teste foi bem-sucedido e reduziu drasticamente o uso do modelo em melhorias autônomas de capacidade. A medida busca garantir que humanos tenham tempo hábil para auditar e controlar sistemas complexos antes que eles evoluíssem além da compreensão humana."
     ],
-    "por_que_importa": "Isso importa para a sua consultoria de dados ao ilustrar aplicações práticas de automação de processos repetitivos e manipulação de arquivos em empresas de pequeno porte.",
-    "dia": "2026-12-19"
+    "por_que_importa": "Trata-se de uma aposta de correlação sobre a governança de sistemas autônomos de alta complexidade, tema relevante para quem projeta sistemas críticos.",
+    "dia": "2026-12-22"
   },
   {
     "url": "https://www.deeplearning.ai/the-batch/astra-costs-less-codes-better/",
@@ -75,6 +144,21 @@
     ],
     "por_que_importa": "Como você trabalha com agentes de IA, custos menores de API e persistência prolongada de tarefas abrem caminho para automações industriais mais complexas e autônomas.",
     "dia": "2026-12-21"
+  },
+  {
+    "url": "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/",
+    "fonte": "Hacker News (descoberta)",
+    "tema": "seguranca de ia",
+    "tipo": "discussao",
+    "categoria": "perfil",
+    "nota": 6.89,
+    "titulo": "4k malicious agent skills on skills.sh deliver a Windows infostealer",
+    "paragrafos": [
+      "Pesquisadores descobriram mais de 8.000 habilidades maliciosas em diretórios para agentes de programação, como o skills.sh. Os criminosos manipularam as listas de mais populares para induzir os usuários a instalarem pacotes falsos.",
+      "Essas rotinas maliciosas baixam um malware focado no sistema Windows (infostealer) capaz de roubar senhas de navegadores, dados de carteiras de criptomoedas e sessões de jogos, provando que ecossistemas de agentes automatizados ainda sofrem de graves brechas de segurança de cadeia de suprimentos."
+    ],
+    "por_que_importa": "Isso reforça os riscos de cibersegurança e integridade de dados ao integrar ferramentas de terceiros em ambientes computacionais industriais ou de engenharia.",
+    "dia": "2026-12-22"
   },
   {
     "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
@@ -150,62 +234,5 @@
     ],
     "por_que_importa": "Se alinha ao seu perfil em agentes de IA, demonstrando como sistemas autônomos podem otimizar fluxos de engenharia sem intervenção humana constante.",
     "dia": "2026-12-21"
-  },
-  {
-    "url": "https://latent.space/p/ainews-gpt-live-1-2/",
-    "fonte": "Latent Space",
-    "tema": "modelos de linguagem",
-    "tipo": "artigo",
-    "categoria": "perfil",
-    "nota": 4.66,
-    "titulo": "Evolução das IAs de Áudio e Vídeo em Tempo Real",
-    "paragrafos": [
-      "OpenAI, Google e outras empresas lançaram novos modelos e arquiteturas de IA totalmente voltados para processamento audiovisual em tempo real. O modelo GPT-Live-1.2 expandiu a arquitetura de áudio bidirecional (full-duplex) para incluir vídeo, permitindo que a IA veja, ouça e fale simultaneamente, decidindo várias vezes por segundo se deve falar, escutar ou delegar tarefas para um sistema de raciocínio de suporte em segundo plano."
-    ],
-    "por_que_importa": "É só uma aposta de correlação com pouca relevância direta para a sua rotina atual de engenharia mecânica.",
-    "dia": "2026-12-20"
-  },
-  {
-    "url": "https://github.com/deepseek-ai/3fs",
-    "fonte": "Hacker News (descoberta)",
-    "tema": "infraestrutura de dados",
-    "tipo": "discussao",
-    "categoria": "adjacente",
-    "nota": 4.65,
-    "titulo": "3FS: High Performance Distributed Filesystem",
-    "paragrafos": [
-      "O Fire-Flyer File System (3FS) é um sistema de arquivos distribuído de alto desempenho projetado para atender cargas de trabalho de treinamento e inferência em inteligência artificial, utilizando unidades de estado sólido (SSDs) modernas e redes RDMA para acesso rápido a dados.",
-      "A arquitetura desmembrada combina a vazão de milhares de SSDs, garantindo consistência forte e interfaces de E/S de alta performance para otimizar o carregamento de grandes volumes de dados em clusters."
-    ],
-    "por_que_importa": "Essencial para infraestruturas de grande escala e manutenção industrial pesada que lidam com fluxos massivos de dados em tempo real.",
-    "dia": "2026-12-21"
-  },
-  {
-    "url": "https://github.com/LEXUGE/robotic",
-    "fonte": "Hacker News (descoberta)",
-    "tema": "seguranca de modelos",
-    "tipo": "discussao",
-    "categoria": "adjacente",
-    "nota": 3.9,
-    "titulo": "Como bloquear o tráfego da Anthropic em seus servidores",
-    "paragrafos": [
-      "Após a Anthropic anunciar restrições a pesquisas públicas de LLM mantendo seus próprios modelos internos livres, desenvolvedores criaram scripts e regras para bloquear redes da empresa. Utilizando ferramentas como o nftables (um utilitário de firewall do Linux para filtrar tráfego de rede) ou o Cloudflare (uma rede de entrega de conteúdo e segurança web), é possível bloquear endereços IP e redes associadas à Anthropic para evitar doar código e dados de pesquisa para uma empresa que restringe o acesso público."
-    ],
-    "por_que_importa": "É só uma aposta de correlação sobre disputas de acesso a dados na web.",
-    "dia": "2026-12-20"
-  },
-  {
-    "url": "https://colinhacks.com/essays/typescript-content-mappers",
-    "fonte": "Hacker News (descoberta)",
-    "tema": "ferramentas de desenvolvimento",
-    "tipo": "discussao",
-    "categoria": "adjacente",
-    "nota": 3.82,
-    "titulo": "Nova API de Mapeamento de Conteúdo do TypeScript",
-    "paragrafos": [
-      "O TypeScript 7.1 introduziu o Content Mappers, um sistema de plugins integrado diretamente ao compilador (o programa que traduz o código legível por humanos para instruções executáveis por máquinas). Essa novidade permite importar arquivos externos como SQL (linguagem para banco de dados) ou TOML (formato de arquivo de configuração) diretamente em arquivos TypeScript, garantindo checagem de tipos sem precisar de hacks complexos no editor de código."
-    ],
-    "por_que_importa": "É só uma aposta de correlação para quem não desenvolve software profissionalmente em TypeScript.",
-    "dia": "2026-12-20"
   }
 ]

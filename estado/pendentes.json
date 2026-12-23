@@ -17,6 +17,23 @@
     "dia": "2026-12-22"
   },
   {
+    "url": "https://huggingface.co/papers/2612.29884",
+    "fonte": "Hugging Face Papers (descoberta)",
+    "tema": "agentes de ia",
+    "tipo": "artigo",
+    "categoria": "perfil",
+    "nota": 8.85,
+    "titulo": "Sandswap: Compute-Disk Decoupled tinyVM Pooling for Millisecond AI Agent Sandboxes",
+    "paragrafos": [
+      "Agentes de IA (sistemas de software autônomos que realizam tarefas complexas) gastam muito tempo trocando estados entre chamadas de modelos de linguagem, conhecidos como LLMs, o que gera gargalos de desempenho. Em testes práticos, o tempo de leitura ou escrita de arquivos em milissegundos contrasta fortemente com o reestabelecimento de máquinas virtuais tradicionais, que levam centenas de milissegundos para carregar.",
+      "Para resolver essa lentidão, o estudo apresenta o Sandswap, uma arquitetura de isolamento desacoplada que utiliza \"tinyVMs\" (pequenas máquinas virtuais altamente otimizadas, sem disco persistente e com inicialização mínima). O sistema mantém um conjunto pronto dessas máquinas e faz a troca rápida do sistema de arquivos raiz do agente em tempo de execução, usando uma tecnologia de montagem chamada virtio-fs.",
+      "Com essa abordagem, o tempo de resposta em cenários aquecidos cai para menos de um milissegundo, e mesmo em cenários frios o atraso é inferior a dois milissegundos. Uma única tinyVM consegue atingir dezenas de reutilizações por segundo sob tráfego real, reduzindo a sobrecarga do sistema para menos de 0,1% do ciclo total de execução do agente.",
+      "O relatório técnico detalha os mecanismos de engenharia por trás do projeto, incluindo uma pilha de isolamento dividida em quatro camadas distintas. O foco central é eliminar a latência na troca de dados para que os agentes de IA operem de forma contínua e sem esperas desnecessárias."
+    ],
+    "por_que_importa": "Como você trabalha com agentes de IA, esta tecnologia elimina os gargalos de infraestrutura que travam a execução rápida de ferramentas em tempo real.",
+    "dia": "2026-12-23"
+  },
+  {
     "url": "https://www.jonat.li/writing/share-your-traces",
     "fonte": "Hacker News (descoberta)",
     "tema": "agentes de ia",
@@ -161,19 +178,19 @@
     "dia": "2026-12-22"
   },
   {
-    "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
-    "fonte": "Anthropic News",
-    "tema": "seguranca de modelos",
-    "tipo": "artigo",
-    "categoria": "adjacente",
-    "nota": 5.76,
-    "titulo": "Expandindo salvaguardas em pesquisa de IA",
+    "url": "https://openrouter.ai/blog/announcements/verified-zdr/",
+    "fonte": "Hacker News (descoberta)",
+    "tema": "privacidade de dados",
+    "tipo": "discussao",
+    "categoria": "perfil",
+    "nota": 5.81,
+    "titulo": "OpenRouter Introduces Verified ZDR",
     "paragrafos": [
-      "A Anthropic anunciou que vai bloquear pesquisas sobre pré-treinamento — a primeira etapa na construção de Modelos de Linguagem Grande (LLMs, sistemas de inteligência artificial treinados em vastos volumes de texto) — a partir do seu próximo modelo Opus. A empresa também modificou o treinamento de modelos públicos para desacelerar a evolução deles em P&D de IA, garantindo que não superem o Claude Opus 5.5 nessa área, sem bloquear pesquisas em outras frentes como finanças ou detecção de fraudes.",
-      "A decisão visa evitar que o Claude ajude na criação de modelos perigosos ou alimente uma explosão de inteligência incontrolável. A empresa reconhece que a medida será impopular e frustrará clientes, mas defende que limitar o conhecimento do modelo é uma forma necessária de mitigar os riscos de um desenvolvimento acelerado de IA."
+      "O OpenRouter lançou o \"Verified ZDR\", um novo nível de garantia de Zero Data Retention (Retenção Zero de Dados) para provedores que atendem a critérios rigorosos de segurança e privacidade. Diferente de acordos contratuais comuns que apenas prometem não guardar dados, o novo programa exige auditorias independentes trimestrais ou avaliações estritas de segurança de fornecedores.",
+      "O problema com promessas simples de ZDR é que o tráfego de dados passa por balanceadores de carga, proxies, motores de inferência e sistemas de monitoramento onde cópias acidentais, logs de acesso ou caches podem reter informações confidenciais involuntariamente. O programa Verified ZDR visa eliminar essas falhas operacionais e garantir que os sistemas realmente cumpram a política de não armazenamento."
     ],
-    "por_que_importa": "Para você que atua com agentes de IA, isso mostra que os próprios desenvolvedores estão limitando o acesso a certas arquiteturas para evitar riscos descontrolados.",
-    "dia": "2026-12-20"
+    "por_que_importa": "É só uma aposta de correlação para o seu perfil profissional atual.",
+    "dia": "2026-12-23"
   },
   {
     "url": "https://sebastianraschka.com/blog/2026/mistral-5-architecture-notes.html",
@@ -218,21 +235,6 @@
       "A ferramenta equilibra um modo padrão ultrarrápido para interações simples com níveis de pensamento avançados para tarefas complexas, incluindo recursos de vídeo proativo e tradução simultânea."
     ],
     "por_que_importa": "É só uma aposta de correlação sobre interfaces de voz em tempo real aplicadas a assistentes de atendimento.",
-    "dia": "2026-12-21"
-  },
-  {
-    "url": "https://www.deeplearning.ai/the-batch/recursive-self-improvement-in-practice/",
-    "fonte": "The Batch (DeepLearning.AI)",
-    "tema": "modelos abertos",
-    "tipo": "artigo",
-    "categoria": "perfil",
-    "nota": 4.74,
-    "titulo": "Recursive Self-Improvement In Practice: MLExpert",
-    "paragrafos": [
-      "Pesquisadores na China desenvolveram o MLExpert, um sistema autônomo treinado por meio de aprendizado por reforço para criar e aprimorar outros modelos de aprendizado de máquina de forma iterativa.",
-      "A abordagem utiliza o desempenho intermediário de alterações em modelos de machine learning como sinais de recompensa, permitindo que agentes computacionais otimizem automaticamente pipelines de dados e algoritmos."
-    ],
-    "por_que_importa": "Se alinha ao seu perfil em agentes de IA, demonstrando como sistemas autônomos podem otimizar fluxos de engenharia sem intervenção humana constante.",
     "dia": "2026-12-21"
   }
 ]

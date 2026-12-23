@@ -41,12 +41,12 @@
     <nav><a href="index.html">Hoje</a><a href="config.html">Configurar</a></nav>
   </header>
   
-<p class="meta">Atualizado em 22/12/2026 02:44 · 15 itens · reaja a um item para dispensá-lo e ensinar o radar; sem reação, ele fica até perder a vaga para itens melhores.</p>
+<p class="meta">Atualizado em 23/12/2026 01:26 · 15 itens · reaja a um item para dispensá-lo e ensinar o radar; sem reação, ele fica até perder a vaga para itens melhores.</p>
 
 
 
 <article data-url="https://www.oneusefulthing.org/p/machines-i-built-in-my-sleep" data-tema="agentes de ia" data-fonte="One Useful Thing (Ethan Mollick)">
-  <div class="tag">No seu perfil</div>
+  <div class="tag">No seu perfil · de dias anteriores</div>
   <h2><a href="https://www.oneusefulthing.org/p/machines-i-built-in-my-sleep" target="_blank" rel="noopener">Machines I Built in My Sleep</a></h2>
   <div class="meta">One Useful Thing (Ethan Mollick)</div>
   <p>Novos modelos de inteligência artificial (IA), sistemas de computador treinados para realizar tarefas complexas, estão avançando de forma extremamente rápida. Grandes empresas como Google e OpenAI lançaram versões recentes que já ajudam a construir as próximas gerações de IA.</p><p>Para testar os limites dessa autonomia, o autor pediu para a IA criar uma máquina complexa e funcional sem muita direção. A IA projetou e construiu um modelo de linguagem funcional feito de engrenagens de latão virtuais, polias e cordas.</p><p>Essa engrenagem virtual consegue dizer se o seu chá está quente. O sistema criou cada peça em modelo 3D e codificou os resultados nas posições das polias.</p><p>Esse exemplo demonstra como os sistemas atuais tomam decisões complexas sozinhos e executam projetos de engenharia do zero com base em comandos textuais.</p>
@@ -60,8 +60,23 @@
   </div>
 </article>
 
-<article data-url="https://www.jonat.li/writing/share-your-traces" data-tema="agentes de ia" data-fonte="Hacker News (descoberta)">
+<article data-url="https://huggingface.co/papers/2612.29884" data-tema="agentes de ia" data-fonte="Hugging Face Papers (descoberta)">
   <div class="tag">No seu perfil</div>
+  <h2><a href="https://huggingface.co/papers/2612.29884" target="_blank" rel="noopener">Sandswap: Compute-Disk Decoupled tinyVM Pooling for Millisecond AI Agent Sandboxes</a></h2>
+  <div class="meta">Hugging Face Papers (descoberta)</div>
+  <p>Agentes de IA (sistemas de software autônomos que realizam tarefas complexas) gastam muito tempo trocando estados entre chamadas de modelos de linguagem, conhecidos como LLMs, o que gera gargalos de desempenho. Em testes práticos, o tempo de leitura ou escrita de arquivos em milissegundos contrasta fortemente com o reestabelecimento de máquinas virtuais tradicionais, que levam centenas de milissegundos para carregar.</p><p>Para resolver essa lentidão, o estudo apresenta o Sandswap, uma arquitetura de isolamento desacoplada que utiliza &#34;tinyVMs&#34; (pequenas máquinas virtuais altamente otimizadas, sem disco persistente e com inicialização mínima). O sistema mantém um conjunto pronto dessas máquinas e faz a troca rápida do sistema de arquivos raiz do agente em tempo de execução, usando uma tecnologia de montagem chamada virtio-fs.</p><p>Com essa abordagem, o tempo de resposta em cenários aquecidos cai para menos de um milissegundo, e mesmo em cenários frios o atraso é inferior a dois milissegundos. Uma única tinyVM consegue atingir dezenas de reutilizações por segundo sob tráfego real, reduzindo a sobrecarga do sistema para menos de 0,1% do ciclo total de execução do agente.</p><p>O relatório técnico detalha os mecanismos de engenharia por trás do projeto, incluindo uma pilha de isolamento dividida em quatro camadas distintas. O foco central é eliminar a latência na troca de dados para que os agentes de IA operem de forma contínua e sem esperas desnecessárias.</p>
+  <p class="meta fonte">Fonte: <a href="https://huggingface.co/papers/2612.29884" target="_blank" rel="noopener">Hugging Face Papers (descoberta) — ler o original ↗</a></p>
+  <div class="porque">Como você trabalha com agentes de IA, esta tecnologia elimina os gargalos de infraestrutura que travam a execução rápida de ferramentas em tempo real.</div>
+  <div class="acoes">
+    <button data-acao="quero_mais" title="Tem gancho com o que faço: quero mais conteúdo assim">Quero mais disso</button>
+    <button data-acao="futuro" title="Não aplico hoje, mas é um cenário que preciso acompanhar">Vejo futuro nisso</button>
+    <button data-acao="ja_conhecia" title="Está no meu radar, mas não era novidade">Já conhecia</button>
+    <button data-acao="fora_foco" title="Não encosta no que faço (tema ou pesquisa distante da aplicação)">Distante de mim</button>
+  </div>
+</article>
+
+<article data-url="https://www.jonat.li/writing/share-your-traces" data-tema="agentes de ia" data-fonte="Hacker News (descoberta)">
+  <div class="tag">No seu perfil · de dias anteriores</div>
   <h2><a href="https://www.jonat.li/writing/share-your-traces" target="_blank" rel="noopener">Don&#39;t cancel your subscriptions, open-source your traces</a></h2>
   <div class="meta">Hacker News (descoberta)</div>
   <p>Muitas pessoas ficaram revoltadas com restrições recentes de empresas de IA que bloqueiam o uso de seus modelos para treinar novos sistemas concorrentes.</p><p>Em vez de apenas cancelar assinaturas, a sugestão pragmática é compartilhar publicamente os rastros de uso de agentes de programação.</p><p>Isso ajuda a fechar a lacuna de dados do mundo real entre grandes laboratórios proprietários e o ecossistema de código aberto (software de acesso livre).</p><p>Para apoiar esse objetivo, foi criada uma plataforma chamada commontraces para upload de dados sob licença de domínio público, reduzindo a concentração de poder de inteligência em poucas mãos.</p>
@@ -76,7 +91,7 @@
 </article>
 
 <article data-url="https://commontraces.org/" data-tema="agentes de ia" data-fonte="Hacker News (descoberta)">
-  <div class="tag">No seu perfil</div>
+  <div class="tag">No seu perfil · de dias anteriores</div>
   <h2><a href="https://commontraces.org/" target="_blank" rel="noopener">Upload your agent logs to accelerate open-source LLM research</a></h2>
   <div class="meta">Hacker News (descoberta)</div>
   <p>O projeto commontraces é uma iniciativa colaborativa para coletar e compartilhar registros reais de sessões de agentes de IA focados em código.</p><p>Enquanto grandes empresas mineram dados de seus próprios produtos fechados, a comunidade de código aberto carece desse volume de dados reais de sessão.</p><p>A ferramenta possui recursos integrados de privacidade que removem chaves e detalhes pessoais localmente no dispositivo antes do envio.</p><p>Os usuários podem contribuir de forma totalmente anônima, instalando uma ferramenta de linha de comando (CLI, interface baseada em texto) e escolhendo quais sessões publicar.</p>
@@ -91,7 +106,7 @@
 </article>
 
 <article data-url="https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra" data-tema="agentes de ia" data-fonte="OpenAI News">
-  <div class="tag">No seu perfil</div>
+  <div class="tag">No seu perfil · de dias anteriores</div>
   <h2><a href="https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra" target="_blank" rel="noopener">Hebbia gets the right answer in 40% fewer steps with GPT-6.3</a></h2>
   <div class="meta">OpenAI News</div>
   <p>A startup Hebbia utiliza agentes de IA especializados em fusões e aquisições para analisar documentos financeiros e contratos.</p><p>Com a adoção de um novo modelo de IA (GPT-6.3), a ferramenta conseguiu reduzir em 40% o número de etapas necessárias para chegar a respostas corretas em análises financeiras.</p><p>O sistema consegue aplicar definições de um documento a números de outro, como cruzar termos de um contrato de empréstimo com relatórios de desempenho.</p><p>Isso permite que analistas identifiquem rapidamente riscos contratuais e pontos críticos em acordos complexos com maior precisão.</p>
@@ -106,7 +121,7 @@
 </article>
 
 <article data-url="https://antigravity.google/blog/antigravity-mobile/" data-tema="agentes de ia" data-fonte="Hacker News (descoberta)">
-  <div class="tag">No seu perfil</div>
+  <div class="tag">No seu perfil · de dias anteriores</div>
   <h2><a href="https://antigravity.google/blog/antigravity-mobile/" target="_blank" rel="noopener">Google Antigravity on Android and iOS</a></h2>
   <div class="meta">Hacker News (descoberta)</div>
   <p>O Google lançou um aplicativo móvel para gerenciar agentes de IA remotamente em dispositivos Android e iOS.</p><p>A ferramenta funciona como um painel de controle centralizado para acompanhar o progresso de tarefas automatizadas e guiar agentes em tempo real.</p><p>É possível rodar projetos em ambientes de nuvem sem precisar manter o computador principal ligado.</p><p>O sistema envia notificações push apenas quando o agente precisa de aprovação ou finaliza uma tarefa, permitindo controle contínuo pelo celular.</p>
@@ -121,7 +136,7 @@
 </article>
 
 <article data-url="https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck" data-tema="ia na industria" data-fonte="Hugging Face Blog">
-  <div class="tag">No seu perfil</div>
+  <div class="tag">No seu perfil · de dias anteriores</div>
   <h2><a href="https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck" target="_blank" rel="noopener">From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano</a></h2>
   <div class="meta">Hugging Face Blog</div>
   <p>A NVIDIA integrou suporte a APIs (interfaces de programação de aplicativos) nativas para robôs em sua plataforma de simulação Isaac Sim.</p><p>Desenvolvedores agora podem usar a mesma interface para enviar comandos e ler dados de sensores tanto em robôs simulados quanto físicos.</p><p>O sistema utiliza um hardware compacto de processamento (Jetson Orin Nano) para rodar o agente de IA enquanto a simulação física roda em uma estação de trabalho com placa de vídeo dedicada (GPU).</p>
@@ -136,7 +151,7 @@
 </article>
 
 <article data-url="https://pi.dev/roam" data-tema="agentes de ia" data-fonte="Hacker News (descoberta)">
-  <div class="tag">No seu perfil</div>
+  <div class="tag">No seu perfil · de dias anteriores</div>
   <h2><a href="https://pi.dev/roam" target="_blank" rel="noopener">Pi Roam</a></h2>
   <div class="meta">Hacker News (descoberta)</div>
   <p>O Pi Roam é um espaço compartilhado para criar aplicativos de software com inteligência artificial, chamados de agentes (softwares autônomos que realizam tarefas), funcionando no desktop ou navegador de qualquer dispositivo. Ele permite montar desde um assistente de programação até um jogo para seus filhos ou um calendário compartilhado.</p><p>A ferramenta suporta colaboração multiusuário com controle de acesso por funções (como visualizador ou administrador) e pode rodar localmente ou em servidores conectados à internet, contando com um serviço opcional chamado Radius para facilitar conexões externas.</p>
@@ -151,7 +166,7 @@
 </article>
 
 <article data-url="https://www.anthropic.com/news/piloting-a-speed-limit" data-tema="seguranca de ia" data-fonte="Anthropic News">
-  <div class="tag">No seu perfil</div>
+  <div class="tag">No seu perfil · de dias anteriores</div>
   <h2><a href="https://www.anthropic.com/news/piloting-a-speed-limit" target="_blank" rel="noopener">Piloting a speed limit on AI self-improvement</a></h2>
   <div class="meta">Anthropic News</div>
   <p>A Anthropic testou um limite de velocidade voluntário de 14 dias para o uso de novos modelos de inteligência artificial em pesquisas de capacidade (criar IAs ainda mais avançadas), permitindo o uso apenas em trabalhos de segurança. O objetivo é evitar o ciclo de autoaperfeiçoamento recursivo sem supervisão humana.</p><p>O teste foi bem-sucedido e reduziu drasticamente o uso do modelo em melhorias autônomas de capacidade. A medida busca garantir que humanos tenham tempo hábil para auditar e controlar sistemas complexos antes que eles evoluíssem além da compreensão humana.</p>
@@ -181,7 +196,7 @@
 </article>
 
 <article data-url="https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/" data-tema="seguranca de ia" data-fonte="Hacker News (descoberta)">
-  <div class="tag">No seu perfil</div>
+  <div class="tag">No seu perfil · de dias anteriores</div>
   <h2><a href="https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/" target="_blank" rel="noopener">4k malicious agent skills on skills.sh deliver a Windows infostealer</a></h2>
   <div class="meta">Hacker News (descoberta)</div>
   <p>Pesquisadores descobriram mais de 8.000 habilidades maliciosas em diretórios para agentes de programação, como o skills.sh. Os criminosos manipularam as listas de mais populares para induzir os usuários a instalarem pacotes falsos.</p><p>Essas rotinas maliciosas baixam um malware focado no sistema Windows (infostealer) capaz de roubar senhas de navegadores, dados de carteiras de criptomoedas e sessões de jogos, provando que ecossistemas de agentes automatizados ainda sofrem de graves brechas de segurança de cadeia de suprimentos.</p>
@@ -195,13 +210,13 @@
   </div>
 </article>
 
-<article data-url="https://www.anthropic.com/news/expanding-safeguards-ai-research" data-tema="seguranca de modelos" data-fonte="Anthropic News">
-  <div class="tag">Perto do seu radar · de dias anteriores</div>
-  <h2><a href="https://www.anthropic.com/news/expanding-safeguards-ai-research" target="_blank" rel="noopener">Expandindo salvaguardas em pesquisa de IA</a></h2>
-  <div class="meta">Anthropic News</div>
-  <p>A Anthropic anunciou que vai bloquear pesquisas sobre pré-treinamento — a primeira etapa na construção de Modelos de Linguagem Grande (LLMs, sistemas de inteligência artificial treinados em vastos volumes de texto) — a partir do seu próximo modelo Opus. A empresa também modificou o treinamento de modelos públicos para desacelerar a evolução deles em P&amp;D de IA, garantindo que não superem o Claude Opus 5.5 nessa área, sem bloquear pesquisas em outras frentes como finanças ou detecção de fraudes.</p><p>A decisão visa evitar que o Claude ajude na criação de modelos perigosos ou alimente uma explosão de inteligência incontrolável. A empresa reconhece que a medida será impopular e frustrará clientes, mas defende que limitar o conhecimento do modelo é uma forma necessária de mitigar os riscos de um desenvolvimento acelerado de IA.</p>
-  <p class="meta fonte">Fonte: <a href="https://www.anthropic.com/news/expanding-safeguards-ai-research" target="_blank" rel="noopener">Anthropic News — ler o original ↗</a></p>
-  <div class="porque">Para você que atua com agentes de IA, isso mostra que os próprios desenvolvedores estão limitando o acesso a certas arquiteturas para evitar riscos descontrolados.</div>
+<article data-url="https://openrouter.ai/blog/announcements/verified-zdr/" data-tema="privacidade de dados" data-fonte="Hacker News (descoberta)">
+  <div class="tag">No seu perfil</div>
+  <h2><a href="https://openrouter.ai/blog/announcements/verified-zdr/" target="_blank" rel="noopener">OpenRouter Introduces Verified ZDR</a></h2>
+  <div class="meta">Hacker News (descoberta)</div>
+  <p>O OpenRouter lançou o &#34;Verified ZDR&#34;, um novo nível de garantia de Zero Data Retention (Retenção Zero de Dados) para provedores que atendem a critérios rigorosos de segurança e privacidade. Diferente de acordos contratuais comuns que apenas prometem não guardar dados, o novo programa exige auditorias independentes trimestrais ou avaliações estritas de segurança de fornecedores.</p><p>O problema com promessas simples de ZDR é que o tráfego de dados passa por balanceadores de carga, proxies, motores de inferência e sistemas de monitoramento onde cópias acidentais, logs de acesso ou caches podem reter informações confidenciais involuntariamente. O programa Verified ZDR visa eliminar essas falhas operacionais e garantir que os sistemas realmente cumpram a política de não armazenamento.</p>
+  <p class="meta fonte">Fonte: <a href="https://openrouter.ai/blog/announcements/verified-zdr/" target="_blank" rel="noopener">Hacker News (descoberta) — ler o original ↗</a></p>
+  <div class="porque">É só uma aposta de correlação para o seu perfil profissional atual.</div>
   <div class="acoes">
     <button data-acao="quero_mais" title="Tem gancho com o que faço: quero mais conteúdo assim">Quero mais disso</button>
     <button data-acao="futuro" title="Não aplico hoje, mas é um cenário que preciso acompanhar">Vejo futuro nisso</button>
@@ -247,21 +262,6 @@
   <p>O Google lançou o Gemini 4 Live, um modelo de voz projetado para iniciar conversas em menos de meio segundo e manter raciocínios complexos em segundo plano sem deixar o usuário esperando em silêncio.</p><p>A ferramenta equilibra um modo padrão ultrarrápido para interações simples com níveis de pensamento avançados para tarefas complexas, incluindo recursos de vídeo proativo e tradução simultânea.</p>
   <p class="meta fonte">Fonte: <a href="https://www.deeplearning.ai/the-batch/google-drops-the-awkward-silence/" target="_blank" rel="noopener">The Batch (DeepLearning.AI) — ler o original ↗</a></p>
   <div class="porque">É só uma aposta de correlação sobre interfaces de voz em tempo real aplicadas a assistentes de atendimento.</div>
-  <div class="acoes">
-    <button data-acao="quero_mais" title="Tem gancho com o que faço: quero mais conteúdo assim">Quero mais disso</button>
-    <button data-acao="futuro" title="Não aplico hoje, mas é um cenário que preciso acompanhar">Vejo futuro nisso</button>
-    <button data-acao="ja_conhecia" title="Está no meu radar, mas não era novidade">Já conhecia</button>
-    <button data-acao="fora_foco" title="Não encosta no que faço (tema ou pesquisa distante da aplicação)">Distante de mim</button>
-  </div>
-</article>
-
-<article data-url="https://www.deeplearning.ai/the-batch/recursive-self-improvement-in-practice/" data-tema="modelos abertos" data-fonte="The Batch (DeepLearning.AI)">
-  <div class="tag">No seu perfil · de dias anteriores</div>
-  <h2><a href="https://www.deeplearning.ai/the-batch/recursive-self-improvement-in-practice/" target="_blank" rel="noopener">Recursive Self-Improvement In Practice: MLExpert</a></h2>
-  <div class="meta">The Batch (DeepLearning.AI)</div>
-  <p>Pesquisadores na China desenvolveram o MLExpert, um sistema autônomo treinado por meio de aprendizado por reforço para criar e aprimorar outros modelos de aprendizado de máquina de forma iterativa.</p><p>A abordagem utiliza o desempenho intermediário de alterações em modelos de machine learning como sinais de recompensa, permitindo que agentes computacionais otimizem automaticamente pipelines de dados e algoritmos.</p>
-  <p class="meta fonte">Fonte: <a href="https://www.deeplearning.ai/the-batch/recursive-self-improvement-in-practice/" target="_blank" rel="noopener">The Batch (DeepLearning.AI) — ler o original ↗</a></p>
-  <div class="porque">Se alinha ao seu perfil em agentes de IA, demonstrando como sistemas autônomos podem otimizar fluxos de engenharia sem intervenção humana constante.</div>
   <div class="acoes">
     <button data-acao="quero_mais" title="Tem gancho com o que faço: quero mais conteúdo assim">Quero mais disso</button>
     <button data-acao="futuro" title="Não aplico hoje, mas é um cenário que preciso acompanhar">Vejo futuro nisso</button>

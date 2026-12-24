@@ -34,6 +34,23 @@
     "dia": "2026-12-23"
   },
   {
+    "url": "https://latent.space/p/openai-agentic-modes/",
+    "fonte": "Latent Space",
+    "tema": "agentes de ia",
+    "tipo": "artigo",
+    "categoria": "perfil",
+    "nota": 8.81,
+    "titulo": "OpenAI Best Practices for Persistent Mode, Skydive and Dots",
+    "paragrafos": [
+      "A OpenAI lançou novas ferramentas focadas em flexibilizar fluxos de trabalho de desenvolvimento, destacando-se o modelo GPT-6.3 Astra e seu 'modo persistente' (persistent mode). O modo persistente resolve uma limitação antiga de agentes de IA de código, que antes costumavam desistir de tarefas longas após alguns minutos ou sofriam perda de contexto ao tentar fatiar o trabalho em turnos curtos.",
+      "O modo persistente funciona transformando uma tarefa complexa inteira em um único turno longo e contínuo, permitindo que o agente trabalhe de forma independente por horas ou dias inteiros raciocinando sobre o próprio progresso. Isso elimina soluções paliativas anteriores que geravam perda de dados entre as etapas.",
+      "Vaibhav Srivastav, líder de experiência de desenvolvedor da OpenAI, aponta que essa evolução muda radicalmente a forma como aplicações baseadas em agentes são construídas. Além disso, o ecossistema ganhou produtos voltados a voz e agentes pessoais chamados dots, ampliando o leque de interações automatizadas.",
+      "Para dar suporte a essa infraestrutura de inteligência artificial soberana e recuperação de falhas sem perda de dados concluídos, plataformas como a Union.ai oferecem runtimes (ambientes de execução) especializados em computação na nuvem."
+    ],
+    "por_que_importa": "Útil para agentes de IA que precisam monitorar e gerenciar sistemas de manutenção industrial por horas sem perder o contexto.",
+    "dia": "2026-12-24"
+  },
+  {
     "url": "https://www.jonat.li/writing/share-your-traces",
     "fonte": "Hacker News (descoberta)",
     "tema": "agentes de ia",
@@ -148,21 +165,6 @@
     "dia": "2026-12-22"
   },
   {
-    "url": "https://www.deeplearning.ai/the-batch/astra-costs-less-codes-better/",
-    "fonte": "The Batch (DeepLearning.AI)",
-    "tema": "lancamento de modelos",
-    "tipo": "artigo",
-    "categoria": "adjacente",
-    "nota": 6.91,
-    "titulo": "Astra Costs Less, Codes Better: OpenAI's GPT-6.3 Astra",
-    "paragrafos": [
-      "A OpenAI lançou o GPT-6.3 Astra, um modelo de inteligência artificial multimodal capaz de processar áudio e vídeo diretamente, sem depender de transcrições ou quadros estáticos, além de trabalhar em uma tarefa por horas ou dias em 'modo persistente'.",
-      "O modelo se destacou pelo baixo custo por tarefa, sendo cerca de quatro vezes mais econômico que seus principais concorrentes na plataforma Artificial Analysis, embora mantenha desempenho de ponta em raciocínio."
-    ],
-    "por_que_importa": "Como você trabalha com agentes de IA, custos menores de API e persistência prolongada de tarefas abrem caminho para automações industriais mais complexas e autônomas.",
-    "dia": "2026-12-21"
-  },
-  {
     "url": "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/",
     "fonte": "Hacker News (descoberta)",
     "tema": "seguranca de ia",
@@ -178,6 +180,51 @@
     "dia": "2026-12-22"
   },
   {
+    "url": "https://github.com/erfanzar/inferrex",
+    "fonte": "Hacker News (descoberta)",
+    "tema": "inferencia de modelos",
+    "tipo": "discussao",
+    "categoria": "perfil",
+    "nota": 6.35,
+    "titulo": "Show HN: Inferrax – Rust e Metal 4.1 LLM engine rodando 95B MoE em 23 GiB",
+    "paragrafos": [
+      "O Inferrax é um motor de inferência (execução de modelos já treinados) para LLMs (Large Language Models, ou modelos de linguagem de grande porte) desenvolvido do zero em Rust e Metal 4.1, rodando nativamente em computadores Apple Silicon. Ele permite hospedar grandes modelos do tipo MoE (Mixture of Experts, arquitetura que ativa apenas subconjuntos de parâmetros por vez) de 95 bilhões de parâmetros em apenas cerca de 23 GiB de memória unificada.",
+      "A eficiência ocorre porque o motor lê pesos diretamente do disco por mapeamento de memória (mmap) sem precisar de bibliotecas pesadas como Python ou frameworks tradicionais, carregando apenas os 'especialistas' necessários para cada cálculo e mantendo o restante no armazenamento em vez de estourar a memória RAM."
+    ],
+    "por_que_importa": "É só uma aposta de correlação sem aplicação mecânica direta imediata, mas demonstra otimização extrema de hardware.",
+    "dia": "2026-12-24"
+  },
+  {
+    "url": "https://huggingface.co/papers/2612.15424",
+    "fonte": "Hugging Face Papers (descoberta)",
+    "tema": "agentes de ia",
+    "tipo": "artigo",
+    "categoria": "adjacente",
+    "nota": 6.03,
+    "titulo": "OmniSyntax: Código como Representação Multimodal Unificada para Agentes",
+    "paragrafos": [
+      "O OmniSyntax é um framework que traduz diferentes tipos de dados — como imagens, vídeos, áudios e cenas em 3D — diretamente em programas executáveis de código. Um agente reconstrutor escreve e testa o código para representar a entrada, enquanto um agente resolvedor lê esse código para responder a perguntas ou controlar robôs.",
+      "Esse método elimina a necessidade de treinamentos complexos com codificadores dedicados para cada tipo de mídia. Como resultado, modelos que antes não processavam áudio nativamente conseguem realizar tarefas complexas apenas interpretando o código gerado, melhorando drasticamente a fusão de informações visuais, espaciais e robóticas."
+    ],
+    "por_que_importa": "Interessante para a consultoria de dados e agentes de IA que precisam unificar sensores mecânicos, vídeos e logs em código legível.",
+    "dia": "2026-12-24"
+  },
+  {
+    "url": "https://huggingface.co/papers/2612.37124",
+    "fonte": "Hugging Face Papers (descoberta)",
+    "tema": "recuperacao de informacao",
+    "tipo": "artigo",
+    "categoria": "perfil",
+    "nota": 6.0,
+    "titulo": "MAG: Unificando Busca, Reclassificação e Planejamento por Parâmetros Compartilhados",
+    "paragrafos": [
+      "Sistemas avançados de RAG (Retrieval-Augmented Generation, técnica que busca dados externos para enriquecer a resposta da IA) costumam usar modelos separados para buscar, filtrar e planejar. O MAG propõe usar o mesmo conjunto de pesos (parâmetros do modelo) dividindo o esforço computacional em camadas.",
+      "O sistema usa as camadas iniciais rasas para buscas rápidas e filtros eficientes de documentos, e ativa todas as camadas profundas apenas para as análises mais complexas. Isso reduz o tempo de processamento e cortes de memória em GPUs sem perda significativa de precisão na recuperação de dados."
+    ],
+    "por_que_importa": "Útil para consultoria de dados que precisa cruzar grandes volumes de manuais técnicos e especificações de engenharia de forma rápida.",
+    "dia": "2026-12-24"
+  },
+  {
     "url": "https://openrouter.ai/blog/announcements/verified-zdr/",
     "fonte": "Hacker News (descoberta)",
     "tema": "privacidade de dados",
@@ -191,50 +238,5 @@
     ],
     "por_que_importa": "É só uma aposta de correlação para o seu perfil profissional atual.",
     "dia": "2026-12-23"
-  },
-  {
-    "url": "https://sebastianraschka.com/blog/2026/mistral-5-architecture-notes.html",
-    "fonte": "Hacker News (descoberta)",
-    "tema": "lancamento de modelos",
-    "tipo": "discussao",
-    "categoria": "perfil",
-    "nota": 5.4,
-    "titulo": "Mistral 5 Architecture Notes",
-    "paragrafos": [
-      "A Mistral lançou a família Mistral 5 com os modelos Flash e Nano, desenvolvidos em parceria com a NVIDIA na plataforma DSX AI Factory. Os modelos utilizam uma arquitetura híbrida que combina blocos de atenção tradicionais com atenção linear e métodos esparsos para otimizar o uso de parâmetros.",
-      "Com centenas de bilhões de parâmetros totais, mas apenas uma pequena fração ativa por token gerado, a nova arquitetura busca alta eficiência de processamento e memória."
-    ],
-    "por_que_importa": "É só uma aposta de correlação sobre tendências de hardware e arquiteturas de modelos densos e esparsos.",
-    "dia": "2026-12-21"
-  },
-  {
-    "url": "https://www.deeplearning.ai/the-batch/local-models-shrinking-footprint/",
-    "fonte": "The Batch (DeepLearning.AI)",
-    "tema": "modelos abertos",
-    "tipo": "artigo",
-    "categoria": "perfil",
-    "nota": 5.19,
-    "titulo": "Local Models’ Shrinking Footprint: Alibaba's Qwen4-32B-A3B",
-    "paragrafos": [
-      "A Alibaba lançou o Qwen4-35B-A3B, um modelo de pesos abertos que desloca parte de sua tabela de consulta (lookup table) para o disco rígido de estado sólido (SSD), permitindo que rode em computadores pessoais comuns.",
-      "A estratégia de descarregar dados para o armazenamento local reduz drasticamente os requisitos de memória RAM ou VRAM da placa de vídeo, facilitando a execução de IA avançada localmente."
-    ],
-    "por_que_importa": "Isso importa diretamente para consultoria de dados e computação de borda, permitindo rodar modelos robustos de IA direto no chão de fábrica sem depender de servidores em nuvem.",
-    "dia": "2026-12-21"
-  },
-  {
-    "url": "https://www.deeplearning.ai/the-batch/google-drops-the-awkward-silence/",
-    "fonte": "The Batch (DeepLearning.AI)",
-    "tema": "lancamento de modelos",
-    "tipo": "artigo",
-    "categoria": "adjacente",
-    "nota": 5.05,
-    "titulo": "Google Drops the Awkward Silence: Gemini Live 4",
-    "paragrafos": [
-      "O Google lançou o Gemini 4 Live, um modelo de voz projetado para iniciar conversas em menos de meio segundo e manter raciocínios complexos em segundo plano sem deixar o usuário esperando em silêncio.",
-      "A ferramenta equilibra um modo padrão ultrarrápido para interações simples com níveis de pensamento avançados para tarefas complexas, incluindo recursos de vídeo proativo e tradução simultânea."
-    ],
-    "por_que_importa": "É só uma aposta de correlação sobre interfaces de voz em tempo real aplicadas a assistentes de atendimento.",
-    "dia": "2026-12-21"
   }
 ]

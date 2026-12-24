@@ -41,7 +41,7 @@
     <nav><a href="index.html">Hoje</a><a href="config.html">Configurar</a></nav>
   </header>
   
-<p class="meta">Atualizado em 23/12/2026 01:26 · 15 itens · reaja a um item para dispensá-lo e ensinar o radar; sem reação, ele fica até perder a vaga para itens melhores.</p>
+<p class="meta">Atualizado em 24/12/2026 01:31 · 15 itens · reaja a um item para dispensá-lo e ensinar o radar; sem reação, ele fica até perder a vaga para itens melhores.</p>
 
 
 
@@ -61,12 +61,27 @@
 </article>
 
 <article data-url="https://huggingface.co/papers/2612.29884" data-tema="agentes de ia" data-fonte="Hugging Face Papers (descoberta)">
-  <div class="tag">No seu perfil</div>
+  <div class="tag">No seu perfil · de dias anteriores</div>
   <h2><a href="https://huggingface.co/papers/2612.29884" target="_blank" rel="noopener">Sandswap: Compute-Disk Decoupled tinyVM Pooling for Millisecond AI Agent Sandboxes</a></h2>
   <div class="meta">Hugging Face Papers (descoberta)</div>
   <p>Agentes de IA (sistemas de software autônomos que realizam tarefas complexas) gastam muito tempo trocando estados entre chamadas de modelos de linguagem, conhecidos como LLMs, o que gera gargalos de desempenho. Em testes práticos, o tempo de leitura ou escrita de arquivos em milissegundos contrasta fortemente com o reestabelecimento de máquinas virtuais tradicionais, que levam centenas de milissegundos para carregar.</p><p>Para resolver essa lentidão, o estudo apresenta o Sandswap, uma arquitetura de isolamento desacoplada que utiliza &#34;tinyVMs&#34; (pequenas máquinas virtuais altamente otimizadas, sem disco persistente e com inicialização mínima). O sistema mantém um conjunto pronto dessas máquinas e faz a troca rápida do sistema de arquivos raiz do agente em tempo de execução, usando uma tecnologia de montagem chamada virtio-fs.</p><p>Com essa abordagem, o tempo de resposta em cenários aquecidos cai para menos de um milissegundo, e mesmo em cenários frios o atraso é inferior a dois milissegundos. Uma única tinyVM consegue atingir dezenas de reutilizações por segundo sob tráfego real, reduzindo a sobrecarga do sistema para menos de 0,1% do ciclo total de execução do agente.</p><p>O relatório técnico detalha os mecanismos de engenharia por trás do projeto, incluindo uma pilha de isolamento dividida em quatro camadas distintas. O foco central é eliminar a latência na troca de dados para que os agentes de IA operem de forma contínua e sem esperas desnecessárias.</p>
   <p class="meta fonte">Fonte: <a href="https://huggingface.co/papers/2612.29884" target="_blank" rel="noopener">Hugging Face Papers (descoberta) — ler o original ↗</a></p>
   <div class="porque">Como você trabalha com agentes de IA, esta tecnologia elimina os gargalos de infraestrutura que travam a execução rápida de ferramentas em tempo real.</div>
+  <div class="acoes">
+    <button data-acao="quero_mais" title="Tem gancho com o que faço: quero mais conteúdo assim">Quero mais disso</button>
+    <button data-acao="futuro" title="Não aplico hoje, mas é um cenário que preciso acompanhar">Vejo futuro nisso</button>
+    <button data-acao="ja_conhecia" title="Está no meu radar, mas não era novidade">Já conhecia</button>
+    <button data-acao="fora_foco" title="Não encosta no que faço (tema ou pesquisa distante da aplicação)">Distante de mim</button>
+  </div>
+</article>
+
+<article data-url="https://latent.space/p/openai-agentic-modes/" data-tema="agentes de ia" data-fonte="Latent Space">
+  <div class="tag">No seu perfil</div>
+  <h2><a href="https://latent.space/p/openai-agentic-modes/" target="_blank" rel="noopener">OpenAI Best Practices for Persistent Mode, Skydive and Dots</a></h2>
+  <div class="meta">Latent Space</div>
+  <p>A OpenAI lançou novas ferramentas focadas em flexibilizar fluxos de trabalho de desenvolvimento, destacando-se o modelo GPT-6.3 Astra e seu &#39;modo persistente&#39; (persistent mode). O modo persistente resolve uma limitação antiga de agentes de IA de código, que antes costumavam desistir de tarefas longas após alguns minutos ou sofriam perda de contexto ao tentar fatiar o trabalho em turnos curtos.</p><p>O modo persistente funciona transformando uma tarefa complexa inteira em um único turno longo e contínuo, permitindo que o agente trabalhe de forma independente por horas ou dias inteiros raciocinando sobre o próprio progresso. Isso elimina soluções paliativas anteriores que geravam perda de dados entre as etapas.</p><p>Vaibhav Srivastav, líder de experiência de desenvolvedor da OpenAI, aponta que essa evolução muda radicalmente a forma como aplicações baseadas em agentes são construídas. Além disso, o ecossistema ganhou produtos voltados a voz e agentes pessoais chamados dots, ampliando o leque de interações automatizadas.</p><p>Para dar suporte a essa infraestrutura de inteligência artificial soberana e recuperação de falhas sem perda de dados concluídos, plataformas como a Union.ai oferecem runtimes (ambientes de execução) especializados em computação na nuvem.</p>
+  <p class="meta fonte">Fonte: <a href="https://latent.space/p/openai-agentic-modes/" target="_blank" rel="noopener">Latent Space — ler o original ↗</a></p>
+  <div class="porque">Útil para agentes de IA que precisam monitorar e gerenciar sistemas de manutenção industrial por horas sem perder o contexto.</div>
   <div class="acoes">
     <button data-acao="quero_mais" title="Tem gancho com o que faço: quero mais conteúdo assim">Quero mais disso</button>
     <button data-acao="futuro" title="Não aplico hoje, mas é um cenário que preciso acompanhar">Vejo futuro nisso</button>
@@ -180,21 +195,6 @@
   </div>
 </article>
 
-<article data-url="https://www.deeplearning.ai/the-batch/astra-costs-less-codes-better/" data-tema="lancamento de modelos" data-fonte="The Batch (DeepLearning.AI)">
-  <div class="tag">Perto do seu radar · de dias anteriores</div>
-  <h2><a href="https://www.deeplearning.ai/the-batch/astra-costs-less-codes-better/" target="_blank" rel="noopener">Astra Costs Less, Codes Better: OpenAI&#39;s GPT-6.3 Astra</a></h2>
-  <div class="meta">The Batch (DeepLearning.AI)</div>
-  <p>A OpenAI lançou o GPT-6.3 Astra, um modelo de inteligência artificial multimodal capaz de processar áudio e vídeo diretamente, sem depender de transcrições ou quadros estáticos, além de trabalhar em uma tarefa por horas ou dias em &#39;modo persistente&#39;.</p><p>O modelo se destacou pelo baixo custo por tarefa, sendo cerca de quatro vezes mais econômico que seus principais concorrentes na plataforma Artificial Analysis, embora mantenha desempenho de ponta em raciocínio.</p>
-  <p class="meta fonte">Fonte: <a href="https://www.deeplearning.ai/the-batch/astra-costs-less-codes-better/" target="_blank" rel="noopener">The Batch (DeepLearning.AI) — ler o original ↗</a></p>
-  <div class="porque">Como você trabalha com agentes de IA, custos menores de API e persistência prolongada de tarefas abrem caminho para automações industriais mais complexas e autônomas.</div>
-  <div class="acoes">
-    <button data-acao="quero_mais" title="Tem gancho com o que faço: quero mais conteúdo assim">Quero mais disso</button>
-    <button data-acao="futuro" title="Não aplico hoje, mas é um cenário que preciso acompanhar">Vejo futuro nisso</button>
-    <button data-acao="ja_conhecia" title="Está no meu radar, mas não era novidade">Já conhecia</button>
-    <button data-acao="fora_foco" title="Não encosta no que faço (tema ou pesquisa distante da aplicação)">Distante de mim</button>
-  </div>
-</article>
-
 <article data-url="https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/" data-tema="seguranca de ia" data-fonte="Hacker News (descoberta)">
   <div class="tag">No seu perfil · de dias anteriores</div>
   <h2><a href="https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/" target="_blank" rel="noopener">4k malicious agent skills on skills.sh deliver a Windows infostealer</a></h2>
@@ -210,58 +210,58 @@
   </div>
 </article>
 
-<article data-url="https://openrouter.ai/blog/announcements/verified-zdr/" data-tema="privacidade de dados" data-fonte="Hacker News (descoberta)">
+<article data-url="https://github.com/erfanzar/inferrex" data-tema="inferencia de modelos" data-fonte="Hacker News (descoberta)">
   <div class="tag">No seu perfil</div>
+  <h2><a href="https://github.com/erfanzar/inferrex" target="_blank" rel="noopener">Show HN: Inferrax – Rust e Metal 4.1 LLM engine rodando 95B MoE em 23 GiB</a></h2>
+  <div class="meta">Hacker News (descoberta)</div>
+  <p>O Inferrax é um motor de inferência (execução de modelos já treinados) para LLMs (Large Language Models, ou modelos de linguagem de grande porte) desenvolvido do zero em Rust e Metal 4.1, rodando nativamente em computadores Apple Silicon. Ele permite hospedar grandes modelos do tipo MoE (Mixture of Experts, arquitetura que ativa apenas subconjuntos de parâmetros por vez) de 95 bilhões de parâmetros em apenas cerca de 23 GiB de memória unificada.</p><p>A eficiência ocorre porque o motor lê pesos diretamente do disco por mapeamento de memória (mmap) sem precisar de bibliotecas pesadas como Python ou frameworks tradicionais, carregando apenas os &#39;especialistas&#39; necessários para cada cálculo e mantendo o restante no armazenamento em vez de estourar a memória RAM.</p>
+  <p class="meta fonte">Fonte: <a href="https://github.com/erfanzar/inferrex" target="_blank" rel="noopener">Hacker News (descoberta) — ler o original ↗</a></p>
+  <div class="porque">É só uma aposta de correlação sem aplicação mecânica direta imediata, mas demonstra otimização extrema de hardware.</div>
+  <div class="acoes">
+    <button data-acao="quero_mais" title="Tem gancho com o que faço: quero mais conteúdo assim">Quero mais disso</button>
+    <button data-acao="futuro" title="Não aplico hoje, mas é um cenário que preciso acompanhar">Vejo futuro nisso</button>
+    <button data-acao="ja_conhecia" title="Está no meu radar, mas não era novidade">Já conhecia</button>
+    <button data-acao="fora_foco" title="Não encosta no que faço (tema ou pesquisa distante da aplicação)">Distante de mim</button>
+  </div>
+</article>
+
+<article data-url="https://huggingface.co/papers/2612.15424" data-tema="agentes de ia" data-fonte="Hugging Face Papers (descoberta)">
+  <div class="tag">Perto do seu radar</div>
+  <h2><a href="https://huggingface.co/papers/2612.15424" target="_blank" rel="noopener">OmniSyntax: Código como Representação Multimodal Unificada para Agentes</a></h2>
+  <div class="meta">Hugging Face Papers (descoberta)</div>
+  <p>O OmniSyntax é um framework que traduz diferentes tipos de dados — como imagens, vídeos, áudios e cenas em 3D — diretamente em programas executáveis de código. Um agente reconstrutor escreve e testa o código para representar a entrada, enquanto um agente resolvedor lê esse código para responder a perguntas ou controlar robôs.</p><p>Esse método elimina a necessidade de treinamentos complexos com codificadores dedicados para cada tipo de mídia. Como resultado, modelos que antes não processavam áudio nativamente conseguem realizar tarefas complexas apenas interpretando o código gerado, melhorando drasticamente a fusão de informações visuais, espaciais e robóticas.</p>
+  <p class="meta fonte">Fonte: <a href="https://huggingface.co/papers/2612.15424" target="_blank" rel="noopener">Hugging Face Papers (descoberta) — ler o original ↗</a></p>
+  <div class="porque">Interessante para a consultoria de dados e agentes de IA que precisam unificar sensores mecânicos, vídeos e logs em código legível.</div>
+  <div class="acoes">
+    <button data-acao="quero_mais" title="Tem gancho com o que faço: quero mais conteúdo assim">Quero mais disso</button>
+    <button data-acao="futuro" title="Não aplico hoje, mas é um cenário que preciso acompanhar">Vejo futuro nisso</button>
+    <button data-acao="ja_conhecia" title="Está no meu radar, mas não era novidade">Já conhecia</button>
+    <button data-acao="fora_foco" title="Não encosta no que faço (tema ou pesquisa distante da aplicação)">Distante de mim</button>
+  </div>
+</article>
+
+<article data-url="https://huggingface.co/papers/2612.37124" data-tema="recuperacao de informacao" data-fonte="Hugging Face Papers (descoberta)">
+  <div class="tag">No seu perfil</div>
+  <h2><a href="https://huggingface.co/papers/2612.37124" target="_blank" rel="noopener">MAG: Unificando Busca, Reclassificação e Planejamento por Parâmetros Compartilhados</a></h2>
+  <div class="meta">Hugging Face Papers (descoberta)</div>
+  <p>Sistemas avançados de RAG (Retrieval-Augmented Generation, técnica que busca dados externos para enriquecer a resposta da IA) costumam usar modelos separados para buscar, filtrar e planejar. O MAG propõe usar o mesmo conjunto de pesos (parâmetros do modelo) dividindo o esforço computacional em camadas.</p><p>O sistema usa as camadas iniciais rasas para buscas rápidas e filtros eficientes de documentos, e ativa todas as camadas profundas apenas para as análises mais complexas. Isso reduz o tempo de processamento e cortes de memória em GPUs sem perda significativa de precisão na recuperação de dados.</p>
+  <p class="meta fonte">Fonte: <a href="https://huggingface.co/papers/2612.37124" target="_blank" rel="noopener">Hugging Face Papers (descoberta) — ler o original ↗</a></p>
+  <div class="porque">Útil para consultoria de dados que precisa cruzar grandes volumes de manuais técnicos e especificações de engenharia de forma rápida.</div>
+  <div class="acoes">
+    <button data-acao="quero_mais" title="Tem gancho com o que faço: quero mais conteúdo assim">Quero mais disso</button>
+    <button data-acao="futuro" title="Não aplico hoje, mas é um cenário que preciso acompanhar">Vejo futuro nisso</button>
+    <button data-acao="ja_conhecia" title="Está no meu radar, mas não era novidade">Já conhecia</button>
+    <button data-acao="fora_foco" title="Não encosta no que faço (tema ou pesquisa distante da aplicação)">Distante de mim</button>
+  </div>
+</article>
+
+<article data-url="https://openrouter.ai/blog/announcements/verified-zdr/" data-tema="privacidade de dados" data-fonte="Hacker News (descoberta)">
+  <div class="tag">No seu perfil · de dias anteriores</div>
   <h2><a href="https://openrouter.ai/blog/announcements/verified-zdr/" target="_blank" rel="noopener">OpenRouter Introduces Verified ZDR</a></h2>
   <div class="meta">Hacker News (descoberta)</div>
   <p>O OpenRouter lançou o &#34;Verified ZDR&#34;, um novo nível de garantia de Zero Data Retention (Retenção Zero de Dados) para provedores que atendem a critérios rigorosos de segurança e privacidade. Diferente de acordos contratuais comuns que apenas prometem não guardar dados, o novo programa exige auditorias independentes trimestrais ou avaliações estritas de segurança de fornecedores.</p><p>O problema com promessas simples de ZDR é que o tráfego de dados passa por balanceadores de carga, proxies, motores de inferência e sistemas de monitoramento onde cópias acidentais, logs de acesso ou caches podem reter informações confidenciais involuntariamente. O programa Verified ZDR visa eliminar essas falhas operacionais e garantir que os sistemas realmente cumpram a política de não armazenamento.</p>
   <p class="meta fonte">Fonte: <a href="https://openrouter.ai/blog/announcements/verified-zdr/" target="_blank" rel="noopener">Hacker News (descoberta) — ler o original ↗</a></p>
   <div class="porque">É só uma aposta de correlação para o seu perfil profissional atual.</div>
-  <div class="acoes">
-    <button data-acao="quero_mais" title="Tem gancho com o que faço: quero mais conteúdo assim">Quero mais disso</button>
-    <button data-acao="futuro" title="Não aplico hoje, mas é um cenário que preciso acompanhar">Vejo futuro nisso</button>
-    <button data-acao="ja_conhecia" title="Está no meu radar, mas não era novidade">Já conhecia</button>
-    <button data-acao="fora_foco" title="Não encosta no que faço (tema ou pesquisa distante da aplicação)">Distante de mim</button>
-  </div>
-</article>
-
-<article data-url="https://sebastianraschka.com/blog/2026/mistral-5-architecture-notes.html" data-tema="lancamento de modelos" data-fonte="Hacker News (descoberta)">
-  <div class="tag">No seu perfil · de dias anteriores</div>
-  <h2><a href="https://sebastianraschka.com/blog/2026/mistral-5-architecture-notes.html" target="_blank" rel="noopener">Mistral 5 Architecture Notes</a></h2>
-  <div class="meta">Hacker News (descoberta)</div>
-  <p>A Mistral lançou a família Mistral 5 com os modelos Flash e Nano, desenvolvidos em parceria com a NVIDIA na plataforma DSX AI Factory. Os modelos utilizam uma arquitetura híbrida que combina blocos de atenção tradicionais com atenção linear e métodos esparsos para otimizar o uso de parâmetros.</p><p>Com centenas de bilhões de parâmetros totais, mas apenas uma pequena fração ativa por token gerado, a nova arquitetura busca alta eficiência de processamento e memória.</p>
-  <p class="meta fonte">Fonte: <a href="https://sebastianraschka.com/blog/2026/mistral-5-architecture-notes.html" target="_blank" rel="noopener">Hacker News (descoberta) — ler o original ↗</a></p>
-  <div class="porque">É só uma aposta de correlação sobre tendências de hardware e arquiteturas de modelos densos e esparsos.</div>
-  <div class="acoes">
-    <button data-acao="quero_mais" title="Tem gancho com o que faço: quero mais conteúdo assim">Quero mais disso</button>
-    <button data-acao="futuro" title="Não aplico hoje, mas é um cenário que preciso acompanhar">Vejo futuro nisso</button>
-    <button data-acao="ja_conhecia" title="Está no meu radar, mas não era novidade">Já conhecia</button>
-    <button data-acao="fora_foco" title="Não encosta no que faço (tema ou pesquisa distante da aplicação)">Distante de mim</button>
-  </div>
-</article>
-
-<article data-url="https://www.deeplearning.ai/the-batch/local-models-shrinking-footprint/" data-tema="modelos abertos" data-fonte="The Batch (DeepLearning.AI)">
-  <div class="tag">No seu perfil · de dias anteriores</div>
-  <h2><a href="https://www.deeplearning.ai/the-batch/local-models-shrinking-footprint/" target="_blank" rel="noopener">Local Models’ Shrinking Footprint: Alibaba&#39;s Qwen4-32B-A3B</a></h2>
-  <div class="meta">The Batch (DeepLearning.AI)</div>
-  <p>A Alibaba lançou o Qwen4-35B-A3B, um modelo de pesos abertos que desloca parte de sua tabela de consulta (lookup table) para o disco rígido de estado sólido (SSD), permitindo que rode em computadores pessoais comuns.</p><p>A estratégia de descarregar dados para o armazenamento local reduz drasticamente os requisitos de memória RAM ou VRAM da placa de vídeo, facilitando a execução de IA avançada localmente.</p>
-  <p class="meta fonte">Fonte: <a href="https://www.deeplearning.ai/the-batch/local-models-shrinking-footprint/" target="_blank" rel="noopener">The Batch (DeepLearning.AI) — ler o original ↗</a></p>
-  <div class="porque">Isso importa diretamente para consultoria de dados e computação de borda, permitindo rodar modelos robustos de IA direto no chão de fábrica sem depender de servidores em nuvem.</div>
-  <div class="acoes">
-    <button data-acao="quero_mais" title="Tem gancho com o que faço: quero mais conteúdo assim">Quero mais disso</button>
-    <button data-acao="futuro" title="Não aplico hoje, mas é um cenário que preciso acompanhar">Vejo futuro nisso</button>
-    <button data-acao="ja_conhecia" title="Está no meu radar, mas não era novidade">Já conhecia</button>
-    <button data-acao="fora_foco" title="Não encosta no que faço (tema ou pesquisa distante da aplicação)">Distante de mim</button>
-  </div>
-</article>
-
-<article data-url="https://www.deeplearning.ai/the-batch/google-drops-the-awkward-silence/" data-tema="lancamento de modelos" data-fonte="The Batch (DeepLearning.AI)">
-  <div class="tag">Perto do seu radar · de dias anteriores</div>
-  <h2><a href="https://www.deeplearning.ai/the-batch/google-drops-the-awkward-silence/" target="_blank" rel="noopener">Google Drops the Awkward Silence: Gemini Live 4</a></h2>
-  <div class="meta">The Batch (DeepLearning.AI)</div>
-  <p>O Google lançou o Gemini 4 Live, um modelo de voz projetado para iniciar conversas em menos de meio segundo e manter raciocínios complexos em segundo plano sem deixar o usuário esperando em silêncio.</p><p>A ferramenta equilibra um modo padrão ultrarrápido para interações simples com níveis de pensamento avançados para tarefas complexas, incluindo recursos de vídeo proativo e tradução simultânea.</p>
-  <p class="meta fonte">Fonte: <a href="https://www.deeplearning.ai/the-batch/google-drops-the-awkward-silence/" target="_blank" rel="noopener">The Batch (DeepLearning.AI) — ler o original ↗</a></p>
-  <div class="porque">É só uma aposta de correlação sobre interfaces de voz em tempo real aplicadas a assistentes de atendimento.</div>
   <div class="acoes">
     <button data-acao="quero_mais" title="Tem gancho com o que faço: quero mais conteúdo assim">Quero mais disso</button>
     <button data-acao="futuro" title="Não aplico hoje, mas é um cenário que preciso acompanhar">Vejo futuro nisso</button>

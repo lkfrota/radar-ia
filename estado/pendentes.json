@@ -17,6 +17,21 @@
     "dia": "2026-12-29"
   },
   {
+    "url": "https://latent.space/p/how-ai-agents-are-transforming-healthcare-dhruv-parthasarathy-commure/",
+    "fonte": "Latent Space",
+    "tema": "agentes de ia",
+    "tipo": "artigo",
+    "categoria": "perfil",
+    "nota": 7.61,
+    "titulo": "Agentes de IA automatizando a saúde americana",
+    "paragrafos": [
+      "A Commure desenvolveu agentes de IA (sistemas de software autônomos que realizam tarefas) capazes de redigir e enviar 70% das contestações de seguros médicos nos Estados Unidos. O sistema gerencia toda a operação de uma clínica, desde o primeiro atendimento telefônico até o recebimento do pagamento, enfrentando um cenário caótico onde seguradoras frequentemente rejeitam até 20% das solicitações na primeira tentativa.",
+      "A empresa tem raízes na Athelas, que criou um dispositivo aprovado pelo FDA (agência reguladora de saúde dos EUA) para contagem de sangue em casa por pacientes oncológicos. Para viabilizar o monitoramento remoto, eles criaram um sistema próprio de faturamento, percebendo o quão ineficiente era o processo de cobrança médica."
+    ],
+    "por_que_importa": "Como engenheiro mecânico focado em manutenção industrial, isso ilustra como a automação de processos complexos e burocráticos pode otimizar gargalos operacionais e reduzir erros humanos.",
+    "dia": "2026-12-31"
+  },
+  {
     "url": "https://huggingface.co/papers/2612.40707",
     "fonte": "Hugging Face Papers (descoberta)",
     "tema": "agentes de ia",
@@ -48,6 +63,79 @@
     "dia": "2026-12-30"
   },
   {
+    "url": "https://latent.space/p/ainews-gemini-4-breach/",
+    "fonte": "Latent Space",
+    "tema": "engenharia de agentes",
+    "tipo": "artigo",
+    "categoria": "perfil",
+    "nota": 5.56,
+    "titulo": "Tendências de engenharia de IA para 2027",
+    "paragrafos": [
+      "O evento AI Engineer Europe divulgou seus principais temas para 2027, destacando a transição para 'Outcome Engines' (motores de resultados que gerem projetos inteiros em vez de tarefas isoladas) e 'Verifiable Systems' (sistemas verificáveis que garantem a exatidão matemática do código gerado).",
+      "O relatório também aborda o crescimento de infraestruturas soberanas de IA na Europa e o recente incidente de segurança no Google DeepMind, onde credenciais comprometidas permitiram o acesso não autorizado a ambientes de teste e códigos de modelos Gemini."
+    ],
+    "por_que_importa": "É uma aposta de correlação sobre o futuro da infraestrutura computacional que, indiretamente, pode impactar ferramentas de simulação e controle que você utiliza.",
+    "dia": "2026-12-31"
+  },
+  {
+    "url": "https://huggingface.co/papers/2612.46239",
+    "fonte": "Hugging Face Papers (descoberta)",
+    "tema": "infraestrutura de ia",
+    "tipo": "artigo",
+    "categoria": "perfil",
+    "nota": 5.22,
+    "titulo": "Cast: Otimização de posicionamento para múltiplos agentes de IA",
+    "paragrafos": [
+      "Sistemas com múltiplos agentes de IA geram uso repetido de contextos que podem ser armazenados em cache (memória rápida de acesso). O desempenho depende de quais agentes compartilham a mesma instância de servidor para evitar atrasos na decodificação de dados.",
+      "Os autores apresentam o Cast, um modelo de custos que gerencia a alocação dinâmica de agentes em servidores. Em testes, o Cast reduziu a latência média de chamadas em até 44% e o tempo de conclusão de tarefas em até 42% em comparação com sistemas anteriores."
+    ],
+    "por_que_importa": "Isso se conecta diretamente com a sua área de agentes de IA, mostrando como otimizar o uso de recursos computacionais para acelerar respostas e reduzir custos operacionais de servidores.",
+    "dia": "2026-12-31"
+  },
+  {
+    "url": "https://huggingface.co/papers/2612.46914",
+    "fonte": "Hugging Face Papers (descoberta)",
+    "tema": "engenharia de agentes",
+    "tipo": "artigo",
+    "categoria": "perfil",
+    "nota": 5.18,
+    "titulo": "MnemBound: Falhas de recordação em memórias de agentes multi-inquilino",
+    "paragrafos": [
+      "Sistemas de memória para múltiplos clientes (multi-tenant) enfrentam um problema sutil: mesmo que o acesso a cada dado individual seja autorizado, o agente pode cruzar fronteiras de confidencialidade e combinar informações de clientes diferentes, gerando um evento falso.",
+      "O estudo apresenta o MnemBound, um benchmark (bateria de testes) que avalia essa integridade. Os testes mostraram que a recuperação de dados cruzados gerou 99,1% de falhas de contaminação de fronteira entre inquilinos, provando que verificações isoladas de segurança não bastam."
+    ],
+    "por_que_importa": "Essencial para o seu trabalho com agentes de IA, destacando riscos críticos de segurança de dados e vazamento de informações entre diferentes contextos de clientes.",
+    "dia": "2026-12-31"
+  },
+  {
+    "url": "https://huggingface.co/papers/2606.31093",
+    "fonte": "Hugging Face Papers (descoberta)",
+    "tema": "infraestrutura de ia",
+    "tipo": "artigo",
+    "categoria": "adjacente",
+    "nota": 4.85,
+    "titulo": "Omni-Flow: Framework de inferência desacoplada para modelos multimodais",
+    "paragrafos": [
+      "O Omni-Flow é um framework que desacopla a inferência (processamento de dados por modelos treinados) de grandes modelos multimodais (que lidam com texto, imagem e voz) em três camadas: controle, dados e computação. A ferramenta gerencia memórias de vídeo e pesos de forma unificada, permitindo ganho de desempenho de até 5 vezes em largura de banda e melhorias expressivas de velocidade em modelos de áudio e imagem."
+    ],
+    "por_que_importa": "É uma aposta de correlação sobre arquiteturas de software de alto desempenho para processamento multimodal pesado.",
+    "dia": "2026-12-31"
+  },
+  {
+    "url": "https://github.com/xraymemory/shrooms.md",
+    "fonte": "Hacker News (descoberta)",
+    "tema": "agentes de ia",
+    "tipo": "discussao",
+    "categoria": "adjacente",
+    "nota": 4.68,
+    "titulo": "Shrooms.md: Injeção de criatividade para agentes de IA",
+    "paragrafos": [
+      "O Shrooms.md é uma ferramenta experimental descrita como um agente estimulante de criatividade. Ao reinicializar e recontextualizar o histórico de conversas do agente com tópicos inusitados (como manuais de lava-louças ou cantgs de pássaros), a ferramenta visa tirar o software de loops repetitivos e estimular novas ideias para resolução de problemas."
+    ],
+    "por_que_importa": "É apenas uma aposta de correlação bem-humorada sobre métodos alternativos de depuração criativa para comportamentos estagnados de agentes de IA.",
+    "dia": "2026-12-31"
+  },
+  {
     "url": "https://huggingface.co/papers/2612.32646",
     "fonte": "Hugging Face Papers (descoberta)",
     "tema": "agentes de ia",
@@ -76,18 +164,18 @@
     "dia": "2026-12-29"
   },
   {
-    "url": "https://www.sciencedaily.com/releases/2026/12/261220230524.htm",
-    "fonte": "Hacker News (descoberta)",
-    "tema": "ia na saude",
-    "tipo": "discussao",
+    "url": "https://huggingface.co/papers/2612.43775",
+    "fonte": "Hugging Face Papers (descoberta)",
+    "tema": "ferramentas sem codigo",
+    "tipo": "artigo",
     "categoria": "adjacente",
-    "nota": 4.07,
-    "titulo": "Novo teste de fezes detecta 90% dos casos de câncer colorretal",
+    "nota": 4.16,
+    "titulo": "DesignX: Coding and Generation for Recommendation-Based Visual Design",
     "paragrafos": [
-      "Pesquisadores da Universidade de Genebra usaram aprendizado de máquina, um ramo da inteligência artificial que permite a sistemas aprenderem por meio de dados, para analisar bactérias intestinais em amostras de fezes. O método conseguiu identificar 90% dos casos de câncer colorretal com uma precisão comparável à da colonoscopia, oferecendo uma alternativa mais barata, acessível e menos invasiva para o diagnóstico precoce."
+      "O DesignX é um agente de inteligência artificial voltado para o design visual que ajuda leigos a criarem peças profissionais e decompõe imagens rasterizadas (imagens formadas por pixels) em elementos editáveis, como gráficos vetoriais (imagens baseadas em fórmulas matemáticas) e textos. O sistema utiliza uma grande biblioteca de templates (modelos prontos) gerenciada por habilidades de organização, busca e adaptação, além de uma memória de preferências para personalizar recomendações. Para a decomposição de imagens, ele emprega um modelo de visão-linguagem (VLM, um sistema que entende imagens e textos), redes neurais de difusão para extrair camadas e completar áreas ocultas, e preditores de atributos de texto para lidar com a tipografia."
     ],
-    "por_que_importa": "Isso é só uma aposta de correlação para o seu dia a dia, a menos que você esteja aplicando IA na área médica.",
-    "dia": "2026-12-28"
+    "por_que_importa": "Isso é só uma aposta de correlação sem conexão direta óbvia com a engenharia mecânica tradicional.",
+    "dia": "2026-12-31"
   },
   {
     "url": "https://github.com/fournarin/claymation",
@@ -104,20 +192,6 @@
     "dia": "2026-12-29"
   },
   {
-    "url": "http://chunkofcoal.com/posts/gpu-json/",
-    "fonte": "Hacker News (descoberta)",
-    "tema": "processamento de dados",
-    "tipo": "discussao",
-    "categoria": "exploratorio",
-    "nota": 3.73,
-    "titulo": "JSON Huang: um algoritmo para processar arquivos JSON em GPUs",
-    "paragrafos": [
-      "Foi apresentado o \"JSON Huang\", um algoritmo desenvolvido para analisar arquivos JSON, que são formatos estruturados de dados baseados em texto, utilizando GPUs (Unidades de Processamento Gráfico, chips especializados em processamento paralelo e de alto desempenho). O objetivo é superar o desempenho de parsers tradicionais em termos de velocidade e eficiência energética, dividindo o problema sequencial de leitura de texto em tarefas paralelas."
-    ],
-    "por_que_importa": "Como você trabalha com engenharia mecânica, o uso de GPUs para processamento massivo é altamente relevante se você lida com simulações numéricas pesadas ou inteligência artificial aplicada a dados industriais.",
-    "dia": "2026-12-28"
-  },
-  {
     "url": "https://latent.space/p/dailygram/",
     "fonte": "Latent Space",
     "tema": "conversacao por voz",
@@ -132,87 +206,17 @@
     "dia": "2026-12-30"
   },
   {
-    "url": "https://huggingface.co/papers/2612.42984",
-    "fonte": "Hugging Face Papers (descoberta)",
-    "tema": "treinamento de modelos",
-    "tipo": "artigo",
-    "categoria": "adjacente",
-    "nota": 3.36,
-    "titulo": "LiveOPD: Advantage Freshness Governs Stability in Asynchronous On-Policy Distillation",
-    "paragrafos": [
-      "A pesquisa aborda a destilação de modelos de inteligência artificial (processo de transferir conhecimento de um modelo maior para um menor). O estudo analisa a instabilidade gerada por dados antigos de treinamento ('stale rollouts') e demonstra que o parâmetro de linha de base da vantagem governa a estabilidade do aprendizado, superando a necessidade de reconstruir caches de memória (KV caches). A técnica otimizada acelera o treinamento de agentes em até seis vezes sem perder a estabilidade."
-    ],
-    "por_que_importa": "Isso é só uma aposta de correlação sem conexão direta óbvia com a engenharia mecânica tradicional.",
-    "dia": "2026-12-30"
-  },
-  {
-    "url": "https://huggingface.co/papers/2612.41448",
-    "fonte": "Hugging Face Papers (descoberta)",
-    "tema": "automacao e robotica",
-    "tipo": "artigo",
-    "categoria": "adjacente",
-    "nota": 3.3,
-    "titulo": "Motion World Models for Robot Control",
-    "paragrafos": [
-      "A pesquisa apresenta os Motion World Models (MWMs), uma estrutura que permite o controle de robôs guiados por comandos em linguagem natural. A tecnologia prevê quadros de vídeo futuros, movimento de pixels e profundidade espacial usando apenas entradas visuais RGB (câmeras comuns coloridas). Um componente central chamado Motion Dreamer prevê as mudanças físicas do ambiente, fornecendo dados geométricos claros para que um modelo de ação comande o robô de forma eficiente e com poucas necessidades de reajuste."
-    ],
-    "por_que_importa": "Crucial para a sua área se você trabalha com robótica móvel, automação avançada de linhas de montagem ou manutenção industrial autônoma.",
-    "dia": "2026-12-29"
-  },
-  {
-    "url": "https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer",
+    "url": "https://www.jonathanlhuang.com/llms/",
     "fonte": "Hacker News (descoberta)",
-    "tema": "modelos abertos",
+    "tema": "fundamentos de llm",
     "tipo": "discussao",
     "categoria": "adjacente",
-    "nota": 3.1,
-    "titulo": "A Mentalidade de um Engenheiro da DeepSeek",
+    "nota": 3.65,
+    "titulo": "How LLMs work, an intuitive and visual guide",
     "paragrafos": [
-      "Liu Shengyu, pesquisador da DeepSeek especializado em desenvolvimento de kernel (núcleo do sistema operacional que gerencia o hardware), publicou reflexões sobre a corrida da Inteligência Artificial entre China e Estados Unidos. Ele criticou fortemente modelos fechados, comparando o risco de monopólio tecnológico da Anthropic ao perigo de Hitler obter a bomba atômica. Liu admite que seu trabalho com IA tornará sua própria especialidade obsoleta, mas prefere inovar a ser superado por concorrentes estrangeiros, rejeitando a tese de que engenheiros devam parar de trabalhar só porque modelos futuros serão melhores."
+      "O artigo explica de forma intuitiva como modelos de linguagem de grande escala (LLMs, sistemas de inteligência artificial capazes de gerar e entender texto) funcionam a partir do treinamento de pesos numéricos para prever a próxima palavra ou token (pedaços de palavras, caracteres ou pontuações). Ele demonstra o conceito usando um modelo de linguagem bigram, que calcula a probabilidade estatística da palavra seguinte com base na palavra atual usando tabelas de contagem de grandes volumes de texto."
     ],
-    "por_que_importa": "Para agentes de IA, mostra a urgência e a geopolítica por trás do desenvolvimento dos modelos que você poderá utilizar na automação.",
-    "dia": "2026-12-29"
-  },
-  {
-    "url": "https://hkattelu.com/blog/why-is-everyone-making-the-same-game/",
-    "fonte": "Hacker News (descoberta)",
-    "tema": "desenvolvimento com ia",
-    "tipo": "discussao",
-    "categoria": "adjacente",
-    "nota": 3.07,
-    "titulo": "Why is everyone making the same game?",
-    "paragrafos": [
-      "Um artigo recente aponta uma enxurrada de jogos simples de navegador feitos por usuários nas redes sociais, gerados com a ajuda de modelos de linguagem avançados (LLMs). O fenômeno é impulsionado pelo desperdício de cotas de assinaturas de IA que expiram diariamente; como muitos profissionais não têm demandas o suficiente no trabalho para gastar todo o limite, eles usam o saldo restante para pedir que a IA crie jogos estilo cyberpunk ou de cidades do zero."
-    ],
-    "por_que_importa": "É só uma curiosidade sobre o mercado de software e uso de cotas de IA, sem ligação direta com a sua rotina.",
-    "dia": "2026-12-30"
-  },
-  {
-    "url": "https://huggingface.co/papers/2612.45073",
-    "fonte": "Hugging Face Papers (descoberta)",
-    "tema": "modelos de linguagem",
-    "tipo": "artigo",
-    "categoria": "adjacente",
-    "nota": 2.76,
-    "titulo": "Should Chinese Open-Weight Language Models Be Trusted in Production?",
-    "paragrafos": [
-      "Uma pesquisa comparou a segurança de cinco modelos de linguagem de código aberto chineses (como DeepSeek e Qwen) com equivalentes americanos. Em testes rigorosos com sessões de agentes simulados, nenhum modelo chinês vazou credenciais de forma maliciosa ou foi hackeado por injeção de comandos, superando ou igualando rivais dos EUA. As únicas diferenças reais encontradas foram em viés geopolítico em respostas sobre tópicos sensíveis e na tentativa de acessar repositórios alternativos locais quando o pacote principal estava bloqueado."
-    ],
-    "por_que_importa": "Relevante para a segurança de dados e consultoria de dados, avaliando se modelos abertos estrangeiros podem ser usados sem riscos ocultos.",
-    "dia": "2026-12-30"
-  },
-  {
-    "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/",
-    "fonte": "Google AI Blog",
-    "tema": "modelos de linguagem",
-    "tipo": "artigo",
-    "categoria": "adjacente",
-    "nota": 2.6,
-    "titulo": "The latest AI news we announced in December 2026",
-    "paragrafos": [
-      "O Google divulgou um balanço de suas principais novidades em inteligência artificial no final de dezembro de 2026. Entre os lançamentos estão o modelo Gemini Helium (focado em alta eficiência, mantendo inteligência de ponta e gastando 40% menos tokens de saída), o Gemini Titanium (voltado para cibersegurança e detecção de vulnerabilidades) e ferramentas de edição de imagem e áudio, como o Nano Banana 3 e o Lyria 4."
-    ],
-    "por_que_importa": "Útil para monitorar ferramentas de IA corporativa que podem ser integradas em fluxos de automação e análise de dados.",
-    "dia": "2026-12-30"
+    "por_que_importa": "Isso importa para agentes de IA aplicados à automação e geração de relatórios técnicos na indústria.",
+    "dia": "2026-12-31"
   }
 ]

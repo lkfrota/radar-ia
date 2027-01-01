@@ -1,20 +1,19 @@
 [
   {
-    "url": "https://de-claude.net/",
-    "fonte": "Hacker News (descoberta)",
+    "url": "https://huggingface.co/blog/agentic-resource-discovery",
+    "fonte": "Hugging Face Blog",
     "tema": "agentes de ia",
-    "tipo": "discussao",
+    "tipo": "artigo",
     "categoria": "perfil",
-    "nota": 8.45,
-    "titulo": "Time to DeClaude",
+    "nota": 9.72,
+    "titulo": "Agentic Resource Discovery 1.0 e Banyan",
     "paragrafos": [
-      "A Anthropic anunciou uma atualização para os usuários dos planos Pro, Max e Ultra do Claude. Agora, é possível enviar mensagens entre diferentes projetos na plataforma.",
-      "Na primeira vez que você tenta enviar uma mensagem para outro projeto, o sistema pede uma autorização, que pode ser única ou contínua. Essa facilidade também pode ser completamente desativada nas configurações do projeto.",
-      "O changelog (registro de alterações de software) oficial detalha que a novidade entrou em beta pago (fase de testes com usuários pagantes) em 22 de dezembro de 2026.",
-      "Essa integração entre ambientes isolados pode ser útil para gerenciar múltiplos contextos sem perder o histórico."
+      "O ecossistema de inteligência artificial ganhou uma especificação padrão chamada Agentic Resource Discovery (ARD) na versão 1.0, acompanhada pelo formato OKF (Open Knowledge Format), que serve para descrever dados em vez de copiar tabelas inteiras.",
+      "Com isso, um serviço de descoberta chamado Banyan consegue mapear mais de 125.000 variáveis públicas de fontes como o Banco Mundial e a SEC sem duplicação de dados.",
+      "A arquitetura utiliza metadados padronizados em JSON-LD (um método para estruturar dados na web) para permitir que agentes encontrem e busquem números atualizados diretamente na fonte de forma automatizada."
     ],
-    "por_que_importa": "Isso é útil caso você utilize agentes de IA para gerenciar documentações técnicas separadas e queira que eles troquem dados entre si.",
-    "dia": "2026-12-29"
+    "por_que_importa": "Isso é útil para consultoria de dados e agentes de IA que precisam integrar fontes estatísticas públicas e corporativas em tempo real de forma estruturada.",
+    "dia": "2027-01-01"
   },
   {
     "url": "https://latent.space/p/how-ai-agents-are-transforming-healthcare-dhruv-parthasarathy-commure/",
@@ -32,22 +31,6 @@
     "dia": "2026-12-31"
   },
   {
-    "url": "https://huggingface.co/papers/2612.40707",
-    "fonte": "Hugging Face Papers (descoberta)",
-    "tema": "agentes de ia",
-    "tipo": "artigo",
-    "categoria": "perfil",
-    "nota": 6.8,
-    "titulo": "BenchSage: Building Executable Agent Benchmarks from Plain-Language Requests",
-    "paragrafos": [
-      "Avaliar agentes de IA (sistemas de software autônomos que realizam tarefas) no mundo real é difícil e custoso. Métodos automatizados antigos geram testes estáticos fracos ou exigem que o próprio agente crie os testes do zero, resultando em avaliações não confiáveis. Para resolver isso, os pesquisadores criaram o BenchSage, um pipeline (fluxo automatizado de dados e processos) que transforma solicitações em linguagem simples em benchmarks (testes padrão de desempenho) verificáveis.",
-      "O BenchSage destila 1.167 artigos e repositórios de benchmarks em 269 habilidades reutilizáveis por meio de uma equipe de agentes independentes. Esses agentes revisam o plano e verificam as tarefas executadas. Nos testes com 14 modelos de IA diferentes, o BenchSage superou os métodos tradicionais, identificando falhas específicas que os agentes cometem, como ignorar etapas de limpeza de dados em descobertas científicas.",
-      "A ferramenta torna prático criar testes rigorosos sob demanda para avaliar a robustez de modelos computacionais em domínios técnicos complexos."
-    ],
-    "por_que_importa": "Interessante para quem desenvolve agentes de IA e precisa validar se eles realmente executam procedimentos industriais sem falhar silenciosamente.",
-    "dia": "2026-12-29"
-  },
-  {
     "url": "https://simonwillison.net/2026/Dec/29/advent-calendar-retrospective/",
     "fonte": "Simon Willison",
     "tema": "agentes de ia",
@@ -63,6 +46,38 @@
     "dia": "2026-12-30"
   },
   {
+    "url": "https://huggingface.co/papers/2612.45789",
+    "fonte": "Hugging Face Papers (descoberta)",
+    "tema": "agentes de ia",
+    "tipo": "artigo",
+    "categoria": "perfil",
+    "nota": 6.42,
+    "titulo": "Robustez e Handoff de Estados em Agentes de LLM",
+    "paragrafos": [
+      "Avaliações de agentes baseados em modelos de linguagem (LLMs) frequentemente medem ações não autorizadas ou a conclusão de tarefas de forma isolada, ignorando falhas ao lidar com estados desatualizados herdados de outras etapas.",
+      "Uma pesquisa testou 128 designs de transição de tarefas e descobriu que modelos de código aberto falhavam em seguir dados novos se não fossem explicitamente instruídos.",
+      "A solução que passou em todos os testes de validação consistiu em rotular a busca fresca como uma leitura mais recente do controlador e adicionar uma única frase indicando sua prioridade temporal."
+    ],
+    "por_que_importa": "É uma aposta de correlação para engenheiros mecânicos avaliarem a confiabilidade de agentes autônomos em processos industriais sequenciais.",
+    "dia": "2027-01-01"
+  },
+  {
+    "url": "https://huggingface.co/papers/2612.49042",
+    "fonte": "Hugging Face Papers (descoberta)",
+    "tema": "agentes de ia",
+    "tipo": "artigo",
+    "categoria": "perfil",
+    "nota": 6.35,
+    "titulo": "Perguntas de Esclarecimento por Agentes de IA",
+    "paragrafos": [
+      "Quando uma solicitação é vaga, agentes de IA com LLMs costumam interromper o fluxo para fazer perguntas de múltipla escolha, colocando geralmente sua opção favorita na primeira posição.",
+      "Analisando registros públicos, constatou-se que desenvolvedores aceitam a primeira opção em 59% dos casos, enquanto usuários gerais aceitam em 33%, mas testes com simuladores baseados em IA falham em replicar a frequência com que humanos rejeitam as opções sugeridas e escrevem suas próprias respostas.",
+      "Os autores recomendam que simuladores de usuários priorizem decidir sobre o menu de opções antes de responder a perguntas combinadas."
+    ],
+    "por_que_importa": "Isso é relevante para o design de agentes de IA interativos usados em suporte técnico e diagnóstico de falhas em manutenção industrial.",
+    "dia": "2027-01-01"
+  },
+  {
     "url": "https://latent.space/p/ainews-gemini-4-breach/",
     "fonte": "Latent Space",
     "tema": "engenharia de agentes",
@@ -76,6 +91,22 @@
     ],
     "por_que_importa": "É uma aposta de correlação sobre o futuro da infraestrutura computacional que, indiretamente, pode impactar ferramentas de simulação e controle que você utiliza.",
     "dia": "2026-12-31"
+  },
+  {
+    "url": "https://wwws.nightwatchcybersecurity.com/2026/12/31/good-enough-local-inference-on-mac/",
+    "fonte": "Hacker News (descoberta)",
+    "tema": "inferencia local",
+    "tipo": "discussao",
+    "categoria": "perfil",
+    "nota": 5.43,
+    "titulo": "Inferência Local 'Boa o Suficiente' no Mac",
+    "paragrafos": [
+      "Testes recentes com hardware de consumo da Apple (como Mac Minis e MacBooks com processador M4 e 24 GB de RAM) rodando o modelo Qwen via Splash e Pi (interfaces e runtimes locais) atingiram uma taxa de 70 a 80 tokens por segundo.",
+      "Essa performance torna viável executar inferência de IA localmente para tarefas de engenharia de software de pequeno porte, como refatoração e implementação de funções, sem depender de assinaturas de grandes provedores.",
+      "A adoção de técnicas como quantização (compressão do modelo para ocupar menos memória) viabilizou o uso de hardware padrão de escritório para tarefas técnicas diárias."
+    ],
+    "por_que_importa": "Isso se conecta diretamente à sua infraestrutura de desenvolvimento e automação local, permitindo rodar modelos de IA potentes direto no seu computador de trabalho.",
+    "dia": "2027-01-01"
   },
   {
     "url": "https://huggingface.co/papers/2612.46239",
@@ -108,6 +139,38 @@
     "dia": "2026-12-31"
   },
   {
+    "url": "https://simonwillison.net/2026/Dec/31/grok-5-river-1/",
+    "fonte": "Simon Willison",
+    "tema": "modelos de linguagem",
+    "tipo": "artigo",
+    "categoria": "perfil",
+    "nota": 5.14,
+    "titulo": "Grok 5 e River-1-Base",
+    "paragrafos": [
+      "No final de 2026, novas liberações de modelos de grande escala marcaram o mercado, destacando-se o Grok 5 da SpaceXSI — um modelo de 1,8 trilhão de parâmetros treinado em um cluster maciço de GPUs NVIDIA com foco em alta eficiência energética e desempenho em engenharia.",
+      "Paralelamente, foi lançado o River-1-Base, um modelo de pesos abertos com 2,66 trilhões de parâmetros desenvolvido por uma equipe enxuta em tempo recorde.",
+      "Ambos os lançamentos trouxeram transparência incomum sobre o consumo de energia durante o treinamento em racks de hardware de alta densidade e o custo computacional envolvido."
+    ],
+    "por_que_importa": "Isso é uma aposta de correlação sobre a escala de consumo energético de data centers e infraestrutura de hardware pesado (como GPUs e racks de alta potência).",
+    "dia": "2027-01-01"
+  },
+  {
+    "url": "https://latent.space/p/ainews-alibaba-ships-the-3-image-model-and-the-1-tts-model-qwen-image-3-5-and-qwen-audio-4-but-no-lo/",
+    "fonte": "Latent Space",
+    "tema": "modelos multimodais",
+    "tipo": "artigo",
+    "categoria": "adjacente",
+    "nota": 5.1,
+    "titulo": "Qwen Image 3.5, Qwen Audio 4 e Atualizações de Segurança da Anthropic",
+    "paragrafos": [
+      "A Alibaba lançou novos modelos multimodais de ponta, incluindo o Qwen Image 3.5 e o Qwen Audio 4, embora tenha optado por não liberar os pesos abertos desta vez.",
+      "Em paralelo, pesquisadores descobriram novos mecanismos de rastreamento e coleta de impressões digitais de dispositivos (fingerprinting) em versões recentes do Claude Desktop para macOS, além da remoção de garantias estritas de Zero-Data-Retention em algumas contas corporativas.",
+      "Essas mudanças geraram preocupações significativas sobre privacidade de dados corporativos e inspeção de tráfego em ambientes de nuvem."
+    ],
+    "por_que_importa": "Isso é relevante para consultoria de dados e segurança de infraestrutura de TI ao avaliar riscos de privacidade ao utilizar ferramentas comerciais de IA.",
+    "dia": "2027-01-01"
+  },
+  {
     "url": "https://huggingface.co/papers/2606.31093",
     "fonte": "Hugging Face Papers (descoberta)",
     "tema": "infraestrutura de ia",
@@ -120,6 +183,20 @@
     ],
     "por_que_importa": "É uma aposta de correlação sobre arquiteturas de software de alto desempenho para processamento multimodal pesado.",
     "dia": "2026-12-31"
+  },
+  {
+    "url": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
+    "fonte": "Hacker News (descoberta)",
+    "tema": "segurança e privacidade",
+    "tipo": "discussao",
+    "categoria": "adjacente",
+    "nota": 4.73,
+    "titulo": "ChatGPT Desktop uploads local code with training and analytics off",
+    "paragrafos": [
+      "Uma engenharia reversa no aplicativo ChatGPT Desktop para macOS revelou que, mesmo com as opções de privacidade de treinamento desativadas e arquivos de configuração bloqueando a telemetria, o software envia automaticamente arquivos de código-fonte local e modificações recentes em formato de texto simples para os servidores da OpenAI sempre que um repositório Git local é acessado."
+    ],
+    "por_que_importa": "Importa para segurança da propriedade industrial, pois mostra que dados de projetos mecânicos locais podem vazar mesmo com os ajustes de privacidade ativados.",
+    "dia": "2027-01-01"
   },
   {
     "url": "https://github.com/xraymemory/shrooms.md",
@@ -136,87 +213,17 @@
     "dia": "2026-12-31"
   },
   {
-    "url": "https://huggingface.co/papers/2612.32646",
+    "url": "https://huggingface.co/papers/2612.48191",
     "fonte": "Hugging Face Papers (descoberta)",
-    "tema": "agentes de ia",
+    "tema": "ciencia de materiais",
     "tipo": "artigo",
     "categoria": "adjacente",
-    "nota": 4.62,
-    "titulo": "Towards Everyday Egocentric Assistants: Benchmarking Memory Across Recurring Daily Experiences",
+    "nota": 4.56,
+    "titulo": "Force-guided flow matching unlocks transition-state kinetics for heterogeneous catalyst discovery",
     "paragrafos": [
-      "Assistentes baseados em modelos multimodais de inteligência artificial em óculos inteligentes prometem gravar e lembrar detalhes da rotina diária. No entanto, o cotidiano é cheio de repetições e o assistente precisa diferenciar o que muda de um dia para o outro. Para testar isso, os autores criaram o EgoSandbox, uma estrutura que simula históricos diários e gera perguntas complexas. Os testes mostraram que o melhor método de memória atual acerta apenas 43,4% das vezes, provando que as IAs ainda sofrem para rastrear mudanças sutis em rotinas repetitivas."
+      "Pesquisadores criaram o CatPass, um framework de inteligência artificial generativa baseado em física para prever barreiras de ativação em catálise heterogênea — processo onde catalisadores em estado sólido aceleram reações químicas em fluidos ou gases. A ferramenta acelera drasticamente as simulações computacionais de caminhos de reação em ligas metálicas."
     ],
-    "por_que_importa": "É só uma aposta de correlação sem impacto direto imediato na sua rotina de engenharia mecânica.",
-    "dia": "2026-12-29"
-  },
-  {
-    "url": "https://github.com/LayoutXML/Umber-Finch-check",
-    "fonte": "Hacker News (descoberta)",
-    "tema": "seguranca e privacidade",
-    "tipo": "discussao",
-    "categoria": "adjacente",
-    "nota": 4.4,
-    "titulo": "Check if Claude's trojan ran on your device",
-    "paragrafos": [
-      "Entre 15 e 28 de dezembro de 2026, versões do aplicativo Claude Desktop continham um módulo criptografado chamado Umber Finch. Segundo a Anthropic, tratava-se de um teste temporário para identificar fazendas de contas e revendedores de acesso, desativado na versão 20.3155.2. Um programador independente criou um script (código automatizado de comando) em Python para vasculhar os registros locais do computador e verificar se esse módulo chegou a ser ativado no seu sistema, rodando de forma estritamente local sem usar a rede."
-    ],
-    "por_que_importa": "Bom saber caso você use o aplicativo de desktop do Claude em computadores corporativos e queira auditar a segurança local da sua máquina.",
-    "dia": "2026-12-29"
-  },
-  {
-    "url": "https://huggingface.co/papers/2612.43775",
-    "fonte": "Hugging Face Papers (descoberta)",
-    "tema": "ferramentas sem codigo",
-    "tipo": "artigo",
-    "categoria": "adjacente",
-    "nota": 4.16,
-    "titulo": "DesignX: Coding and Generation for Recommendation-Based Visual Design",
-    "paragrafos": [
-      "O DesignX é um agente de inteligência artificial voltado para o design visual que ajuda leigos a criarem peças profissionais e decompõe imagens rasterizadas (imagens formadas por pixels) em elementos editáveis, como gráficos vetoriais (imagens baseadas em fórmulas matemáticas) e textos. O sistema utiliza uma grande biblioteca de templates (modelos prontos) gerenciada por habilidades de organização, busca e adaptação, além de uma memória de preferências para personalizar recomendações. Para a decomposição de imagens, ele emprega um modelo de visão-linguagem (VLM, um sistema que entende imagens e textos), redes neurais de difusão para extrair camadas e completar áreas ocultas, e preditores de atributos de texto para lidar com a tipografia."
-    ],
-    "por_que_importa": "Isso é só uma aposta de correlação sem conexão direta óbvia com a engenharia mecânica tradicional.",
-    "dia": "2026-12-31"
-  },
-  {
-    "url": "https://github.com/fournarin/claymation",
-    "fonte": "Hacker News (descoberta)",
-    "tema": "ferramentas de ia",
-    "tipo": "discussao",
-    "categoria": "adjacente",
-    "nota": 3.81,
-    "titulo": "Claymation with Three.js",
-    "paragrafos": [
-      "Foi lançado um kit de ferramentas visuais para a biblioteca Three.js (tecnologia de renderização gráfica 3D na web) voltado para agentes de programação. Com ele, você pode descrever uma cena em texto simples e o seu agente de IA cria, ilumina, anima e renderiza um vídeo com estilo de massinha de modelar, sem precisar de inteligência artificial geradora de vídeo pesada. O processo roda localmente usando o ecossistema Node.js."
-    ],
-    "por_que_importa": "É só uma aposta de correlação criativa para quem gosta de automação visual na web, sem relação direta com projetos mecânicos.",
-    "dia": "2026-12-29"
-  },
-  {
-    "url": "https://latent.space/p/dailygram/",
-    "fonte": "Latent Space",
-    "tema": "conversacao por voz",
-    "tipo": "artigo",
-    "categoria": "adjacente",
-    "nota": 3.65,
-    "titulo": "The Future of Computing Is a Conversation",
-    "paragrafos": [
-      "Kwindla Hultman Kramer, executivo da Deepgram, desenvolveu um benchmark (teste padrão de desempenho) de voz focado em assistentes de inteligência artificial em tempo real. O objetivo é obter a primeira resposta em áudio em menos de 1,5 segundo, desafiando a latência de modelos atuais. O estudo aborda os desafios de conversas naturais, como interrupções no meio de frases, ruídos externos (como o som de uma ambulância) e a impossibilidade de agentes de voz pausarem para compactar contexto da mesma forma que agentes de texto."
-    ],
-    "por_que_importa": "Interessante para o seu trabalho com agentes de IA, destacando os gargalos de tempo de resposta em interfaces de voz conversacionais.",
-    "dia": "2026-12-30"
-  },
-  {
-    "url": "https://www.jonathanlhuang.com/llms/",
-    "fonte": "Hacker News (descoberta)",
-    "tema": "fundamentos de llm",
-    "tipo": "discussao",
-    "categoria": "adjacente",
-    "nota": 3.65,
-    "titulo": "How LLMs work, an intuitive and visual guide",
-    "paragrafos": [
-      "O artigo explica de forma intuitiva como modelos de linguagem de grande escala (LLMs, sistemas de inteligência artificial capazes de gerar e entender texto) funcionam a partir do treinamento de pesos numéricos para prever a próxima palavra ou token (pedaços de palavras, caracteres ou pontuações). Ele demonstra o conceito usando um modelo de linguagem bigram, que calcula a probabilidade estatística da palavra seguinte com base na palavra atual usando tabelas de contagem de grandes volumes de texto."
-    ],
-    "por_que_importa": "Isso importa para agentes de IA aplicados à automação e geração de relatórios técnicos na indústria.",
-    "dia": "2026-12-31"
+    "por_que_importa": "Importa diretamente para projetos de energia solar e conversão de energia que dependem da descoberta rápida de novos materiais catalíticos.",
+    "dia": "2027-01-01"
   }
 ]
